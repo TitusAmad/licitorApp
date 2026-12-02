@@ -28,15 +28,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/05/65/vente-aux-encheres/parts-sociales-de-la-sci-daitouch/reims-et-courbevoie/hauts-de-seine/110565.html",
-    "id": "110565",
-    "warnings": [
-      "adresse manquante",
-      "coordonnées géographiques manquantes",
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/06/81/vente-aux-encheres/un-terrain-a-batir/l-ha�-les-roses/val-de-marne/110681.html",
     "id": "110681",
     "warnings": [
@@ -95,22 +86,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/05/66/vente-aux-encheres/parts-sociales-de-la-sci-daitouch/reims-et-courbevoie/marne/110566.html",
-    "id": "110566",
-    "warnings": [
-      "adresse manquante",
-      "coordonnées géographiques manquantes",
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/05/64/vente-aux-encheres/une-maison-d-habitation/pierry/marne/110564.html",
-    "id": "110564",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/05/56/vente-aux-encheres/un-immeuble-a-usage-commercial-et-d-habitation/avenay-val-d-or/marne/110556.html",
     "id": "110556",
     "warnings": [
@@ -134,6 +109,13 @@
   {
     "url": "https://www.licitor.com/annonce/11/07/88/vente-aux-encheres/un-immeuble/chalons-en-champagne/marne/110788.html",
     "id": "110788",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/08/05/vente-aux-encheres/une-maison-individuelle/chouilly/marne/110805.html",
+    "id": "110805",
     "warnings": [
       "visite manquant"
     ]
