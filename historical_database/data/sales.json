@@ -289,23 +289,14 @@
     "type_vente": "Vente aux enchères publiques sur licitation en un lot",
     "dt_vente": "2026-11-19 14:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Alexandre Dazin, membre de la SAS Drouot Avocats, Avocat"
     ],
     "telephones": [
       "01 44 82 73 82"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/00/73/110073.000.001.fde9d44dca43.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/00/73/110073.000.002.b06f4d43f451.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/00/73/vente-aux-encheres/un-appartement/paris-15eme/paris/110073.html",
     "id": "110073",
     "mise_a_prix": 250000,
@@ -346,31 +337,14 @@
     "type_vente": "Vente aux enchères publiques sur liquidation judiciaire en deux lots",
     "dt_vente": "2026-11-19 14:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Pauline Breuzet-Richard, membre de JCD Avocats, Avocat"
     ],
     "telephones": [
       "01 56 59 29 97"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.001.0f0fc5eb3d2c.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.002.778d83f9d0d7.pdf"
-      },
-      {
-        "type": "Certificat de superficie 1",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.003.81def2216819.pdf"
-      },
-      {
-        "type": "Certificat de superficie 2",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.004.0fdd547f72c2.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/01/46/vente-aux-encheres/un-appartement/paris-8eme/paris/110146.html",
     "id": "110146",
     "mise_a_prix": 1850000,
@@ -415,31 +389,14 @@
     "type_vente": "Vente aux enchères publiques sur liquidation judiciaire en deux lots",
     "dt_vente": "2026-11-19 14:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Pauline Breuzet-Richard, membre de JCD Avocats, Avocat"
     ],
     "telephones": [
       "01 56 59 29 97"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.001.0f0fc5eb3d2c.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.002.778d83f9d0d7.pdf"
-      },
-      {
-        "type": "Certificat de superficie 1",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.003.81def2216819.pdf"
-      },
-      {
-        "type": "Certificat de superficie 2",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/46/110146.000.004.0fdd547f72c2.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/01/46/vente-aux-encheres/un-appartement/paris-8eme/paris/110146.html",
     "id": "110146_1",
     "mise_a_prix": 150000,
@@ -480,27 +437,14 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 14:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Vincent Derer, de la SELAFA Cabinet Cassel, Avocat"
     ],
     "telephones": [
       "01 44 70 60 19"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/62/110162.000.001.8be5408e1689.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/62/110162.000.002.577a2498a8c1.pdf"
-      },
-      {
-        "type": "Visite virtuelle",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/62/110162.000.003.0d108bd233c0.mp4"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/01/62/vente-aux-encheres/un-local-a-usage-d-habitation/paris-2eme/paris/110162.html",
     "id": "110162",
     "mise_a_prix": 70000,
@@ -2089,6 +2033,114 @@
     "nom_departement": "Hauts-de-Seine",
     "nom_region": "Île-de-France"
   },
+  "110296": {
+    "titre": "Annonce n°110296 : une pièce unique à Paris 5ème, mise à prix : 20 000 €",
+    "date_publication": "2026-10-19T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Paris, Parvis Robert Badinter, à Paris 17ème",
+    "type_vente": "Vente aux enchères publiques en deux lots",
+    "dt_vente": "2026-11-26 14:00",
+    "dt_vente_limit": "2026-12-06",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Vanessa Grynwajc, membre de l'AARPI DGS - Grynwajc - Stibbe, Avocat",
+      "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
+    ],
+    "telephones": [
+      "01 45 63 55 55",
+      "09 72 53 65 89"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/02/96/vente-aux-encheres/une-piece-unique/paris-5eme/paris/110296.html",
+    "id": "110296",
+    "mise_a_prix": 20000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 59000,
+    "ville": "Paris 5ème",
+    "adresse": "50, rue Broca",
+    "coords": {
+      "latitude": 48.8376427,
+      "longitude": 2.3472219
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une pièce unique"
+    ],
+    "description": [
+      "Une pièce unique de 7,70 m² , bâtiment B (bâtiment sur cour), au 7ème étage, 2ème porte côté droit dans le couloir de gauche, numéro 5, comprenant : petit plan de travail ; lave-main, cuvette wc, espace douche, trappe au plafond avec accès aux combles aménagés en espace nuit (lot 32) Inoccupé"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 7.7,
+    "stats_bien": {
+      "min": 9444,
+      "avg": 10767,
+      "max": 12485
+    },
+    "est_price_m2": 10767,
+    "code_insee": "75105",
+    "code_postal": 75005,
+    "code_departement": "75",
+    "code_region": 11.0,
+    "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
+  "110296_1": {
+    "titre": "Annonce n°110296 : une pièce unique à Paris 5ème, mise à prix : 20 000 €",
+    "date_publication": "2026-10-19T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Paris, Parvis Robert Badinter, à Paris 17ème",
+    "type_vente": "Vente aux enchères publiques en deux lots",
+    "dt_vente": "2026-11-26 14:00",
+    "dt_vente_limit": "2026-12-06",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Vanessa Grynwajc, membre de l'AARPI DGS - Grynwajc - Stibbe, Avocat",
+      "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
+    ],
+    "telephones": [
+      "01 45 63 55 55",
+      "09 72 53 65 89"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/02/96/vente-aux-encheres/une-piece-unique/paris-5eme/paris/110296.html",
+    "id": "110296_1",
+    "mise_a_prix": 20000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 55500,
+    "ville": "Paris 5ème",
+    "adresse": "50, rue Broca",
+    "coords": {
+      "latitude": 48.8376427,
+      "longitude": 2.3472219
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une pièce unique"
+    ],
+    "description": [
+      "Une pièce unique de 7,30 m² , bâtiment B (bâtiment sur cour), au 7ème étage, 3ème porte côté droit dans le couloir de gauche, comprenant : espace kitchenette avec accès aux combles, douche et cuvette wc avec sanibroyeur (lot 33) Inoccupé"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 7.3,
+    "stats_bien": {
+      "min": 9444,
+      "avg": 10767,
+      "max": 12485
+    },
+    "est_price_m2": 10767,
+    "code_insee": "75105",
+    "code_postal": 75005,
+    "code_departement": "75",
+    "code_region": 11.0,
+    "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
   "110183": {
     "titre": "Annonce n°110183 : un studio à Goussainville (Val-d'Oise), mise à prix : 12 000 €",
     "date_publication": "2026-10-01T00:00:00+02:00",
@@ -2231,103 +2283,6 @@
     "code_departement": "75",
     "code_region": 11.0,
     "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "109980": {
-    "titre": "Annonce n°109980 : un studio à Villeneuve-le-Roi (Val-de-Marne), mise à prix : 31 000 €",
-    "date_publication": "2026-09-10T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-10-22 09:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "SELARL Puget - Léopold-Couturier, Avocats",
-      "Maître Harry Orhon, Avocat"
-    ],
-    "telephones": [
-      "01 47 66 59 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/99/80/vente-aux-encheres/un-studio/villeneuve-le-roi/val-de-marne/109980.html",
-    "id": "109980",
-    "mise_a_prix": 31000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 51000,
-    "ville": "Villeneuve-le-Roi",
-    "adresse": "2, rue de Jouy",
-    "coords": {
-      "latitude": 48.7349052,
-      "longitude": 2.4097123
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio au rez-de-chaussée du bâtiment A (accès par le lot n°8), avec terrasse/jardin privatif à l'arrière, à rénover (Formant les lots n°3 - 8 - 16)"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94077",
-    "code_postal": 94290,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110040": {
-    "titre": "Annonce n°110040 : une pièce à Saint-Cloud (Hauts-de-Seine), mise à prix : 18 000 €",
-    "date_publication": "2026-09-18T00:00:00+02:00",
-    "tribunal": "À l'Annexe du Tribunal Judiciaire de Nanterre (Hauts de Seine)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 14:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Florence Fricaudet, membre de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
-    ],
-    "telephones": [
-      "09 72 53 65 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/40/vente-aux-encheres/une-piece/saint-cloud/hauts-de-seine/110040.html",
-    "id": "110040",
-    "mise_a_prix": 18000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 18001,
-    "ville": "Saint-Cloud",
-    "adresse": "14, rue du Mont Valérien",
-    "coords": {
-      "latitude": 48.8535614,
-      "longitude": 2.2162266
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une pièce"
-    ],
-    "description": [
-      "Une pièce de 10,10 m² , en rez-de-jardin numéro 1, 3ème porte à gauche en sortant de l'ascenseur B, avec droit de jouissance en commun aux wc, cabinet de toilette et douche situés près de la chaufferie Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 10.1,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "92064",
-    "code_postal": 92210,
-    "code_departement": "92",
-    "code_region": 11.0,
-    "nom_departement": "Hauts-de-Seine",
     "nom_region": "Île-de-France"
   },
   "110202": {
@@ -4234,7 +4189,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 09:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Renaud Essner, de la SELARL Cabinet Essner, Avocat associé"
     ],
@@ -4282,7 +4237,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 09:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Sarah Baye, de l'AARPI Spectra Avocats, Avocat"
     ],
@@ -4330,7 +4285,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 09:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marcel Benhamou et Maître Gaëlle Harrar, Avocats associés"
     ],
@@ -4378,7 +4333,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 09:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SELARL Draillard et Associés, Avocats"
     ],
@@ -4716,7 +4671,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-19 09:00",
     "dt_vente_limit": "2026-11-29",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SELARL Maxime Rouillot - Franck Gambini, Avocats"
     ],
