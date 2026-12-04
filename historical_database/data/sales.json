@@ -1,4 +1,54 @@
 {
+  "110466": {
+    "titre": "Annonce n°110466 : un appartement en duplex à Paris 13ème, mise à prix : 400 000 €",
+    "date_publication": "2026-10-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Paris",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-03 14:00",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Arnaud Cermolacce, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/04/66/vente-aux-encheres/un-appartement-en-duplex/paris-13eme/paris/110466.html",
+    "id": "110466",
+    "mise_a_prix": 400000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 785000,
+    "ville": "Paris 13ème",
+    "adresse": "2, rue de Tolbiac",
+    "coords": {
+      "latitude": 48.8304787,
+      "longitude": 2.3763282
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement en duplex"
+    ],
+    "description": [
+      "Un appartement en duplex de 114,48 m², aux 10ème et 11ème étages, de cinq pièces principales La jouissance exclusive d'une terrasse"
+    ],
+    "occupation": null,
+    "surface_m2": 114.48,
+    "stats_bien": {
+      "min": 7911,
+      "avg": 9150,
+      "max": 10969
+    },
+    "est_price_m2": 9150,
+    "code_insee": "75113",
+    "code_postal": 75013,
+    "code_departement": "75",
+    "code_region": 11.0,
+    "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
   "110317": {
     "titre": "Annonce n°110317 : un appartement à Thiais (Val-de-Marne), mise à prix : 32 000 €",
     "date_publication": "2026-10-19T00:00:00+02:00",
@@ -1980,57 +2030,117 @@
     "nom_departement": "Val-de-Marne",
     "nom_region": "Île-de-France"
   },
-  "109978": {
-    "titre": "Annonce n°109978 : un appartement à Boulogne-Billancourt (Hauts-de-Seine), mise à prix : 560 000 €",
-    "date_publication": "2026-09-12T00:00:00+02:00",
-    "tribunal": "À l'Annexe du Tribunal Judiciaire de Nanterre (Hauts de Seine)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 14:00",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
+  "110264": {
+    "titre": "Annonce n°110264 : une chambre à Paris 13ème, mise à prix : 10 000 €",
+    "date_publication": "2026-10-12T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Paris",
+    "type_vente": "Vente aux enchères publiques en un lot de vente",
+    "dt_vente": "2026-12-03 14:00",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": 1,
     "avocats": [
-      "Maître Florence Fricaudet, membre de la SARL Fricaudet - Larroumet - Salomoni, Avocate",
-      "Maître Christophe Boré, membre de la SELARL A.K.P.R., Avocat"
+      "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
-      "01 43 74 74 94"
+      "09 75 40 31 39"
     ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/99/78/vente-aux-encheres/un-appartement/boulogne-billancourt/hauts-de-seine/109978.html",
-    "id": "109978",
-    "mise_a_prix": 560000,
+    "documents": [
+      {
+        "type": "Cahier des conditions de vente",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/64/110264.000.001.a927da689e6e.pdf"
+      },
+      {
+        "type": "PV descriptif",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/64/110264.000.002.57a57ac37899.pdf"
+      }
+    ],
+    "url": "https://www.licitor.com/annonce/11/02/64/vente-aux-encheres/une-chambre/paris-13eme/paris/110264.html",
+    "id": "110264",
+    "mise_a_prix": 10000,
     "est_price": null,
     "fac_baisse": null,
-    "prix_final": 811000,
-    "ville": "Boulogne-Billancourt",
-    "adresse": "8-10, rue d'Aguesseau",
+    "prix_final": 119000,
+    "ville": "Paris 13ème",
+    "adresse": "70, bd Vincent Auriol",
     "coords": {
-      "latitude": 48.845089,
-      "longitude": 2.236095
+      "latitude": 48.8343849,
+      "longitude": 2.3656845
     },
     "trib_anom": false,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
     "type": [
-      "Un appartement",
-      "Une cave",
-      "Un parking"
+      "Une chambre"
     ],
     "description": [
-      "Un appartement de 95,1 m² (hors balcons), au 5ème étage, comprenant : entrée, séjour, deux chambres, cuisine, salle de bain/wc, cagibi, wc, couloir et deux balcons filants ( 13,3 m² et 4,9 m² )",
-      "Une cave",
-      "Un parking ( 11,5 m² ) fermé Occupé à la date du PVD (16/04/2026)"
+      "Une chambre de 16,18 m² , au 1er étage, porte face gauche en arrivant sur le palier depuis l'ascenseur, portant le n°5, comprenant : entrée avec placard, une salle de bains avec wc Droit à la jouissance exclusive d'un balcon Le bien est libre de toute occupation"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 16.18,
+    "stats_bien": {
+      "min": 6541,
+      "avg": 7460,
+      "max": 8731
+    },
+    "est_price_m2": 7460,
+    "code_insee": "75113",
+    "code_postal": 75013,
+    "code_departement": "75",
+    "code_region": 11.0,
+    "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
+  "110437": {
+    "titre": "Annonce n°110437 : une chambre à Paris 11ème, mise à prix : 11 660 €",
+    "date_publication": "2026-10-27T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Paris, Parvis Robert Badinter, à Paris 17ème",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-03 14:00",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Laurence Bruguier-Crespy, Avocat"
+    ],
+    "telephones": [
+      "01 47 03 64 09"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/04/37/vente-aux-encheres/une-chambre/paris-11eme/paris/110437.html",
+    "id": "110437",
+    "mise_a_prix": 11660,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 77000,
+    "ville": "Paris 11ème",
+    "adresse": "4, impasse Daunay",
+    "coords": {
+      "latitude": 48.860157,
+      "longitude": 2.3867228
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une chambre"
+    ],
+    "description": [
+      "Une chambre de 11,13 m² , au 2ème étage à gauche, comprenant : pièce unique avec coin kitchenette, salle d'eau avec wc Occupée au 13.05.2026 (date du PVD)"
     ],
     "occupation": "Occupé",
-    "surface_m2": 95.1,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "92012",
-    "code_postal": 92100,
-    "code_departement": "92",
+    "surface_m2": 11.13,
+    "stats_bien": {
+      "min": 8300,
+      "avg": 9477,
+      "max": 10745
+    },
+    "est_price_m2": 9477,
+    "code_insee": "75111",
+    "code_postal": 75011,
+    "code_departement": "75",
     "code_region": 11.0,
-    "nom_departement": "Hauts-de-Seine",
+    "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
   "110296": {
@@ -2283,6 +2393,151 @@
     "code_departement": "75",
     "code_region": 11.0,
     "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
+  "109980": {
+    "titre": "Annonce n°109980 : un studio à Villeneuve-le-Roi (Val-de-Marne), mise à prix : 31 000 €",
+    "date_publication": "2026-09-10T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-10-22 09:30",
+    "dt_vente_limit": "2026-11-01",
+    "sell_state": -1,
+    "avocats": [
+      "SELARL Puget - Léopold-Couturier, Avocats",
+      "Maître Harry Orhon, Avocat"
+    ],
+    "telephones": [
+      "01 47 66 59 89"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/10/99/80/vente-aux-encheres/un-studio/villeneuve-le-roi/val-de-marne/109980.html",
+    "id": "109980",
+    "mise_a_prix": 31000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 51000,
+    "ville": "Villeneuve-le-Roi",
+    "adresse": "2, rue de Jouy",
+    "coords": {
+      "latitude": 48.7349052,
+      "longitude": 2.4097123
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un studio"
+    ],
+    "description": [
+      "Un studio au rez-de-chaussée du bâtiment A (accès par le lot n°8), avec terrasse/jardin privatif à l'arrière, à rénover (Formant les lots n°3 - 8 - 16)"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "94077",
+    "code_postal": 94290,
+    "code_departement": "94",
+    "code_region": 11.0,
+    "nom_departement": "Val-de-Marne",
+    "nom_region": "Île-de-France"
+  },
+  "110040": {
+    "titre": "Annonce n°110040 : une pièce à Saint-Cloud (Hauts-de-Seine), mise à prix : 18 000 €",
+    "date_publication": "2026-09-18T00:00:00+02:00",
+    "tribunal": "À l'Annexe du Tribunal Judiciaire de Nanterre (Hauts de Seine)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-10-22 14:30",
+    "dt_vente_limit": "2026-11-01",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Florence Fricaudet, membre de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
+    ],
+    "telephones": [
+      "09 72 53 65 89"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/00/40/vente-aux-encheres/une-piece/saint-cloud/hauts-de-seine/110040.html",
+    "id": "110040",
+    "mise_a_prix": 18000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 18001,
+    "ville": "Saint-Cloud",
+    "adresse": "14, rue du Mont Valérien",
+    "coords": {
+      "latitude": 48.8535614,
+      "longitude": 2.2162266
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une pièce"
+    ],
+    "description": [
+      "Une pièce de 10,10 m² , en rez-de-jardin numéro 1, 3ème porte à gauche en sortant de l'ascenseur B, avec droit de jouissance en commun aux wc, cabinet de toilette et douche situés près de la chaufferie Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 10.1,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "92064",
+    "code_postal": 92210,
+    "code_departement": "92",
+    "code_region": 11.0,
+    "nom_departement": "Hauts-de-Seine",
+    "nom_region": "Île-de-France"
+  },
+  "109618": {
+    "titre": "Annonce n°109618 : un studio à Courbevoie (Hauts-de-Seine), mise à prix : 90 000 €",
+    "date_publication": "2026-08-17T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Nanterre (Hauts de Seine)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-10-15 14:30",
+    "dt_vente_limit": "2026-10-25",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Sophie Jean, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/10/96/18/vente-aux-encheres/un-studio/courbevoie/hauts-de-seine/109618.html",
+    "id": "109618",
+    "mise_a_prix": 90000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 191000,
+    "ville": "Courbevoie",
+    "adresse": "4, rue Rouget de Lisle",
+    "coords": {
+      "latitude": 48.8980789,
+      "longitude": 2.2498314
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un studio",
+      "Une cave"
+    ],
+    "description": [
+      "Un studio de 30,65 m² , dans le bâtiment unique, escalier A, au 2ème étage, comprenant : entrée, séjour, cuisine, salle de bains, placard",
+      "Une cave au 1er sous-sol, n°7"
+    ],
+    "occupation": null,
+    "surface_m2": 30.65,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "92026",
+    "code_postal": 92400,
+    "code_departement": "92",
+    "code_region": 11.0,
+    "nom_departement": "Hauts-de-Seine",
     "nom_region": "Île-de-France"
   },
   "110202": {
@@ -3648,6 +3903,67 @@
     "nom_departement": "Somme",
     "nom_region": "Hauts-de-France"
   },
+  "110234": {
+    "titre": "Annonce n°110234 : une maison d'habitation à Huisseau-sur-Mauves (Loiret), mise à prix : 150 000 €",
+    "date_publication": "2026-10-10T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Paris",
+    "type_vente": "Vente aux enchères publiques en un lot de vente",
+    "dt_vente": "2026-12-03 14:00",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
+    ],
+    "telephones": [
+      "09 75 40 31 39"
+    ],
+    "documents": [
+      {
+        "type": "Cahier des conditions de vente",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/34/110234.000.001.a15c01f2b899.pdf"
+      },
+      {
+        "type": "PV descriptif",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/34/110234.000.002.41bec2303d0c.pdf"
+      }
+    ],
+    "url": "https://www.licitor.com/annonce/11/02/34/vente-aux-encheres/une-maison-d-habitation/huisseau-sur-mauves/loiret/110234.html",
+    "id": "110234",
+    "mise_a_prix": 150000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 113000,
+    "ville": "Huisseau-sur-Mauves (Loiret)",
+    "adresse": "103, impasse de Dourdaigne",
+    "coords": {
+      "latitude": 47.8893433,
+      "longitude": 1.7183471
+    },
+    "trib_anom": true,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 216,14 m² , comprenant : Au rez-de-chaussée : salon, cuisine, couloir, wc, salle de bains, séjour, chambre Mezzanine : palier, trois chambres, trois salles de douche, wc Local chaudière - Abri à bois - Dépendance - Cave - Garage Jardin d'agrément herbé et arboré Cadastrée section ZP 46 pour une contenance de 29a (2.900 m²) Les biens sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 216.14,
+    "stats_bien": {
+      "min": 1502,
+      "avg": 1970,
+      "max": 2652
+    },
+    "est_price_m2": 1970,
+    "code_insee": "45167",
+    "code_postal": 45130,
+    "code_departement": "45",
+    "code_region": 24.0,
+    "nom_departement": "Loiret",
+    "nom_region": "Centre-Val de Loire"
+  },
   "110074": {
     "titre": "Annonce n°110074 : une maison d'habitation à Noth (Creuse), mise à prix : 30 000 €",
     "date_publication": "2026-09-23T00:00:00+02:00",
@@ -3887,54 +4203,6 @@
     "est_price_m2": null,
     "code_insee": "87047",
     "code_postal": 87140,
-    "code_departement": "87",
-    "code_region": 75.0,
-    "nom_departement": "Haute-Vienne",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "109002": {
-    "titre": "Annonce n°109002 : une maison d'habitation à Limoges (Haute-Vienne), mise à prix : 45 000 €",
-    "date_publication": "2026-05-28T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Limoges (Haute Vienne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-07-06 14:30",
-    "dt_vente_limit": "2026-07-16",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Paul Gerardin, Avocat"
-    ],
-    "telephones": [
-      "05 55 33 56 81"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/90/02/vente-aux-encheres/une-maison-d-habitation/limoges/haute-vienne/109002.html",
-    "id": "109002",
-    "mise_a_prix": 45000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 46000,
-    "ville": "Limoges",
-    "adresse": "31B, rue du 19 mars 1962",
-    "coords": {
-      "latitude": 45.838974,
-      "longitude": 1.2665946
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison d'habitation"
-    ],
-    "description": [
-      "Une maison d'habitation"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "87085",
-    "code_postal": 87000,
     "code_departement": "87",
     "code_region": 75.0,
     "nom_departement": "Haute-Vienne",
