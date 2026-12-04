@@ -373,6 +373,54 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
+  "110854": {
+    "titre": "Annonce n°110854 : cinq logements à Paris 17ème, mise à prix : 990 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Paris",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-07 14:00",
+    "dt_vente_limit": "2027-01-17",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Maryvonne El-Assaad, Avocat"
+    ],
+    "telephones": [
+      "01 44 70 74 00"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/54/vente-aux-encheres/cinq-logements/paris-17eme/paris/110854.html",
+    "id": "110854",
+    "mise_a_prix": 990000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Paris 17ème",
+    "adresse": "81, rue des Moines",
+    "coords": {
+      "latitude": 48.8916321,
+      "longitude": 2.3217304
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 4 janvier 2027 de 13h à 14h",
+    "visite_dt": "2027-01-04 13:00",
+    "visite_state": 1,
+    "type": [
+      "Cinq logements"
+    ],
+    "description": [
+      "Cinq logements Garage Occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "75117",
+    "code_postal": 75017,
+    "code_departement": "75",
+    "code_region": 11.0,
+    "nom_departement": "Paris",
+    "nom_region": "Île-de-France"
+  },
   "110774": {
     "titre": "Annonce n°110774 : un studio à Paris 8ème, mise à prix : 1 200 000 €",
     "date_publication": "2026-11-27T00:00:00+01:00",
@@ -498,58 +546,6 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
-  "110437": {
-    "titre": "Annonce n°110437 : une chambre à Paris 11ème, mise à prix : 11 660 €",
-    "date_publication": "2026-10-27T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Paris, Parvis Robert Badinter, à Paris 17ème",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Laurence Bruguier-Crespy, Avocat"
-    ],
-    "telephones": [
-      "01 47 03 64 09"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/37/vente-aux-encheres/une-chambre/paris-11eme/paris/110437.html",
-    "id": "110437",
-    "mise_a_prix": 11660,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Paris 11ème",
-    "adresse": "4, impasse Daunay",
-    "coords": {
-      "latitude": 48.860157,
-      "longitude": 2.3867228
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 24 novembre 2026 de 12h à 13h",
-    "visite_dt": "2026-11-24 12:00",
-    "visite_state": 0,
-    "type": [
-      "Une chambre"
-    ],
-    "description": [
-      "Une chambre de 11,13 m² , au 2ème étage à gauche, comprenant : pièce unique avec coin kitchenette, salle d'eau avec wc Occupée au 13.05.2026 (date du PVD)"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 11.13,
-    "stats_bien": {
-      "min": 8300,
-      "avg": 9477,
-      "max": 10745
-    },
-    "est_price_m2": 9477,
-    "code_insee": "75111",
-    "code_postal": 75011,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
   "110674": {
     "titre": "Annonce n°110674 : un local commercial à Paris 11ème, mise à prix : 50 000 €",
     "date_publication": "2026-11-13T00:00:00+01:00",
@@ -663,117 +659,6 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
-  "110264": {
-    "titre": "Annonce n°110264 : une chambre à Paris 13ème, mise à prix : 10 000 €",
-    "date_publication": "2026-10-12T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques en un lot de vente",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
-    ],
-    "telephones": [
-      "09 75 40 31 39"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/64/110264.000.001.a927da689e6e.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/64/110264.000.002.57a57ac37899.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/02/64/vente-aux-encheres/une-chambre/paris-13eme/paris/110264.html",
-    "id": "110264",
-    "mise_a_prix": 10000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Paris 13ème",
-    "adresse": "70, bd Vincent Auriol",
-    "coords": {
-      "latitude": 48.8343849,
-      "longitude": 2.3656845
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 24 novembre 2026 de 16h à 17h",
-    "visite_dt": "2026-11-24 16:00",
-    "visite_state": 0,
-    "type": [
-      "Une chambre"
-    ],
-    "description": [
-      "Une chambre de 16,18 m² , au 1er étage, porte face gauche en arrivant sur le palier depuis l'ascenseur, portant le n°5, comprenant : entrée avec placard, une salle de bains avec wc Droit à la jouissance exclusive d'un balcon Le bien est libre de toute occupation"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 16.18,
-    "stats_bien": {
-      "min": 6541,
-      "avg": 7460,
-      "max": 8731
-    },
-    "est_price_m2": 7460,
-    "code_insee": "75113",
-    "code_postal": 75013,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "110466": {
-    "titre": "Annonce n°110466 : un appartement en duplex à Paris 13ème, mise à prix : 400 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Arnaud Cermolacce, Avocat"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/66/vente-aux-encheres/un-appartement-en-duplex/paris-13eme/paris/110466.html",
-    "id": "110466",
-    "mise_a_prix": 400000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Paris 13ème",
-    "adresse": "2, rue de Tolbiac",
-    "coords": {
-      "latitude": 48.8304787,
-      "longitude": 2.3763282
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement en duplex"
-    ],
-    "description": [
-      "Un appartement en duplex de 114,48 m², aux 10ème et 11ème étages, de cinq pièces principales La jouissance exclusive d'une terrasse"
-    ],
-    "occupation": null,
-    "surface_m2": 114.48,
-    "stats_bien": {
-      "min": 7911,
-      "avg": 9150,
-      "max": 10969
-    },
-    "est_price_m2": 9150,
-    "code_insee": "75113",
-    "code_postal": 75013,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
   "110675": {
     "titre": "Annonce n°110675 : un bâtiment à Paris 13ème, mise à prix : 2 146 100 €",
     "date_publication": "2026-11-13T00:00:00+01:00",
@@ -822,68 +707,49 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
-  "110232": {
-    "titre": "Annonce n°110232 : un studio à Paris 14ème, mise à prix : 80 000 €",
-    "date_publication": "2026-10-09T00:00:00+02:00",
+  "110853": {
+    "titre": "Annonce n°110853 : un appartement à Paris 14ème, mise à prix : 46 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
     "tribunal": "Tribunal Judiciaire de Paris",
     "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
+    "dt_vente": "2027-01-07 14:00",
+    "dt_vente_limit": "2027-01-17",
     "sell_state": 0,
     "avocats": [
-      "Maître Julie Couturier, membre de JCD Avocats, Avocat"
+      "Maître Cécile Lemaistre-Bonnemay, Avocat"
     ],
-    "telephones": [
-      "01 89 40 84 18"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/32/110232.000.001.ab381264cf11.pdf"
-      },
-      {
-        "type": "Certificat de superficie",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/32/110232.000.002.41c557727c14.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/32/110232.000.003.5c3515b5351f.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/02/32/vente-aux-encheres/un-studio/paris-14eme/paris/110232.html",
-    "id": "110232",
-    "mise_a_prix": 80000,
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/53/vente-aux-encheres/un-appartement/paris-14eme/paris/110853.html",
+    "id": "110853",
+    "mise_a_prix": 46000,
     "est_price": null,
-    "fac_baisse": false,
+    "fac_baisse": null,
     "prix_final": null,
     "ville": "Paris 14ème",
-    "adresse": "121, av. du Général Leclerc 70, rue du Père Corentin",
+    "adresse": "14, rue du Commandeur 27-29, rue Bezout",
     "coords": {
-      "latitude": 48.8238983,
-      "longitude": 2.3261292
+      "latitude": 48.8285065,
+      "longitude": 2.3307743
     },
     "trib_anom": false,
-    "visite": "Visite sur place jeudi 19 novembre 2026 de 10h30 à 11h30",
-    "visite_dt": "2026-11-19 10:30",
-    "visite_state": 0,
+    "visite": "Visite sur place lundi 4 janvier 2027 de 10h30 à 11h30",
+    "visite_dt": "2027-01-04 10:30",
+    "visite_state": 1,
     "type": [
-      "Un studio",
-      "Une cave",
-      "Deux parkings"
+      "Un appartement"
     ],
     "description": [
-      "Un studio de 25,72 m² , bâtiment 1, escalier A, au 12ème étage, 2ème porte à gauche, comprenant : une pièce principale à usage de séjour et de chambre, une kitchenette, une salle de bains avec wc, rangements, balconnet",
-      "Une cave bâtiment III, escalier A, au 1er sous-sol",
-      "Deux parkings bâtiment III, escalier A et B, au 2ème sous-sol Les biens seraient occupés"
+      "Un appartement de 104,96 m², bâtiment B, escalier B, au 1er étage, porte droite, comprenant : entrée, salon, bureau, deux chambres, cuisine, couloir, dressing, salle de bains, salle d'eau, wc Box, cave Occupé"
     ],
     "occupation": "Occupé",
-    "surface_m2": 25.72,
+    "surface_m2": 104.96,
     "stats_bien": {
-      "min": 7503,
-      "avg": 8553,
-      "max": 10312
+      "min": 8125,
+      "avg": 9483,
+      "max": 10960
     },
-    "est_price_m2": 8553,
+    "est_price_m2": 9483,
     "code_insee": "75114",
     "code_postal": 75014,
     "code_departement": "75",
@@ -995,74 +861,6 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
-  "110196": {
-    "titre": "Annonce n°110196 : une maison principale à Marnes-la-Coquette (Hauts-de-Seine), mise à prix : 2 900 000 €",
-    "date_publication": "2026-10-05T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Nanterre (Hauts de Seine)",
-    "type_vente": "Vente aux enchères publiques sur licitation en un lot",
-    "dt_vente": "2026-12-03 14:30",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Sophie Jean, Avocat",
-      "Maître Stéphanie Dalet-Venot, Avocat"
-    ],
-    "telephones": [],
-    "documents": [
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/96/110196.000.001.5bd10d1ad328.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/01/96/110196.000.002.680930ed9af3.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/01/96/vente-aux-encheres/une-maison-principale/marnes-la-coquette/hauts-de-seine/110196.html",
-    "id": "110196",
-    "mise_a_prix": 2900000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Marnes-la-Coquette",
-    "adresse": "5, rue Georges et Xavier Schlumberger",
-    "coords": {
-      "latitude": 48.8300285,
-      "longitude": 2.1763844
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 17 novembre 2026 de 14h à 16h",
-    "visite_dt": "2026-11-17 14:00",
-    "visite_state": 0,
-    "type": [
-      "Une maison principale",
-      "UNE MAISON ANNEXE",
-      "Un jardin",
-      "Caves",
-      "Une chaufferie"
-    ],
-    "description": [
-      "Une maison principale de 621,59 m² , élevée sur sous-sol d'un rez-de-chaussée et trois étages",
-      "UNE MAISON ANNEXE composée d'un rez-de-chaussée servant de garage et d'un étage La moitié indivise d'un chemin",
-      "Un jardin de 5.300 m²",
-      "Caves",
-      "Une chaufferie Cadastrés section AD n°255, lieudit \"5 rue G et X Schlumberger\" pour 81a"
-    ],
-    "occupation": null,
-    "surface_m2": 626.89,
-    "stats_bien": {
-      "min": 6749,
-      "avg": 7988,
-      "max": 10486
-    },
-    "est_price_m2": 7988,
-    "code_insee": "92047",
-    "code_postal": 92430,
-    "code_departement": "92",
-    "code_region": 11.0,
-    "nom_departement": "Hauts-de-Seine",
-    "nom_region": "Île-de-France"
-  },
   "110449": {
     "titre": "Annonce n°110449 : un appartement à Chaville (Hauts-de-Seine), mise à prix : 206 500 €",
     "date_publication": "2026-10-31T00:00:00+01:00",
@@ -1093,7 +891,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 de 9h30 à 10h30",
     "visite_dt": "2026-12-02 09:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement",
       "Une cave",
@@ -1847,7 +1645,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 14h à 14h30",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une seule unité d'habitation"
     ],
@@ -1900,7 +1698,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 à 10h",
     "visite_dt": "2026-12-02 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un pavillon"
     ],
@@ -2269,6 +2067,116 @@
     "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
+  "110814": {
+    "titre": "Annonce n°110814 : un appartement à La Courneuve (Seine-Saint-Denis), mise à prix : 28 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2027-01-05 14:00",
+    "dt_vente_limit": "2027-01-15",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Anne Sevin, de la SCP Martins - Sevin, Avocat associé",
+      "SELAS Realyze, Avocats"
+    ],
+    "telephones": [
+      "01 48 55 10 88",
+      "01 43 87 73 07"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/14/vente-aux-encheres/un-appartement/la-courneuve/seine-saint-denis/110814.html",
+    "id": "110814",
+    "mise_a_prix": 28000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "La Courneuve",
+    "adresse": "25, rue Edgard Quinet",
+    "coords": {
+      "latitude": 48.9310837,
+      "longitude": 2.3958912
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 22 décembre 2026 à 11h",
+    "visite_dt": "2026-12-22 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement",
+      "Une cave"
+    ],
+    "description": [
+      "Un appartement de 62,11 m² , escalier 0, au 1er étage à droite, comprenant : entrée, salon/séjour, trois chambres, cuisine, salle d'eau avec wc, débarras, dégagement, un placard",
+      "Une cave au sous-sol Les lieux sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 62.11,
+    "stats_bien": {
+      "min": 1819,
+      "avg": 2371,
+      "max": 3134
+    },
+    "est_price_m2": 2371,
+    "code_insee": "93027",
+    "code_postal": 93120,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110855": {
+    "titre": "Annonce n°110855 : un appartement à Saint-Denis (Seine-Saint-Denis), mise à prix : 50 050 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
+    "type_vente": "Vente aux enchères publiques sur surenchère",
+    "dt_vente": "2027-01-06 09:30",
+    "dt_vente_limit": "2027-01-16",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Marie Lardemelle, Avocat",
+      "Maître Élisa Gueilhers, de la SELARLU Élisa Gueilhers Avocat, Avocat"
+    ],
+    "telephones": [
+      "07 63 33 53 86",
+      "01 88 60 37 37"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/55/vente-aux-encheres/un-appartement/saint-denis/seine-saint-denis/110855.html",
+    "id": "110855",
+    "mise_a_prix": 50050,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Saint-Denis (Seine-Saint-Denis)",
+    "adresse": "3, 5, et 7, rue des Boucheries",
+    "coords": {
+      "latitude": 48.9353943,
+      "longitude": 2.3567176
+    },
+    "trib_anom": true,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 33,17 m², de deux pièces, comprenant : pièce principale avec kitchenette, chambre, salle d'eau avec wc Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 33.17,
+    "stats_bien": {
+      "min": 3266,
+      "avg": 4101,
+      "max": 4754
+    },
+    "est_price_m2": 4101,
+    "code_insee": "93066",
+    "code_postal": 93200,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
   "110778": {
     "titre": "Annonce n°110778 : un appartement à Neuilly-Plaisance (Seine-Saint-Denis), mise à prix : 10 000 €",
     "date_publication": "2026-12-01T00:00:00+01:00",
@@ -2438,7 +2346,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 de 16h à 17h (se présenter sur place sans rendez-vous préalable)",
     "visite_dt": "2026-12-02 16:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -2915,7 +2823,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 de 8h30 à 9h30",
     "visite_dt": "2026-12-02 08:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement",
       "Une cave",
@@ -3335,7 +3243,7 @@
     "fac_baisse": null,
     "prix_final": null,
     "ville": "Vincennes",
-    "adresse": "98, rue de Montreuil",
+    "adresse": "98 bis, rue de Montreuil",
     "coords": {
       "latitude": 48.8509903,
       "longitude": 2.4347606
@@ -4089,6 +3997,63 @@
     "nom_departement": "Essonne",
     "nom_region": "Île-de-France"
   },
+  "110812": {
+    "titre": "Annonce n°110812 : une maison individuelle à Pecqueuse (Essonne), mise à prix : 110 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Évry-Courcouronnes (Essonne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-13 10:00",
+    "dt_vente_limit": "2027-01-23",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Philippe Mialet, membre de la SELAS Mialet - Ameziane, Avocat",
+      "Maître Armelle Philippon-Maisant, membre de la SCP Maisant Associés, Avocat"
+    ],
+    "telephones": [
+      "01 53 81 50 22"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/12/vente-aux-encheres/une-maison-individuelle/pecqueuse/essonne/110812.html",
+    "id": "110812",
+    "mise_a_prix": 110000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Pecqueuse",
+    "adresse": "5, rue des Clématites",
+    "coords": {
+      "latitude": 48.6454773,
+      "longitude": 2.0552869
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 4 janvier 2027 à 14h",
+    "visite_dt": "2027-01-04 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison individuelle",
+      "Un jardin",
+      "Une terrasse"
+    ],
+    "description": [
+      "Une maison individuelle de 258,60 m² (hors sous-sol) - surface au sol totale de 476,82 m², comprenant : Au sous-sol (202,28 m²) : garage, 2ème espace Au rez-de-chaussée : entrée, salon-séjour avec cuisine ouverte, 2nd séjour, wc, suite parentale avec salle d'eau attenante, dressing, salle d'eau avec wc, buanderie, placards À l'étage : mezzanine, six chambres dont deux suites parentales, l'une avec salle de bains attenantes et wc et deux autres chambres avec salle de bains commune, salle d'eau, deux wc",
+      "Un jardin",
+      "Une terrasse Sur un terrain de 10a 96a Occupée au 03/04/2026 (date du PVD)"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 735.4200000000001,
+    "stats_bien": {
+      "min": 2761,
+      "avg": 3317,
+      "max": 4268
+    },
+    "est_price_m2": 3317,
+    "code_insee": "91482",
+    "code_postal": 91470,
+    "code_departement": "91",
+    "code_region": 11.0,
+    "nom_departement": "Essonne",
+    "nom_region": "Île-de-France"
+  },
   "110807": {
     "titre": "Annonce n°110807 : une maison à Gif-sur-Yvette (Essonne), mise à prix : 424 000 €",
     "date_publication": "2026-12-01T00:00:00+01:00",
@@ -4246,7 +4211,7 @@
     "trib_anom": false,
     "visite": "Visites sur place jeudi 3 décembre 2026 de 9h à 11h et de 11h30 à 13h30",
     "visite_dt": "2026-12-03 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation",
       "Jardin avec terrasse"
@@ -4403,7 +4368,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place jeudi 3 décembre 2026 de 14h à 16h et mardi 8 décembre 2026 de 14h à 16h",
-    "visite_dt": "2026-12-03 14:00",
+    "visite_dt": "2026-12-08 14:00",
     "visite_state": 1,
     "type": [
       "Une maison d'habitation"
@@ -4709,6 +4674,62 @@
     "nom_departement": "Yvelines",
     "nom_region": "Île-de-France"
   },
+  "110817": {
+    "titre": "Annonce n°110817 : une maison d'habitation à Houilles (Yvelines), mise à prix : 166 100 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
+    "type_vente": "Vente aux enchères publiques sur licitation et sur surenchère en un seul lot",
+    "dt_vente": "2027-02-03 09:30",
+    "dt_vente_limit": "2027-02-13",
+    "sell_state": 0,
+    "avocats": [
+      "Maître François Perrault, membre de la SELARL Mayet - Perrault, Avocat"
+    ],
+    "telephones": [
+      "01 39 20 36 90"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/17/vente-aux-encheres/une-maison-d-habitation/houilles/yvelines/110817.html",
+    "id": "110817",
+    "mise_a_prix": 166100,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Houilles",
+    "adresse": "43, rue Faidherbe",
+    "coords": {
+      "latitude": 48.9269562,
+      "longitude": 2.1983063
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation",
+      "jardin",
+      "terrasse"
+    ],
+    "description": [
+      "Une maison d'habitation avec",
+      "jardin et",
+      "terrasse Les lieux sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 4947,
+      "avg": 5727,
+      "max": 7368
+    },
+    "est_price_m2": 5727,
+    "code_insee": "78311",
+    "code_postal": 78800,
+    "code_departement": "78",
+    "code_region": 11.0,
+    "nom_departement": "Yvelines",
+    "nom_region": "Île-de-France"
+  },
   "110276": {
     "titre": "Annonce n°110276 : un appartement à Cergy (Val-d'Oise), mise à prix : 70 000 €",
     "date_publication": "2026-10-14T00:00:00+02:00",
@@ -4725,16 +4746,20 @@
     ],
     "documents": [
       {
+        "type": "Cahier des conditions de vente",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.001.f07511800ce0.pdf"
+      },
+      {
         "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.001.b4e48bbf7171.pdf"
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.002.b4e48bbf7171.pdf"
       },
       {
         "type": "ERP",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.002.75c32ece028d.pdf"
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.003.75c32ece028d.pdf"
       },
       {
         "type": "DPE",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.003.bc09108cf312.pdf"
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/76/110276.000.004.bc09108cf312.pdf"
       }
     ],
     "url": "https://www.licitor.com/annonce/11/02/76/vente-aux-encheres/un-appartement/cergy/val-d-oise/110276.html",
@@ -4764,11 +4789,11 @@
     "occupation": null,
     "surface_m2": 46.2,
     "stats_bien": {
-      "min": 2128,
-      "avg": 2568,
-      "max": 3206
+      "min": 2099,
+      "avg": 2554,
+      "max": 3167
     },
-    "est_price_m2": 2568,
+    "est_price_m2": 2554,
     "code_insee": "95127",
     "code_postal": 95000,
     "code_departement": "95",
@@ -5398,6 +5423,106 @@
     "nom_departement": "Val-d'Oise",
     "nom_region": "Île-de-France"
   },
+  "110772": {
+    "titre": "Annonce n°110772 : un appartement à Argenteuil (Val-d'Oise), mise à prix : 20 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
+    "type_vente": "Vente aux enchères publiques en deux lots",
+    "dt_vente": "2027-01-12 14:00",
+    "dt_vente_limit": "2027-01-22",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Paul Buisson, Buisson Alaimo Associés, Avocat"
+    ],
+    "telephones": [
+      "01 34 20 15 64"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/07/72/vente-aux-encheres/un-appartement/argenteuil/val-d-oise/110772.html",
+    "id": "110772",
+    "mise_a_prix": 20000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Argenteuil",
+    "adresse": "1, rue Antonin Georges Belin",
+    "coords": {
+      "latitude": 48.9440804,
+      "longitude": 2.2499835
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 6 janvier 2027 de 10h à 11h",
+    "visite_dt": "2027-01-06 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 46,63 m² , bâtiment A, escalier B, au 1er étage, porte gauche, comprenant : pièce principale en entrant, deux chambres, cuisine, salle de douche avec wc Loué au 16.12.2025 (date du PVD)"
+    ],
+    "occupation": null,
+    "surface_m2": 46.63,
+    "stats_bien": {
+      "min": 2214,
+      "avg": 2822,
+      "max": 3750
+    },
+    "est_price_m2": 2822,
+    "code_insee": "95018",
+    "code_postal": 95100,
+    "code_departement": "95",
+    "code_region": 11.0,
+    "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
+  "110772_1": {
+    "titre": "Annonce n°110772 : un appartement à Argenteuil (Val-d'Oise), mise à prix : 20 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
+    "type_vente": "Vente aux enchères publiques en deux lots",
+    "dt_vente": "2027-01-12 14:00",
+    "dt_vente_limit": "2027-01-22",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Paul Buisson, Buisson Alaimo Associés, Avocat"
+    ],
+    "telephones": [
+      "01 34 20 15 64"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/07/72/vente-aux-encheres/un-appartement/argenteuil/val-d-oise/110772.html",
+    "id": "110772_1",
+    "mise_a_prix": 20000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Argenteuil",
+    "adresse": "70, rue Paul Vaillant Couturier",
+    "coords": {
+      "latitude": 48.9439163,
+      "longitude": 2.2499888
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 6 janvier 2027 de 10h à 11h",
+    "visite_dt": "2027-01-06 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 43,56 m² (hors superficie < à 1,80 m de 15,24 m²), bâtiment B, escalier C, au 3ème étage, face, sur deux niveaux, comprenant : Au 1er niveau : couloir d'entrée, séjour avec cuisine ouverte, salle de douche avec wc, chambre, escalier Au 2nd niveau : une chambre Loué au 19.12.2025 (date du PVD)"
+    ],
+    "occupation": null,
+    "surface_m2": 58.800000000000004,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "95018",
+    "code_postal": 95100,
+    "code_departement": "95",
+    "code_region": 11.0,
+    "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
   "110723": {
     "titre": "Annonce n°110723 : un appartement à Eaubonne (Val-d'Oise), mise à prix : 25 000 €",
     "date_publication": "2026-11-21T00:00:00+01:00",
@@ -5520,405 +5645,67 @@
     "nom_departement": "Val-d'Oise",
     "nom_region": "Île-de-France"
   },
-  "110320": {
-    "titre": "Annonce n°110320 : un appartement à Torcy (Seine-et-Marne), mise à prix : 23 000 €",
-    "date_publication": "2026-10-20T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
+  "110813": {
+    "titre": "Annonce n°110813 : un appartement de cinq pièces en duplex à Cergy (Val-d'Oise), mise à prix : 45 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
+    "type_vente": "Vente aux enchères publiques en un seul lot",
+    "dt_vente": "2027-02-02 14:00",
+    "dt_vente_limit": "2027-02-12",
     "sell_state": 0,
     "avocats": [
-      "Maître Jean-Charles Negrevergne, de la SELAS Negrevergne - Fontaine - Desenlis, Avocat",
-      "Maître Adèle Orzoni, membre de la SELARL BJA, Avocat associée"
+      "Maître Pascal Pibault, membre de la SCP PMH et Associés, Avocat"
     ],
     "telephones": [
-      "01 64 34 93 45",
-      "01 84 25 34 30"
+      "01 34 35 34 35"
     ],
     "documents": [
       {
         "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/03/20/110320.000.001.bd58e8b3911a.pdf"
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/08/13/110813.000.001.19daf77d5e1c.pdf"
       },
       {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/03/20/110320.000.002.e07dd27d5ee9.pdf"
+        "type": "Cahier des conditions de vente et Diagnostics",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/08/13/110813.000.002.ad6b0df9fb6b.pdf"
       }
     ],
-    "url": "https://www.licitor.com/annonce/11/03/20/vente-aux-encheres/un-appartement/torcy/seine-et-marne/110320.html",
-    "id": "110320",
-    "mise_a_prix": 23000,
+    "url": "https://www.licitor.com/annonce/11/08/13/vente-aux-encheres/un-appartement-de-cinq-pieces-en-duplex/cergy/val-d-oise/110813.html",
+    "id": "110813",
+    "mise_a_prix": 45000,
     "est_price": null,
     "fac_baisse": false,
     "prix_final": null,
-    "ville": "Torcy",
-    "adresse": "8, rue de la Fontaine",
+    "ville": "Cergy",
+    "adresse": "Résidence Clos Perrault 8, rue du Gerfaut",
     "coords": {
-      "latitude": 48.844265,
-      "longitude": 2.6529257
+      "latitude": 49.0458488,
+      "longitude": 2.0351832
     },
     "trib_anom": false,
-    "visite": "Visite sur place jeudi 19 novembre 2026 de 8h30 à 9h30",
-    "visite_dt": "2026-11-19 08:30",
-    "visite_state": 0,
+    "visite": "Visite sur place jeudi 28 janvier 2027 de 11h à 12h, à la diligence de la SAS Axe Legal , Commissaires de Justice à Argenteuil (95) Tél. : 01 34 41 76 20",
+    "visite_dt": "2027-01-28 11:00",
+    "visite_state": 1,
     "type": [
-      "Un appartement",
-      "Un emplacement de garage"
+      "Un appartement de cinq pièces en duplex",
+      "Un emplacement de stationnement"
     ],
     "description": [
-      "Un appartement de 85,60 m² , au 2ème étage, porte gauche, comprenant : entrée-couloir de distribution, séjour, trois chambres, cuisine, wc, salle d'eau, placards",
-      "Un emplacement de garage privatif Occupé au 04.03.2025 (date du PVD)"
+      "Un appartement de cinq pièces en duplex Superficie privative mesurée : 101,67 m² (hors annexes de 7,67 m²) situé au rez-de-chaussée et au 1er étage d'un bâtiment élevé de quatre étages sur rez-de-chaussée, édifié en 1982, comprenant selon le procès-verbal descriptif dressé le 11 août 2025 par la SAS Axe Legal, Commissaires de Justice à Argenteuil (95) : Au rez-de-chaussée : une entrée, une salle de séjour avec accès à une terrasse, un dégagement, des toilettes, une chambre et une cuisine Au 1er étage : un couloir desservant trois chambres, un coin toilettes et une salle de bain, ainsi qu'un balcon Lot n°46",
+      "Un emplacement de stationnement situé dans le parking souterrain de la résidence, accessible par le 1 rue de l'Hélice Lot n°113 Gros oeuvre en béton, façades enduites, toiture terrasse. Menuiseries extérieures en PVC à double vitrage. Chauffage collectif par réseau de chaleur urbain. Lots comportant les 23/1.000èmes et le 1/1.000ème des parties communes générales de l'ensemble immobilier en copropriété cadastré section CZ n°98 (29a 12ca) Les lieux seraient occupés, sans aucune garantie à ce sujet, aussi l'adjudicataire devra faire son affaire personnelle de toute occupation au moment de la vente"
     ],
     "occupation": "Occupé",
-    "surface_m2": 85.6,
+    "surface_m2": 7.67,
     "stats_bien": {
-      "min": 2265,
-      "avg": 2620,
-      "max": 3079
+      "min": 2124,
+      "avg": 2456,
+      "max": 3113
     },
-    "est_price_m2": 2620,
-    "code_insee": "77468",
-    "code_postal": 77200,
-    "code_departement": "77",
+    "est_price_m2": 2456,
+    "code_insee": "95127",
+    "code_postal": 95000,
+    "code_departement": "95",
     "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110417": {
-    "titre": "Annonce n°110417 : un bâtiment à Mortcerf (Seine-et-Marne), mise à prix : 83 300 €",
-    "date_publication": "2026-10-22T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Jean-Charles Negrevergne, du Cabinet Negrevergne - Fontaine - Desenlis, Avocat",
-      "Maître Magali Tardieu-Confavreux, Avocat"
-    ],
-    "telephones": [
-      "01 64 34 14 07",
-      "01 58 56 75 12"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/17/110417.000.001.50f6c7485bd5.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/17/110417.000.002.19b15cdca2c5.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/17/110417.000.003.510506fd4438.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/04/17/vente-aux-encheres/un-batiment/mortcerf/seine-et-marne/110417.html",
-    "id": "110417",
-    "mise_a_prix": 83300,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Mortcerf",
-    "adresse": "17 bis, rue des Vallées",
-    "coords": {
-      "latitude": 48.7903366,
-      "longitude": 2.9110639
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 20 novembre 2026 à 10h",
-    "visite_dt": "2026-11-20 10:00",
-    "visite_state": 0,
-    "type": [
-      "Un bâtiment"
-    ],
-    "description": [
-      "Un bâtiment de 1.038,06 m² , avec partie à usage d'entrepôt et partie à usage d'habitation , composé de : Habitation : entrée/séjour/cuisine, couloir, trois chambres, wc, salle de bains Cinq entrepôts Garage, cave Cadastré section B n°403 pour 36a 8ca Ce bien est inoccupé"
-    ],
-    "occupation": "Libre",
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "77318",
-    "code_postal": 77163,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110425": {
-    "titre": "Annonce n°110425 : un pavillon à Chamigny (Seine-et-Marne), mise à prix : 66 000 €",
-    "date_publication": "2026-10-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Emmanuel Vautier, de la SELARL Lexialis, Avocat associé"
-    ],
-    "telephones": [
-      "01 64 33 96 66"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/25/110425.000.001.9733bd2226f2.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/25/110425.000.002.311b943cfbaf.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/04/25/vente-aux-encheres/un-pavillon/chamigny/seine-et-marne/110425.html",
-    "id": "110425",
-    "mise_a_prix": 66000,
-    "est_price": null,
-    "fac_baisse": false,
-    "prix_final": null,
-    "ville": "Chamigny",
-    "adresse": "Domaine de Tanqueux 12, Villa de l'Ibis Rouge",
-    "coords": {
-      "latitude": 48.9705696,
-      "longitude": 3.1383946
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mercredi 25 novembre 2026 à 14h",
-    "visite_dt": "2026-11-25 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un pavillon",
-      "Un jardin",
-      "Un abri de jardin"
-    ],
-    "description": [
-      "Un pavillon de 82,66 m² , comprenant : sas d'entrée, entrée, séjour-salon, cuisine, wc, salle de bains, trois chambres, balcon Au sous-sol : garage, buanderie Chauffage à air pulsé et électrique",
-      "Un jardin",
-      "Un abri de jardin Cadastré AT, n°224, 12 Villa de l'Ibis Rouge, 9a 38ca Le bien est occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 82.66,
-    "stats_bien": {
-      "min": 1886,
-      "avg": 2426,
-      "max": 3204
-    },
-    "est_price_m2": 2426,
-    "code_insee": "77078",
-    "code_postal": 77260,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110433": {
-    "titre": "Annonce n°110433 : une maison d'habitation à Villeparisis (Seine-et-Marne), mise à prix : 104 000 €",
-    "date_publication": "2026-10-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELAS Negrevergne - Fontaine - Desenlis, Avocats"
-    ],
-    "telephones": [
-      "01 64 34 93 45"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/33/vente-aux-encheres/une-maison-d-habitation/villeparisis/seine-et-marne/110433.html",
-    "id": "110433",
-    "mise_a_prix": 104000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Villeparisis",
-    "adresse": "46T, av. du Poitou",
-    "coords": {
-      "latitude": 48.9475327,
-      "longitude": 2.6168408
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place lundi 23 novembre 2026 de 15h à 16h",
-    "visite_dt": "2026-11-23 15:00",
-    "visite_state": 0,
-    "type": [
-      "Une maison d'habitation",
-      "Un passage"
-    ],
-    "description": [
-      "Une maison d'habitation Superficie : 160,48 m² élevée sur sous-sol DPE : C Cadastrée section AE n°372, lieudit \"46C av. du Poitou\" pour 8a 84ca",
-      "Un passage Cadastré section AE n°560, lieudit \"46 av. du Poitou\" pour 1a 9ca et AE n°562, lieudit \"46 av. du Poitou\" pour 1a 34ca"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 2818,
-      "avg": 3393,
-      "max": 4227
-    },
-    "est_price_m2": 3393,
-    "code_insee": "77514",
-    "code_postal": 77270,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110434": {
-    "titre": "Annonce n°110434 : un appartement à Chelles (Seine-et-Marne), mise à prix : 23 000 €",
-    "date_publication": "2026-10-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELAS Negrevergne - Fontaine - Desenlis, Avocats"
-    ],
-    "telephones": [
-      "01 64 34 93 45"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/34/vente-aux-encheres/un-appartement/chelles/seine-et-marne/110434.html",
-    "id": "110434",
-    "mise_a_prix": 23000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Chelles",
-    "adresse": "1, square des Aulnes",
-    "coords": {
-      "latitude": 48.8840179,
-      "longitude": 2.5826867
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 20 novembre 2026 à 14h",
-    "visite_dt": "2026-11-20 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement",
-      "Un parking"
-    ],
-    "description": [
-      "Un appartement Superficie : 67,81 m² DPE : E Lot 1.301",
-      "Un parking Lot 2.204 Dans un ensemble immobilier soumis au statut de la copropriété figurant au cadastre section BP n°42 lieudit \"La Noue Brossard\" 1, square des Aulnes et 1, av. du Bois Madame pour une surface de 7ha 77a 98ca"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 1866,
-      "avg": 2350,
-      "max": 2830
-    },
-    "est_price_m2": 2350,
-    "code_insee": "77108",
-    "code_postal": 77500,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110435": {
-    "titre": "Annonce n°110435 : une villa accolée duplex à Montévrain (Seine-et-Marne), mise à prix : 28 200 €",
-    "date_publication": "2026-10-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELAS Negrevergne - Fontaine - Desenlis, Avocats"
-    ],
-    "telephones": [
-      "01 64 34 93 45"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/35/vente-aux-encheres/une-villa-accolee-duplex/montevrain/seine-et-marne/110435.html",
-    "id": "110435",
-    "mise_a_prix": 28200,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Montévrain",
-    "adresse": "Lieudit La Charbonnière",
-    "coords": {
-      "latitude": 48.8536606,
-      "longitude": 2.7690797
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 24 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-24 11:00",
-    "visite_state": 0,
-    "type": [
-      "Une villa accolée duplex",
-      "Un parking"
-    ],
-    "description": [
-      "Une villa accolée duplex Superficie : 65,07 m² DPE : D Lot 905",
-      "Un parking Lot 2.157 Dans un ensemble immobilier dénommé \"Les Jardins de Montévrain\" soumis au régime de la copropriété et figurant au cadastre section C n°939 et 941 pour une surface de 2ha 73a 77ca"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "77307",
-    "code_postal": 77144,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110436": {
-    "titre": "Annonce n°110436 : un local à Iverny (Seine-et-Marne), mise à prix : 25 000 €",
-    "date_publication": "2026-10-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-12-03 10:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELAS Negrevergne - Fontaine - Desenlis, Avocats"
-    ],
-    "telephones": [
-      "01 64 34 93 45"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/36/vente-aux-encheres/un-local/iverny/seine-et-marne/110436.html",
-    "id": "110436",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Iverny",
-    "adresse": "2, rue du Tillet",
-    "coords": {
-      "latitude": 49.0003281,
-      "longitude": 2.7885742
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 20 novembre 2026 à 8h30",
-    "visite_dt": "2026-11-20 08:30",
-    "visite_state": 0,
-    "type": [
-      "Un local",
-      "Trois emplacements de stationnement"
-    ],
-    "description": [
-      "Un local Superficie : 54,15 m² DPE : non renseigné divisé en deux parties",
-      "Trois emplacements de stationnement Au sein d'une copropriété cadastrée section B n°47 constituant les lots 1, 11, 12 et 13"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "77233",
-    "code_postal": 77165,
-    "code_departement": "77",
-    "code_region": 11.0,
-    "nom_departement": "Seine-et-Marne",
+    "nom_departement": "Val-d'Oise",
     "nom_region": "Île-de-France"
   },
   "110393": {
@@ -6005,7 +5792,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 à 14h30 précises",
     "visite_dt": "2026-12-02 14:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une propriété"
     ],
@@ -6081,207 +5868,6 @@
     "code_region": 11.0,
     "nom_departement": "Seine-et-Marne",
     "nom_region": "Île-de-France"
-  },
-  "110292": {
-    "titre": "Annonce n°110292 : une maison à usage d'habitation à Lille (Nord), mise à prix : 90 000 €",
-    "date_publication": "2026-10-14T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lille (Nord)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 14:00",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
-      "Maître Geneviève Ferretti, Avocat"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/92/vente-aux-encheres/une-maison-a-usage-d-habitation/lille/nord/110292.html",
-    "id": "110292",
-    "mise_a_prix": 90000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Lille",
-    "adresse": "3, impasse Blériot",
-    "coords": {
-      "latitude": 50.6161156,
-      "longitude": 3.0270188
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mercredi 18 novembre 2026 de 14h30 à 15h30",
-    "visite_dt": "2026-11-18 14:30",
-    "visite_state": 0,
-    "type": [
-      "Une maison à usage d'habitation"
-    ],
-    "description": [
-      "Une maison à usage d'habitation"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 1943,
-      "avg": 2502,
-      "max": 3394
-    },
-    "est_price_m2": 2502,
-    "code_insee": "59350",
-    "code_postal": 59000,
-    "code_departement": "59",
-    "code_region": 32.0,
-    "nom_departement": "Nord",
-    "nom_region": "Hauts-de-France"
-  },
-  "110293": {
-    "titre": "Annonce n°110293 : une maison à usage d'habitation à Lille (Nord), mise à prix : 85 000 €",
-    "date_publication": "2026-10-14T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lille (Nord)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 14:00",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
-      "Maître Geneviève Ferretti, Avocat"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/93/vente-aux-encheres/une-maison-a-usage-d-habitation/lille/nord/110293.html",
-    "id": "110293",
-    "mise_a_prix": 85000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Lille",
-    "adresse": "2, impasse Blériot",
-    "coords": {
-      "latitude": 50.6163673,
-      "longitude": 3.0269976
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mercredi 18 novembre 2026 de 14h30 à 15h30",
-    "visite_dt": "2026-11-18 14:30",
-    "visite_state": 0,
-    "type": [
-      "Une maison à usage d'habitation"
-    ],
-    "description": [
-      "Une maison à usage d'habitation"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 1902,
-      "avg": 2470,
-      "max": 3280
-    },
-    "est_price_m2": 2470,
-    "code_insee": "59350",
-    "code_postal": 59000,
-    "code_departement": "59",
-    "code_region": 32.0,
-    "nom_departement": "Nord",
-    "nom_region": "Hauts-de-France"
-  },
-  "110354": {
-    "titre": "Annonce n°110354 : des surfaces aménagées en entrepôt à Roubaix (Nord), mise à prix : 15 000 €",
-    "date_publication": "2026-10-20T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lille (Nord)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 14:00",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
-      "Maître Geneviève Ferretti, Avocat"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/54/vente-aux-encheres/des-surfaces-amenagees-en-entrepot/roubaix/nord/110354.html",
-    "id": "110354",
-    "mise_a_prix": 15000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Roubaix",
-    "adresse": "101-103 et 113, rue Boucher de Perthes",
-    "coords": {
-      "latitude": 50.6930008,
-      "longitude": 3.154933
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place lundi 16 novembre 2026 de 14h30 à 15h",
-    "visite_dt": "2026-11-16 14:30",
-    "visite_state": 0,
-    "type": [
-      "Des surfaces aménagées en entrepôt"
-    ],
-    "description": [
-      "Des surfaces aménagées en entrepôt de 116,99 m², de 149,39 m², de 123,19 m², de 122,74 m², de 123,27 m², de 122,93 m², de 122,60 m², dans le bâtiment C, au 1er et 2ème étage Inoccupées"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 881.11,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "59512",
-    "code_postal": 59100,
-    "code_departement": "59",
-    "code_region": 32.0,
-    "nom_departement": "Nord",
-    "nom_region": "Hauts-de-France"
-  },
-  "110378": {
-    "titre": "Annonce n°110378 : un appartement à Roubaix (Nord), mise à prix : 31 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lille (Nord)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 14:00",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Cabinet de Maître Patrick Dupont-Thieffry et de Maître Joséphine Dupont-Willot, de l'AARPI DTW Avocats, Avocats"
-    ],
-    "telephones": [
-      "03 20 74 01 01"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/78/vente-aux-encheres/un-appartement/roubaix/nord/110378.html",
-    "id": "110378",
-    "mise_a_prix": 31000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Roubaix",
-    "adresse": "12, rue Vauban",
-    "coords": {
-      "latitude": 50.6838646,
-      "longitude": 3.1649966
-    },
-    "trib_anom": false,
-    "visite": "Visites sur place mercredi 18 novembre 2026 à 15h et vendredi 20 novembre 2026 à 15h",
-    "visite_dt": "2026-11-20 15:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 70,1 m², au 2ème et 3ème étage"
-    ],
-    "occupation": null,
-    "surface_m2": 70.1,
-    "stats_bien": {
-      "min": 1554,
-      "avg": 2039,
-      "max": 2891
-    },
-    "est_price_m2": 2039,
-    "code_insee": "59512",
-    "code_postal": 59100,
-    "code_departement": "59",
-    "code_region": 32.0,
-    "nom_departement": "Nord",
-    "nom_region": "Hauts-de-France"
   },
   "110355": {
     "titre": "Annonce n°110355 : une maison à usage d'habitation à Jeumont (Nord), mise à prix : 5 000 €",
@@ -6618,7 +6204,7 @@
     "trib_anom": false,
     "visite": "Visites sur place mercredi 25 novembre 2026 de 14h30 à 15h30 et mercredi 2 décembre 2026 de 14h30 à 15h30",
     "visite_dt": "2026-12-02 14:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un immeuble à usage de commerce et d'habitation"
     ],
@@ -7041,6 +6627,57 @@
     "nom_departement": "Nord",
     "nom_region": "Hauts-de-France"
   },
+  "110835": {
+    "titre": "Annonce n°110835 : une maison à usage d'habitation à Roubaix (Nord), mise à prix : 30 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Lille (Nord)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-06 14:00",
+    "dt_vente_limit": "2027-01-16",
+    "sell_state": 0,
+    "avocats": [
+      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
+      "Maître Pierre Azar, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/35/vente-aux-encheres/une-maison-a-usage-d-habitation/roubaix/nord/110835.html",
+    "id": "110835",
+    "mise_a_prix": 30000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Roubaix",
+    "adresse": "42, rue Drouot",
+    "coords": {
+      "latitude": 50.7006836,
+      "longitude": 3.1796503
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 16 décembre 2026 de 14h à 15h15",
+    "visite_dt": "2026-12-16 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 116,33 m², comprenant : Au rez-de-chaussée : entrée, placard, séjour, cuisine, salle à manger, salle d'eau/wc, buanderie, escalier Au 1er étage : palier, deux chambres, escalier Au 2ème étage : palier, salle d'eau/wc, deux chambres Cave, jardinet, terasse Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 116.33,
+    "stats_bien": {
+      "min": 800,
+      "avg": 1162,
+      "max": 1680
+    },
+    "est_price_m2": 1162,
+    "code_insee": "59512",
+    "code_postal": 59100,
+    "code_departement": "59",
+    "code_region": 32.0,
+    "nom_departement": "Nord",
+    "nom_region": "Hauts-de-France"
+  },
   "110729": {
     "titre": "Annonce n°110729 : une maison à usage d'habitation à Marly (Nord), mise à prix : 46 000 €",
     "date_publication": "2026-11-23T00:00:00+01:00",
@@ -7134,6 +6771,53 @@
     "est_price_m2": null,
     "code_insee": "59014",
     "code_postal": 59410,
+    "code_departement": "59",
+    "code_region": 32.0,
+    "nom_departement": "Nord",
+    "nom_region": "Hauts-de-France"
+  },
+  "110836": {
+    "titre": "Annonce n°110836 : deux immeubles à usage d'habitation à Condé-sur-l'Escaut (Nord), mise à prix : 8 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Valenciennes (Nord)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-07 09:30",
+    "dt_vente_limit": "2027-01-17",
+    "sell_state": 0,
+    "avocats": [
+      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
+      "Maître Claire Zafra Lara, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/36/vente-aux-encheres/deux-immeubles-a-usage-d-habitation/conde-sur-l-escaut/nord/110836.html",
+    "id": "110836",
+    "mise_a_prix": 8000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Condé-sur-l'Escaut",
+    "adresse": "4, 6, 17, rue Saint-Christophe",
+    "coords": {
+      "latitude": 50.4488564,
+      "longitude": 3.592195
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 14 décembre 2026 de 14h à 15h15",
+    "visite_dt": "2026-12-14 14:00",
+    "visite_state": 1,
+    "type": [
+      "Deux immeubles à usage d'habitation"
+    ],
+    "description": [
+      "Deux immeubles à usage d'habitation Immeuble n°4, de 71,14 m², comprenant : Au rez-de-chaussée : entrée, dégagement, cuisine, salon/séjour, escalier Au 1er étage : palier, deux chambres, salle de bains/wc, escalier Au 2ème étage : palier, combles À l'extérieur : deux locaux, débarras, cour intérieure Garage, cave Occupé Immeuble n°6, de 31,72 m², comprenant : Au rez-de-chaussée : entrée, escalier Au 1er étage : cuisine, chambre, salle d'eau/wc Garage Loué"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 102.86,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "59153",
+    "code_postal": 59163,
     "code_departement": "59",
     "code_region": 32.0,
     "nom_departement": "Nord",
@@ -7243,6 +6927,104 @@
     "nom_departement": "Nord",
     "nom_region": "Hauts-de-France"
   },
+  "110837": {
+    "titre": "Annonce n°110837 : une maison à usage d'habitation à Taisnières-en-Thiérache (Nord), mise à prix : 35 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Avesnes-sur-Helpe (Nord)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2027-01-15 14:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
+      "Maître Sandrine Billard, de la SELARL Billard - Doyer, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/37/vente-aux-encheres/une-maison-a-usage-d-habitation/taisnieres-en-thierache/nord/110837.html",
+    "id": "110837",
+    "mise_a_prix": 35000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Taisnières-en-Thiérache",
+    "adresse": "12, rue des Culots",
+    "coords": {
+      "latitude": 50.1481895,
+      "longitude": 3.8131263
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 4 janvier 2027 de 13h45 à 14h45",
+    "visite_dt": "2027-01-04 13:45",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 151,69 m², comprenant : Au rez-de-chaussée : entrée, séjour, salon, cuisine, salle de bains, wc, dégagement Au 1er étage : palier, cinq chambres, wc, dégagement Cave, garage, jardin Inoccupée"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 151.69,
+    "stats_bien": {
+      "min": 940,
+      "avg": 1296,
+      "max": 1941
+    },
+    "est_price_m2": 1296,
+    "code_insee": "59583",
+    "code_postal": 59550,
+    "code_departement": "59",
+    "code_region": 32.0,
+    "nom_departement": "Nord",
+    "nom_region": "Hauts-de-France"
+  },
+  "110838": {
+    "titre": "Annonce n°110838 : une nue propriété à usage d'habitation à Avesnes-sur-Helpe (Nord), mise à prix : 80 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Avesnes-sur-Helpe (Nord)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2027-01-15 14:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître François-Xavier Wibault, de la SELAS Wibault Avocat, Avocat",
+      "SELARL Billard - Doyer, Avocats"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/38/vente-aux-encheres/une-nue-propriete-a-usage-d-habitation/avesnes-sur-helpe/nord/110838.html",
+    "id": "110838",
+    "mise_a_prix": 80000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Avesnes-sur-Helpe",
+    "adresse": "20 et 22, av. Jessé de Forest",
+    "coords": {
+      "latitude": 50.119194,
+      "longitude": 3.9304247
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 28 décembre 2026 de 14h à 15h",
+    "visite_dt": "2026-12-28 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une nue propriété à usage d'habitation"
+    ],
+    "description": [
+      "Une nue propriété à usage d'habitation actuellement divisée en plusieurs logements, comprenant : Au rez-de-chaussée : garage, dégagements, séjour, salon, cuisine, pièce Au 1er étage : quatre chambres, salle de bains, wc, grenier, caves Jardin, dépendance Occupée Deux appartements Occupés et loués"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "59036",
+    "code_postal": 59440,
+    "code_departement": "59",
+    "code_region": 32.0,
+    "nom_departement": "Nord",
+    "nom_region": "Hauts-de-France"
+  },
   "110495": {
     "titre": "Annonce n°110495 : une habitation principale à Loos-en-Gohelle (Pas-de-Calais), mise à prix : 3 500 €",
     "date_publication": "2026-10-29T00:00:00+01:00",
@@ -7325,7 +7107,7 @@
     "trib_anom": false,
     "visite": "Visites sur place vendredi 27 novembre 2026 à 14h30 et mercredi 2 décembre 2026 à 14h30",
     "visite_dt": "2026-12-02 14:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -7529,7 +7311,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 à 14h30",
     "visite_dt": "2026-12-02 14:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -7734,7 +7516,7 @@
     "trib_anom": false,
     "visite": "Visites sur place mardi 24 novembre 2026 de 14h à 15h et mercredi 2 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-02 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -7904,7 +7686,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place mercredi 2 décembre 2026 de 14h à 15h et mercredi 9 décembre 2026 de 14h à 15h",
-    "visite_dt": "2026-12-02 14:00",
+    "visite_dt": "2026-12-09 14:00",
     "visite_state": 1,
     "type": [
       "Une maison moderne"
@@ -8431,69 +8213,6 @@
     "nom_departement": "Aube",
     "nom_region": "Grand Est"
   },
-  "110277": {
-    "titre": "Annonce n°110277 : une maison d'habitation et professionnelle à Villotte-devant-Louppy (Meuse), mise à prix : 220 000 €",
-    "date_publication": "2026-10-14T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bar-le-Duc (Meuse)",
-    "type_vente": "Vente aux enchères publiques sur liquidation judiciaire en un lot",
-    "dt_vente": "2026-12-02 10:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Sylvain Beyna, de la SELARL Légiconseil Avocats, Avocat",
-      "Maître Édith Saint-Cène, Avocat"
-    ],
-    "telephones": [
-      "03 29 73 71 56",
-      "01 88 61 49 40"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/77/110277.000.001.52400ccc762d.pdf"
-      },
-      {
-        "type": "PV descriptif et Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/77/110277.000.002.526a86d735c5.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/02/77/vente-aux-encheres/une-maison-d-habitation-et-professionnelle/villotte-devant-louppy/meuse/110277.html",
-    "id": "110277",
-    "mise_a_prix": 220000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Villotte-devant-Louppy",
-    "adresse": "1, Grande Rue",
-    "coords": {
-      "latitude": 48.8913774589,
-      "longitude": 5.0757136176
-    },
-    "trib_anom": false,
-    "visite": "Visite lundi 16 novembre 2026 à 14h assurée par la SELARL Angle Droit Nancy-Commercy RDV sur place sans inscription",
-    "visite_dt": "2026-11-16 14:00",
-    "visite_state": 0,
-    "type": [
-      "Une maison d'habitation et professionnelle",
-      "Dépendances",
-      "Serre - Jardin - Piscine"
-    ],
-    "description": [
-      "Une maison d'habitation et professionnelle comprenant : Au rez-de-chaussée : sas d'entrée, salon avec cheminée, salle à manger, cuisine, salle d'eau, bureau, wc Au 1er étage : une chambre avec salle de bains attenante/wc, deux chambres, salle de bains, wc, dressing avec salle de bains attenante, buanderie Au 2ème étage : bibliothèque, dressing Grenier Cave voûtée",
-      "Dépendances à savoir : deux garages , débarras/atelier, buanderie, local chaufferie, local technique aquarium, combles",
-      "Serre - Jardin - Piscine (Occupés)"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": null,
-    "code_postal": 55250,
-    "code_departement": "55",
-    "code_region": 44.0,
-    "nom_departement": "Meuse",
-    "nom_region": "Grand Est"
-  },
   "110691": {
     "titre": "Annonce n°110691 : un ensemble de parcelles à Beurey-sur-Saulx (Meuse), mise à prix : 21 000 €",
     "date_publication": "2026-11-16T00:00:00+01:00",
@@ -8526,7 +8245,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 de 10h30 à 11h30",
     "visite_dt": "2026-12-02 10:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un ensemble de parcelles"
     ],
@@ -9129,165 +8848,6 @@
     "nom_departement": "Jura",
     "nom_region": "Bourgogne-Franche-Comté"
   },
-  "110322": {
-    "titre": "Annonce n°110322 : une ancienne maison de village à Bissey-la-Côte (Côte-d'Or), mise à prix : 65 000 €",
-    "date_publication": "2026-10-16T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Dijon (Côte d'Or)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 10:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "SELAS Lancelin - Lambert, Avocats"
-    ],
-    "telephones": [
-      "03 80 67 20 86"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/22/vente-aux-encheres/une-ancienne-maison-de-village/bissey-la-cote/cote-d-or/110322.html",
-    "id": "110322",
-    "mise_a_prix": 65000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Bissey-la-Côte",
-    "adresse": "10, Grande Rue",
-    "coords": {
-      "latitude": 47.9127579,
-      "longitude": 4.7116847
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 17 novembre 2026 à 10h",
-    "visite_dt": "2026-11-17 10:00",
-    "visite_state": 0,
-    "type": [
-      "Une ancienne maison de village"
-    ],
-    "description": [
-      "Une ancienne maison de village de 128 m², à usage d'habitation, comprenant : Au rez-de-chaussée : entrée avec placard, cuisine, bureau, cabinet de toilettes, salon avec cheminée Au 1er étage : escalier desservant un palier, deux chambres, salle de bains, cabinet de toilettes Au 2ème étage : palier, placard, deux chambres, pièce d'eau à aménager, cabinet de toilettes Remise, construction avec four à pain, local, cave, grange, jardin Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 128.0,
-    "stats_bien": {
-      "min": 678,
-      "avg": 930,
-      "max": 1267
-    },
-    "est_price_m2": 930,
-    "code_insee": "21077",
-    "code_postal": 21520,
-    "code_departement": "21",
-    "code_region": 27.0,
-    "nom_departement": "Côte-d'Or",
-    "nom_region": "Bourgogne-Franche-Comté"
-  },
-  "110554": {
-    "titre": "Annonce n°110554 : un appartement à Dijon (Côte-d'Or), mise à prix : 10 000 €",
-    "date_publication": "2026-11-03T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Dijon (Côte d'Or)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 10:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "SCP LDH Avocats, Avocats"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/05/54/vente-aux-encheres/un-appartement/dijon/cote-d-or/110554.html",
-    "id": "110554",
-    "mise_a_prix": 10000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Dijon",
-    "adresse": "93, av. du Drapeau",
-    "coords": {
-      "latitude": 47.3391685,
-      "longitude": 5.044342
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 17 novembre 2026 à 14h",
-    "visite_dt": "2026-11-17 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement au 1er étage, comprenant : entrée, pièce de vie avec balcon, cuisine ouverte, chambre, salle de bains, wc, cellier Grenier, cave"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 2048,
-      "avg": 2675,
-      "max": 3112
-    },
-    "est_price_m2": 2675,
-    "code_insee": "21231",
-    "code_postal": 21000,
-    "code_departement": "21",
-    "code_region": 27.0,
-    "nom_departement": "Côte-d'Or",
-    "nom_region": "Bourgogne-Franche-Comté"
-  },
-  "110418": {
-    "titre": "Annonce n°110418 : un appartement à Dijon (Côte-d'Or), mise à prix : 38 500 €",
-    "date_publication": "2026-10-23T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Nanterre (Hauts de Seine)",
-    "type_vente": "Vente aux enchères publiques sur liquidation judiciaire en un lot",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Claire Jäger, Avocat",
-      "Maître J-P. Petreschi, de l'AARPI Saint-Louis Avocats, Avocat associé"
-    ],
-    "telephones": [
-      "01 44 32 07 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/18/vente-aux-encheres/un-appartement/dijon/cote-d-or/110418.html",
-    "id": "110418",
-    "mise_a_prix": 38500,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Dijon (Côte-d'Or)",
-    "adresse": "Résidence du Lac 33, av. du Lac",
-    "coords": {
-      "latitude": 47.3207397,
-      "longitude": 5.0032125
-    },
-    "trib_anom": true,
-    "visite": "Visite sur place lundi 9 novembre 2026 à 14h par la SARL Reflex , Commissaires de Justice 9, bd Clémenceau - 21000 Dijon ( Tél.: 03 80 74 69 69 - [email protected] )",
-    "visite_dt": "2026-11-09 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement",
-      "Une cave",
-      "Un parking"
-    ],
-    "description": [
-      "Un appartement escalier \"R\" à droite, au 4ème étage, portant le n°286, comprenant : quatre pièces principales, entrée, dégagement, cuisine, salle d'eau, wc, loggia, rangements, séchoir",
-      "Une cave au sous-sol, n°286",
-      "Un parking au 1er sous-sol, n°275"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 1272,
-      "avg": 1578,
-      "max": 2076
-    },
-    "est_price_m2": 1578,
-    "code_insee": "21231",
-    "code_postal": 21000,
-    "code_departement": "21",
-    "code_region": 27.0,
-    "nom_departement": "Côte-d'Or",
-    "nom_region": "Bourgogne-Franche-Comté"
-  },
   "110482": {
     "titre": "Annonce n°110482 : une maison d'habitation à Longvic (Côte-d'Or), mise à prix : 270 000 €",
     "date_publication": "2026-10-28T00:00:00+01:00",
@@ -9392,6 +8952,56 @@
     "nom_departement": "Côte-d'Or",
     "nom_region": "Bourgogne-Franche-Comté"
   },
+  "110844": {
+    "titre": "Annonce n°110844 : deux maisons d'habitation à Seurre (Côte-d'Or), mise à prix : 28 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Dijon (Côte d'Or)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-06 10:30",
+    "dt_vente_limit": "2027-01-16",
+    "sell_state": 0,
+    "avocats": [
+      "SELARL Légiconseil Avocats, Avocats"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/44/vente-aux-encheres/deux-maisons-d-habitation/seurre/cote-d-or/110844.html",
+    "id": "110844",
+    "mise_a_prix": 28000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Seurre",
+    "adresse": "3 et 5, rue du Meix",
+    "coords": {
+      "latitude": 47.0001526,
+      "longitude": 5.1531906
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 8 décembre 2026 à 10h",
+    "visite_dt": "2026-12-08 10:00",
+    "visite_state": 1,
+    "type": [
+      "Deux maisons d'habitation"
+    ],
+    "description": [
+      "Deux maisons d'habitation La 1ère, comprenant : salle à manger, séjour, cuisine ouvert, dégagement, deux chambres salle de bains, wc, chaufferie La 2ème, comprenant : cuisine, séjour, chambre, garage, remise"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 1229,
+      "avg": 1676,
+      "max": 2232
+    },
+    "est_price_m2": 1676,
+    "code_insee": "21607",
+    "code_postal": 21250,
+    "code_departement": "21",
+    "code_region": 27.0,
+    "nom_departement": "Côte-d'Or",
+    "nom_region": "Bourgogne-Franche-Comté"
+  },
   "110582": {
     "titre": "Annonce n°110582 : une maison à usage d'habitation à Saint-Loup-de-Varennes (Saône-et-Loire), mise à prix : 30 000 €",
     "date_publication": "2026-11-05T00:00:00+01:00",
@@ -9422,7 +9032,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 à 11h",
     "visite_dt": "2026-12-03 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -9470,7 +9080,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 à 14h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -9844,6 +9454,54 @@
     "nom_departement": "Nièvre",
     "nom_region": "Bourgogne-Franche-Comté"
   },
+  "110824": {
+    "titre": "Annonce n°110824 : une maison d'habitation à Saint-Vérain (Nièvre), mise à prix : 15 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nevers (Nièvre)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-12 10:45",
+    "dt_vente_limit": "2027-01-22",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Garance Agin, de la SELARL Agin - Prepoignot, Avocat"
+    ],
+    "telephones": [
+      "03 86 57 05 00"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/24/vente-aux-encheres/une-maison-d-habitation/saint-verain/nievre/110824.html",
+    "id": "110824",
+    "mise_a_prix": 15000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Saint-Vérain",
+    "adresse": "Lieudit Le Bourg",
+    "coords": {
+      "latitude": 47.4869956669,
+      "longitude": 3.03383994779
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation comprenant : Au rez-de-chaussée : cuisine, salle à manger, wc Au 1er étage : quatre chambres, séjour, salle d'eau, wc Jardin, grenier, cave Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": null,
+    "code_postal": 58310,
+    "code_departement": "58",
+    "code_region": 27.0,
+    "nom_departement": "Nièvre",
+    "nom_region": "Bourgogne-Franche-Comté"
+  },
   "110747": {
     "titre": "Annonce n°110747 : une parcelle en nature de terre à Villenavotte (Yonne), mise à prix : 2 750 €",
     "date_publication": "2026-11-25T00:00:00+01:00",
@@ -9939,60 +9597,6 @@
     "code_region": 27.0,
     "nom_departement": "Yonne",
     "nom_region": "Bourgogne-Franche-Comté"
-  },
-  "110476": {
-    "titre": "Annonce n°110476 : une villa à Crozon-Morgat (Finistère), mise à prix : 15 600 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Quimper (Finistère)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 11:00",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Emmanuelle Balk-Nicolas, de la SELARL Balk-Nicolas, Avocat",
-      "Maître Marcel Benhamou et Maître Gaëlle Harrar, Avocats associés"
-    ],
-    "telephones": [
-      "02 98 55 00 55",
-      "04 92 47 73 17"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/76/vente-aux-encheres/une-villa/crozon-morgat/finistere/110476.html",
-    "id": "110476",
-    "mise_a_prix": 15600,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Crozon-Morgat",
-    "adresse": "Lieudit Penfrat",
-    "coords": {
-      "latitude": 48.2242813,
-      "longitude": -4.518332
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une villa"
-    ],
-    "description": [
-      "Une villa de 41,73 m², de type 3, comprenant : Au rez-de-chaussée : cuisine-séjour avec placard, wc, hall Au R+1 : deux chambres, salle de bains, dégagement Terrasse"
-    ],
-    "occupation": null,
-    "surface_m2": 41.73,
-    "stats_bien": {
-      "min": 1990,
-      "avg": 2619,
-      "max": 3591
-    },
-    "est_price_m2": 2619,
-    "code_insee": "29042",
-    "code_postal": 29160,
-    "code_departement": "29",
-    "code_region": 53.0,
-    "nom_departement": "Finistère",
-    "nom_region": "Bretagne"
   },
   "110535": {
     "titre": "Annonce n°110535 : un bâtiment en pierre à Scaër (Finistère), mise à prix : 40 000 €",
@@ -11187,7 +10791,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 14h à 16h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un pavillon"
     ],
@@ -11629,6 +11233,56 @@
     "nom_departement": "Mayenne",
     "nom_region": "Pays de la Loire"
   },
+  "110819": {
+    "titre": "Annonce n°110819 : un bâtiment à usage professionnel à Le Horps (Mayenne), mise à prix : 70 000 €",
+    "date_publication": "2026-12-02T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Laval (Mayenne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-04 09:15",
+    "dt_vente_limit": "2027-01-14",
+    "sell_state": 0,
+    "avocats": [
+      "Maître F. Boutard, de la SCP Lalanne - Godard - Boutard - Simon - Gibaud, Avocat",
+      "SCP Maysonnave - Bellessort, Avocats"
+    ],
+    "telephones": [
+      "02 43 81 54 80",
+      "02 43 59 12 50"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/19/vente-aux-encheres/un-batiment-a-usage-professionnel/le-horps/mayenne/110819.html",
+    "id": "110819",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Le Horps",
+    "adresse": "Lieudit Ricordeau",
+    "coords": {
+      "latitude": 48.3607063,
+      "longitude": -0.4530973
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 16 décembre 2026 de 15h à 17h",
+    "visite_dt": "2026-12-16 15:00",
+    "visite_state": 1,
+    "type": [
+      "Un bâtiment à usage professionnel"
+    ],
+    "description": [
+      "Un bâtiment à usage professionnel comprenant : pièce à usage d'accueil, toilettes, pièce à usage d'accueil-bureau, pièce principale à usage de bureau, salle de réunion Et un appartement à usage d'habitation, comprenant : accès depuis accueil, cuisine, chaufferie, cave, pièce-placard, bureau, étage, palier, wc, salle d'eau, quatre chambres, séjour, dégagement Terrain, grenier, dépendances Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "53116",
+    "code_postal": 53640,
+    "code_departement": "53",
+    "code_region": 52.0,
+    "nom_departement": "Mayenne",
+    "nom_region": "Pays de la Loire"
+  },
   "110688": {
     "titre": "Annonce n°110688 : une maison d'habitation à Athis-Val-De-Rouvre (Orne), mise à prix : 50 000 €",
     "date_publication": "2026-11-16T00:00:00+01:00",
@@ -11657,7 +11311,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 à 14h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -11710,7 +11364,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 à 14h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -11882,6 +11536,54 @@
     "nom_departement": "Manche",
     "nom_region": "Normandie"
   },
+  "110820": {
+    "titre": "Annonce n°110820 : des parcelles agricoles à Saint-Aubin-des-Préaux (Manche), mise à prix : 24 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Coutances (Manche)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-05 10:00",
+    "dt_vente_limit": "2027-01-15",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Albane Sadot, de la SELARL Sadot - Proust Avocats, Avocat"
+    ],
+    "telephones": [
+      "02 52 56 52 56"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/20/vente-aux-encheres/des-parcelles-agricoles/saint-aubin-des-preaux/manche/110820.html",
+    "id": "110820",
+    "mise_a_prix": 24000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Saint-Aubin-des-Préaux",
+    "adresse": "14, Lieudit l'Archevêché",
+    "coords": {
+      "latitude": 48.8043747,
+      "longitude": -1.486099
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 21 décembre 2026 de 10h à 10h30",
+    "visite_dt": "2026-12-21 10:00",
+    "visite_state": 1,
+    "type": [
+      "Des parcelles agricoles"
+    ],
+    "description": [
+      "Des parcelles agricoles"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "50493",
+    "code_postal": 50320,
+    "code_departement": "50",
+    "code_region": 28.0,
+    "nom_departement": "Manche",
+    "nom_region": "Normandie"
+  },
   "110720": {
     "titre": "Annonce n°110720 : une propriété à Merville-Franceville (Calvados), mise à prix : 150 000 €",
     "date_publication": "2026-11-20T00:00:00+01:00",
@@ -11912,7 +11614,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 9h à 11h",
     "visite_dt": "2026-12-03 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une propriété"
     ],
@@ -12116,7 +11818,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-03 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -12168,7 +11870,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mercredi 2 décembre 2026 de 11h à 12h30",
     "visite_dt": "2026-12-02 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un immeuble",
       "Dix appartements",
@@ -12352,67 +12054,6 @@
     "nom_departement": "Eure-et-Loir",
     "nom_region": "Centre-Val de Loire"
   },
-  "110234": {
-    "titre": "Annonce n°110234 : une maison d'habitation à Huisseau-sur-Mauves (Loiret), mise à prix : 150 000 €",
-    "date_publication": "2026-10-10T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques en un lot de vente",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
-    ],
-    "telephones": [
-      "09 75 40 31 39"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/34/110234.000.001.a15c01f2b899.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/34/110234.000.002.41bec2303d0c.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/02/34/vente-aux-encheres/une-maison-d-habitation/huisseau-sur-mauves/loiret/110234.html",
-    "id": "110234",
-    "mise_a_prix": 150000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Huisseau-sur-Mauves (Loiret)",
-    "adresse": "103, impasse de Dourdaigne",
-    "coords": {
-      "latitude": 47.8893433,
-      "longitude": 1.7183471
-    },
-    "trib_anom": true,
-    "visite": "Visite sur place lundi 23 novembre 2026 de 9h à 10h",
-    "visite_dt": "2026-11-23 09:00",
-    "visite_state": 0,
-    "type": [
-      "Une maison d'habitation"
-    ],
-    "description": [
-      "Une maison d'habitation de 216,14 m² , comprenant : Au rez-de-chaussée : salon, cuisine, couloir, wc, salle de bains, séjour, chambre Mezzanine : palier, trois chambres, trois salles de douche, wc Local chaudière - Abri à bois - Dépendance - Cave - Garage Jardin d'agrément herbé et arboré Cadastrée section ZP 46 pour une contenance de 29a (2.900 m²) Les biens sont occupés"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 216.14,
-    "stats_bien": {
-      "min": 1502,
-      "avg": 1970,
-      "max": 2652
-    },
-    "est_price_m2": 1970,
-    "code_insee": "45167",
-    "code_postal": 45130,
-    "code_departement": "45",
-    "code_region": 24.0,
-    "nom_departement": "Loiret",
-    "nom_region": "Centre-Val de Loire"
-  },
   "110480": {
     "titre": "Annonce n°110480 : une maison à usage d'habitation à Briare (Loiret), mise à prix : 36 000 €",
     "date_publication": "2026-10-28T00:00:00+01:00",
@@ -12495,7 +12136,7 @@
     "trib_anom": true,
     "visite": "Visite sur place jeudi 3 décembre 2026 à 9h45",
     "visite_dt": "2026-12-03 09:45",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison"
     ],
@@ -13202,6 +12843,158 @@
     "nom_departement": "Loiret",
     "nom_region": "Centre-Val de Loire"
   },
+  "110821": {
+    "titre": "Annonce n°110821 : un local à usage professionnel à Olivet (Loiret), mise à prix : 70 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Orléans (Loiret)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-15 14:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascal Vilain, de la SELARL Celce - Vilain, Avocat"
+    ],
+    "telephones": [
+      "02 38 68 13 32"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/21/vente-aux-encheres/un-local-a-usage-professionnel/olivet/loiret/110821.html",
+    "id": "110821",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Olivet",
+    "adresse": "Les Terrasses Saint-Martin Rue Marcel Belot 9 et 29, passage de la Forge",
+    "coords": {
+      "latitude": 47.8620529,
+      "longitude": 1.8997765
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 5 janvier 2027 à 11h30",
+    "visite_dt": "2027-01-05 11:30",
+    "visite_state": 1,
+    "type": [
+      "Un local à usage professionnel"
+    ],
+    "description": [
+      "Un local à usage professionnel bâtiment B, en rez-de-chaussée, comprenant : grande pièce d'accueil, pièce en angle, local informatique avec coin-cuisine, wc Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "45232",
+    "code_postal": 45160,
+    "code_departement": "45",
+    "code_region": 24.0,
+    "nom_departement": "Loiret",
+    "nom_region": "Centre-Val de Loire"
+  },
+  "110822": {
+    "titre": "Annonce n°110822 : une maison d'habitation à Givraines (Loiret), mise à prix : 57 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Orléans (Loiret)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-15 14:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascal Vilain, de la SELARL Celce - Vilain, Avocat"
+    ],
+    "telephones": [
+      "02 38 68 13 32"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/22/vente-aux-encheres/une-maison-d-habitation/givraines/loiret/110822.html",
+    "id": "110822",
+    "mise_a_prix": 57000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Givraines",
+    "adresse": "42, rue de Puiseaux",
+    "coords": {
+      "latitude": 48.1548157,
+      "longitude": 2.3819637
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 6 janvier 2027 à 9h30",
+    "visite_dt": "2027-01-06 09:30",
+    "visite_state": 1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 132,91 m², comprenant : Au rez-de-chaussée : cuisine, séjour, chambre, wc, chaufferie, salle de bains, deux remises À l'étage : palier, deux grandes chambres, placard Préau, remise, cour Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 132.91,
+    "stats_bien": {
+      "min": 1091,
+      "avg": 1435,
+      "max": 1943
+    },
+    "est_price_m2": 1435,
+    "code_insee": "45157",
+    "code_postal": 45300,
+    "code_departement": "45",
+    "code_region": 24.0,
+    "nom_departement": "Loiret",
+    "nom_region": "Centre-Val de Loire"
+  },
+  "110823": {
+    "titre": "Annonce n°110823 : un appartement à Orléans (Loiret), mise à prix : 40 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Orléans (Loiret)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-15 14:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Marie-Odile Cotel, de la SELARL Leroy Avocats, Avocat"
+    ],
+    "telephones": [
+      "02 38 68 05 06"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/23/vente-aux-encheres/un-appartement/orleans/loiret/110823.html",
+    "id": "110823",
+    "mise_a_prix": 40000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Orléans",
+    "adresse": "Résidence La Mouillère 2, allée des Marronniers",
+    "coords": {
+      "latitude": 47.8843193,
+      "longitude": 1.9094719
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 15 décembre 2026 à 9h",
+    "visite_dt": "2026-12-15 09:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement au 1er étage, comprenant : entrée, cuisine, séjour double, circulation, salle d'eau, toilettes, salle de bains, quatre chambres Cave, deux places de parking"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 2015,
+      "avg": 2461,
+      "max": 3109
+    },
+    "est_price_m2": 2461,
+    "code_insee": "45234",
+    "code_postal": 45000,
+    "code_departement": "45",
+    "code_region": 24.0,
+    "nom_departement": "Loiret",
+    "nom_region": "Centre-Val de Loire"
+  },
   "110628": {
     "titre": "Annonce n°110628 : une maison à usage mixte d'habitation à Vailly-sur-Sauldre (Cher), mise à prix : 11 000 €",
     "date_publication": "2026-11-10T00:00:00+01:00",
@@ -13304,106 +13097,6 @@
     "code_departement": "18",
     "code_region": 24.0,
     "nom_departement": "Cher",
-    "nom_region": "Centre-Val de Loire"
-  },
-  "110358": {
-    "titre": "Annonce n°110358 : une maison à usage d'habitation à Sambin (Loir-et-Cher), mise à prix : 26 400 €",
-    "date_publication": "2026-10-20T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Blois (Loir et Cher)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Angela Vizinho-Joneau, Avocat"
-    ],
-    "telephones": [
-      "02 54 55 02 08"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/58/vente-aux-encheres/une-maison-a-usage-d-habitation/sambin/loir-et-cher/110358.html",
-    "id": "110358",
-    "mise_a_prix": 26400,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Sambin",
-    "adresse": "Lieudit Le Petit Sudais",
-    "coords": {
-      "latitude": 47.4440231,
-      "longitude": 1.2443786
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison à usage d'habitation"
-    ],
-    "description": [
-      "Une maison à usage d'habitation comprenant : Au rez-de-chaussée : grande pièce avec cuisine ouverte et coin salon, chambre, salle de bains, wc À l'étage : palier, deux chambres, sanitaire Grange, cabanon, appentis, cour, jardin"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "41233",
-    "code_postal": 41120,
-    "code_departement": "41",
-    "code_region": 24.0,
-    "nom_departement": "Loir-et-Cher",
-    "nom_region": "Centre-Val de Loire"
-  },
-  "110505": {
-    "titre": "Annonce n°110505 : une maison à Herbault (Loir-et-Cher), mise à prix : 47 000 €",
-    "date_publication": "2026-10-29T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Blois (Loir et Cher)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Angela Vizinho-Joneau, Avocat"
-    ],
-    "telephones": [
-      "02 54 55 02 08"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/05/05/vente-aux-encheres/une-maison/herbault/loir-et-cher/110505.html",
-    "id": "110505",
-    "mise_a_prix": 47000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Herbault",
-    "adresse": "13, rue de Touraine",
-    "coords": {
-      "latitude": 47.6036377,
-      "longitude": 1.1389029
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 13 novembre 2026 à 9h30",
-    "visite_dt": "2026-11-13 09:30",
-    "visite_state": 0,
-    "type": [
-      "Une maison"
-    ],
-    "description": [
-      "Une maison comprenant : Au rez-de-chaussée : séjour/cuisine ouverte, buanderie, salon, wc Au 1er étage : palier, quatre chambres, deux salle de bains, couloir, chambre Terrain arboré garage, deux dépendances Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 1211,
-      "avg": 1584,
-      "max": 2168
-    },
-    "est_price_m2": 1584,
-    "code_insee": "41101",
-    "code_postal": 41190,
-    "code_departement": "41",
-    "code_region": 24.0,
-    "nom_departement": "Loir-et-Cher",
     "nom_region": "Centre-Val de Loire"
   },
   "110600": {
@@ -14068,6 +13761,58 @@
     "nom_departement": null,
     "nom_region": null
   },
+  "110850": {
+    "titre": "Annonce n°110850 : un immeuble à Vichy (Allier), mise à prix : 50 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Cusset (Allier)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-20 14:30",
+    "dt_vente_limit": "2027-01-30",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Emmanuelle Presle, de la SELARL CAP Avocats, Avocat"
+    ],
+    "telephones": [
+      "04 70 96 02 53"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/50/vente-aux-encheres/un-immeuble/vichy/allier/110850.html",
+    "id": "110850",
+    "mise_a_prix": 50000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Vichy",
+    "adresse": "14, rue Desbrest",
+    "coords": {
+      "latitude": 46.1272278,
+      "longitude": 3.4245713
+    },
+    "trib_anom": null,
+    "visite": "Visite sur place mercredi 6 janvier 2027 à 14h",
+    "visite_dt": "2027-01-06 14:00",
+    "visite_state": 1,
+    "type": [
+      "Un immeuble"
+    ],
+    "description": [
+      "Un immeuble comprenant : Sous-sol avec chaudière Au rez-de-chaussée : local commercial, petit local Au 1er étage : T1, T2, deux studios Au 2ème étage : deux studios, deux T2 Au 3ème étage : deux T2, deux studios Au 4ème étage : un T2, trois studios Grenier"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 1603,
+      "avg": 2134,
+      "max": 2984
+    },
+    "est_price_m2": 2134,
+    "code_insee": "03310",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
   "110510": {
     "titre": "Annonce n°110510 : une maison d'habitation à Tourzel-Ronzières (Puy-de-Dôme), mise à prix : 10 000 €",
     "date_publication": "2026-10-29T00:00:00+01:00",
@@ -14116,54 +13861,99 @@
     "nom_departement": "Puy-de-Dôme",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
-  "110484": {
-    "titre": "Annonce n°110484 : une maison à Solignac-sur-Loire (Haute-Loire), mise à prix : 100 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire du Puy-en-Velay (Haute Loire)",
-    "type_vente": "Vente aux enchères publiques sur licitation",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
+  "110851": {
+    "titre": "Annonce n°110851 : une parcelle de terrain à Aigueperse (Puy-de-Dôme), mise à prix : 25 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Clermont-Ferrand (Puy de Dôme)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-15 10:00",
+    "dt_vente_limit": "2027-01-25",
     "sell_state": 0,
     "avocats": [
-      "Maître Anne-Marie Teyssier, de la SELARL Bonnet - Eymard-Navarro - Teyssier (BENT), Avocat",
-      "Maître Violaine Creze, de l'AARPI CTC Avocats, Avocat"
+      "Maître Christophe Galand, de la SARL Truno et ssociés, Avocat"
     ],
     "telephones": [
-      "04 71 02 27 10",
-      "04 13 41 53 53"
+      "04 73 43 06 06"
     ],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/84/vente-aux-encheres/une-maison/solignac-sur-loire/haute-loire/110484.html",
-    "id": "110484",
-    "mise_a_prix": 100000,
+    "url": "https://www.licitor.com/annonce/11/08/51/vente-aux-encheres/une-parcelle-de-terrain/aigueperse/puy-de-dome/110851.html",
+    "id": "110851",
+    "mise_a_prix": 25000,
     "est_price": null,
-    "fac_baisse": true,
+    "fac_baisse": null,
     "prix_final": null,
-    "ville": "Solignac-sur-Loire",
-    "adresse": "Lieudit Concis",
+    "ville": "Aigueperse",
+    "adresse": "Lieudit La Croix Première",
     "coords": {
-      "latitude": 44.9395981,
-      "longitude": 3.8678582
+      "latitude": 46.015152,
+      "longitude": 3.2012911
     },
     "trib_anom": false,
-    "visite": "Visite sur place vendredi 20 novembre 2026 de 14h30 à 15h30",
-    "visite_dt": "2026-11-20 14:30",
-    "visite_state": 0,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
     "type": [
-      "Une maison"
+      "Une parcelle de terrain"
     ],
     "description": [
-      "Une maison de 90 m², comprenant : entrée, hall, grande pièce de vie/salon/salle à manger/cuisine, garage, deux pièces Trois chambres, wc, salle de bains Occupée"
+      "Une parcelle de terrain Inoccupée"
     ],
-    "occupation": "Occupé",
-    "surface_m2": 90.0,
+    "occupation": "Libre",
+    "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "43241",
-    "code_postal": 43370,
-    "code_departement": "43",
+    "code_insee": "63001",
+    "code_postal": 63260,
+    "code_departement": "63",
     "code_region": 84.0,
-    "nom_departement": "Haute-Loire",
+    "nom_departement": "Puy-de-Dôme",
+    "nom_region": "Auvergne-Rhône-Alpes"
+  },
+  "110852": {
+    "titre": "Annonce n°110852 : une maison d'habitation à Saint-Pardoux (Puy-de-Dôme), mise à prix : 18 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Clermont-Ferrand (Puy de Dôme)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-15 10:00",
+    "dt_vente_limit": "2027-01-25",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Geoffrey Juarez, de l'AARPI Aigis Avoctas, Avocat",
+      "Maître Matthieu Roquel, de la SCP Axiojuris - Lexiens, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/52/vente-aux-encheres/une-maison-d-habitation/saint-pardoux/puy-de-dome/110852.html",
+    "id": "110852",
+    "mise_a_prix": 18000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Saint-Pardoux",
+    "adresse": "Route des Tuileries 102, Grande Rue",
+    "coords": {
+      "latitude": 46.0601082,
+      "longitude": 3.0114405
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 4 janvier 2027 de 11h à 12h",
+    "visite_dt": "2027-01-04 11:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 138,45 m², comprenant : entrée, salon, cuisine, deux wc, trois chambres, chaufferie/buanderie, salle de bains, combles non aménagées jardin, local algeco Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 138.45,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "63382",
+    "code_postal": 63440,
+    "code_departement": "63",
+    "code_region": 84.0,
+    "nom_departement": "Puy-de-Dôme",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
   "110363": {
@@ -14424,54 +14214,6 @@
     "code_departement": "79",
     "code_region": 75.0,
     "nom_departement": "Deux-Sèvres",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "110246": {
-    "titre": "Annonce n°110246 : un local commercial à Saint-Pierre-d'Oléron (Charente-Maritime), mise à prix : 42 000 €",
-    "date_publication": "2026-10-09T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de La Rochelle (Charente maritime)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 09:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Clémence Allain, de la SELARL Comete Avocats, Avocat"
-    ],
-    "telephones": [
-      "05 46 55 43 63"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/46/vente-aux-encheres/un-local-commercial/saint-pierre-d-oleron/charente-maritime/110246.html",
-    "id": "110246",
-    "mise_a_prix": 42000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Saint-Pierre-d'Oléron",
-    "adresse": "37, av. de Bel-Air",
-    "coords": {
-      "latitude": 45.9366493,
-      "longitude": -1.3079762
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 10 novembre 2026 à 14h30",
-    "visite_dt": "2026-11-10 14:30",
-    "visite_state": 0,
-    "type": [
-      "Un local commercial"
-    ],
-    "description": [
-      "Un local commercial de 62,74 m², de plain-pied"
-    ],
-    "occupation": null,
-    "surface_m2": 62.74,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "17385",
-    "code_postal": 17310,
-    "code_departement": "17",
-    "code_region": 75.0,
-    "nom_departement": "Charente-Maritime",
     "nom_region": "Nouvelle-Aquitaine"
   },
   "110549": {
@@ -14790,6 +14532,54 @@
     "nom_departement": "Charente-Maritime",
     "nom_region": "Nouvelle-Aquitaine"
   },
+  "110842": {
+    "titre": "Annonce n°110842 : une place de parking à La Rochelle (Charente-Maritime), mise à prix : 15 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de La Rochelle (Charente maritime)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-06 09:30",
+    "dt_vente_limit": "2027-01-16",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Paul Henri Boudy, Avocat"
+    ],
+    "telephones": [
+      "09 83 23 40 26"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/42/vente-aux-encheres/une-place-de-parking/la-rochelle/charente-maritime/110842.html",
+    "id": "110842",
+    "mise_a_prix": 15000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "La Rochelle",
+    "adresse": "41, rue du Général Dumont",
+    "coords": {
+      "latitude": 46.1602783,
+      "longitude": -1.1753573
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 15 décembre 2026 à 14h",
+    "visite_dt": "2026-12-15 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une place de parking"
+    ],
+    "description": [
+      "Une place de parking en sous-sol d'un immeuble"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "17300",
+    "code_postal": 17000,
+    "code_departement": "17",
+    "code_region": 75.0,
+    "nom_departement": "Charente-Maritime",
+    "nom_region": "Nouvelle-Aquitaine"
+  },
   "110405": {
     "titre": "Annonce n°110405 : un bâtiment à usage de dépôt à Le Bugue (Dordogne), mise à prix : 10 000 €",
     "date_publication": "2026-10-21T00:00:00+02:00",
@@ -14836,202 +14626,6 @@
     "code_departement": "24",
     "code_region": 75.0,
     "nom_departement": "Dordogne",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "110492": {
-    "titre": "Annonce n°110492 : un appartement à Talence (Gironde), mise à prix : 30 000 €",
-    "date_publication": "2026-10-29T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bordeaux (Gironde)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 15:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Olivier Bouru, Avocat"
-    ],
-    "telephones": [
-      "05 64 12 05 05"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/92/vente-aux-encheres/un-appartement/talence/gironde/110492.html",
-    "id": "110492",
-    "mise_a_prix": 30000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Talence",
-    "adresse": "18, rue Roustaing",
-    "coords": {
-      "latitude": 44.8166199,
-      "longitude": -0.5866192
-    },
-    "trib_anom": false,
-    "visite": "Visites sur place mardi 10 novembre 2026 de 9h à 11h et mercredi 25 novembre 2026 de 9h à 11h",
-    "visite_dt": "2026-11-25 09:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 3212,
-      "avg": 3979,
-      "max": 4991
-    },
-    "est_price_m2": 3979,
-    "code_insee": "33522",
-    "code_postal": 33400,
-    "code_departement": "33",
-    "code_region": 75.0,
-    "nom_departement": "Gironde",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "110492_1": {
-    "titre": "Annonce n°110492 : un appartement à Talence (Gironde), mise à prix : 30 000 €",
-    "date_publication": "2026-10-29T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bordeaux (Gironde)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 15:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Olivier Bouru, Avocat"
-    ],
-    "telephones": [
-      "05 64 12 05 05"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/92/vente-aux-encheres/un-appartement/talence/gironde/110492.html",
-    "id": "110492_1",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Bordeaux",
-    "adresse": "70, rue de Turenne",
-    "coords": {
-      "latitude": 44.8457718,
-      "longitude": -0.5845319
-    },
-    "trib_anom": false,
-    "visite": "Visites sur place vendredi 13 novembre 2026 de 9h30 à 11h30 et mardi 24 novembre 2026 de 9h30 à 11h30",
-    "visite_dt": "2026-11-24 09:30",
-    "visite_state": 0,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio en rez-de-chaussée du bâtiment B Cellier"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "33063",
-    "code_postal": 33000,
-    "code_departement": "33",
-    "code_region": 75.0,
-    "nom_departement": "Gironde",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "110492_2": {
-    "titre": "Annonce n°110492 : un appartement à Talence (Gironde), mise à prix : 30 000 €",
-    "date_publication": "2026-10-29T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bordeaux (Gironde)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 15:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Olivier Bouru, Avocat"
-    ],
-    "telephones": [
-      "05 64 12 05 05"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/92/vente-aux-encheres/un-appartement/talence/gironde/110492.html",
-    "id": "110492_2",
-    "mise_a_prix": 35000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Lamarque",
-    "adresse": "88, rue Principale",
-    "coords": {
-      "latitude": 45.0957718,
-      "longitude": -0.7211418
-    },
-    "trib_anom": false,
-    "visite": "Visites sur place mardi 10 novembre 2026 de 15h à 17h et mardi 17 novembre 2026 de 15h à 17h",
-    "visite_dt": "2026-11-17 15:00",
-    "visite_state": 0,
-    "type": [
-      "Un immeuble en pierre"
-    ],
-    "description": [
-      "Un immeuble en pierre"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "33220",
-    "code_postal": 33460,
-    "code_departement": "33",
-    "code_region": 75.0,
-    "nom_departement": "Gironde",
-    "nom_region": "Nouvelle-Aquitaine"
-  },
-  "110492_3": {
-    "titre": "Annonce n°110492 : un appartement à Talence (Gironde), mise à prix : 30 000 €",
-    "date_publication": "2026-10-29T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bordeaux (Gironde)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 15:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Olivier Bouru, Avocat"
-    ],
-    "telephones": [
-      "05 64 12 05 05"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/92/vente-aux-encheres/un-appartement/talence/gironde/110492.html",
-    "id": "110492_3",
-    "mise_a_prix": 15000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Lamarque",
-    "adresse": null,
-    "coords": {
-      "latitude": 45.0938248209,
-      "longitude": -0.711211655735
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une parcelle en nature de jardin et de terres"
-    ],
-    "description": [
-      "Une parcelle en nature de jardin et de terres"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": null,
-    "code_postal": 33460,
-    "code_departement": "33",
-    "code_region": 75.0,
-    "nom_departement": "Gironde",
     "nom_region": "Nouvelle-Aquitaine"
   },
   "110503": {
@@ -15316,7 +14910,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place jeudi 3 décembre 2026 de 10h à 12h et lundi 7 décembre 2026 de 10h à 12h",
-    "visite_dt": "2026-12-03 10:00",
+    "visite_dt": "2026-12-07 10:00",
     "visite_state": 1,
     "type": [
       "Une maison d'habitation"
@@ -15475,7 +15069,7 @@
     "trib_anom": false,
     "visite": "Visites sur place mercredi 25 novembre 2026 de 10h à 12h et mercredi 2 décembre 2026 de 10h à 12h",
     "visite_dt": "2026-12-02 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -15526,7 +15120,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place jeudi 3 décembre 2026 de 10h à 12h et jeudi 10 décembre 2026 de 10h à 12h",
-    "visite_dt": "2026-12-03 10:00",
+    "visite_dt": "2026-12-10 10:00",
     "visite_state": 1,
     "type": [
       "Une maison d'habitation"
@@ -15797,6 +15391,58 @@
     "nom_departement": "Gironde",
     "nom_region": "Nouvelle-Aquitaine"
   },
+  "110840": {
+    "titre": "Annonce n°110840 : un appartement à Saint-Gervais (Gironde), mise à prix : 150 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bordeaux (Gironde)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2027-01-21 15:00",
+    "dt_vente_limit": "2027-01-31",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Céline Graviere, Avocat"
+    ],
+    "telephones": [
+      "05 36 28 01 25"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/40/vente-aux-encheres/un-appartement/saint-gervais/gironde/110840.html",
+    "id": "110840",
+    "mise_a_prix": 150000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Saint-Gervais",
+    "adresse": "Résidence Le Clos du Mascaret 18, rue des Fraisiers",
+    "coords": {
+      "latitude": 45.0271797,
+      "longitude": -0.449714
+    },
+    "trib_anom": false,
+    "visite": "Visites sur place mercredi 6 janvier 2027 de 13h à 15h et mercredi 13 janvier 2027 de 13h à 15h",
+    "visite_dt": "2027-01-06 13:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement comprenant : cuisine, salon, deux chambres, salle de bains, wc Terrasse, parking Non loué"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 1730,
+      "avg": 2142,
+      "max": 2862
+    },
+    "est_price_m2": 2142,
+    "code_insee": "33415",
+    "code_postal": 33240,
+    "code_departement": "33",
+    "code_region": 75.0,
+    "nom_departement": "Gironde",
+    "nom_region": "Nouvelle-Aquitaine"
+  },
   "110404": {
     "titre": "Annonce n°110404 : une maison à usage d'habitation à Herm (Landes), mise à prix : 250 000 €",
     "date_publication": "2026-10-21T00:00:00+02:00",
@@ -15948,161 +15594,55 @@
     "nom_departement": "Pyrénées-Atlantiques",
     "nom_region": "Nouvelle-Aquitaine"
   },
-  "110347": {
-    "titre": "Annonce n°110347 : un appartement à Toulouse (Haute-Garonne), mise à prix : 49 500 €",
-    "date_publication": "2026-10-20T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
-    "type_vente": "Vente aux enchères publiques sur surenchère",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
+  "110828": {
+    "titre": "Annonce n°110828 : un appartement à Biarritz (Pyrénées-Atlantiques), mise à prix : 150 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bayonne (Pyrénées atlantiques)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 14:00",
+    "dt_vente_limit": "2027-01-24",
     "sell_state": 0,
     "avocats": [
-      "SELARL Decker, Avocats"
+      "SCP Uhaldeborde-Salanne - Gorguet - Vermote - Bertizberea, Avocats"
     ],
-    "telephones": [
-      "05 61 21 96 84"
-    ],
+    "telephones": [],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/47/vente-aux-encheres/un-appartement/toulouse/haute-garonne/110347.html",
-    "id": "110347",
-    "mise_a_prix": 49500,
+    "url": "https://www.licitor.com/annonce/11/08/28/vente-aux-encheres/un-appartement/biarritz/pyrenees-atlantiques/110828.html",
+    "id": "110828",
+    "mise_a_prix": 150000,
     "est_price": null,
     "fac_baisse": null,
     "prix_final": null,
-    "ville": "Toulouse",
-    "adresse": "226, av. de Saint Exupéry",
+    "ville": "Biarritz",
+    "adresse": "Résidence Victoria Surf",
     "coords": {
-      "latitude": 43.5805473,
-      "longitude": 1.4782037
+      "latitude": 43.4848366,
+      "longitude": -1.5571855
     },
     "trib_anom": false,
-    "visite": "Visite sur place mercredi 25 novembre 2026 de 12h à 13h",
-    "visite_dt": "2026-11-25 12:00",
-    "visite_state": 0,
+    "visite": "Visite sur place mercredi 16 décembre 2026 de 14h à 16h",
+    "visite_dt": "2026-12-16 14:00",
+    "visite_state": 1,
     "type": [
       "Un appartement"
     ],
     "description": [
-      "Un appartement Cave"
+      "Un appartement de 44,97 m², au 5ème étage, comprenant : deux chambres, balcon, emplacement de parking"
     ],
     "occupation": null,
-    "surface_m2": null,
+    "surface_m2": 44.97,
     "stats_bien": {
-      "min": 3099,
-      "avg": 3851,
-      "max": 5218
+      "min": 6638,
+      "avg": 8265,
+      "max": 12903
     },
-    "est_price_m2": 3851,
-    "code_insee": "31555",
-    "code_postal": 31000,
-    "code_departement": "31",
-    "code_region": 76.0,
-    "nom_departement": "Haute-Garonne",
-    "nom_region": "Occitanie"
-  },
-  "110456": {
-    "titre": "Annonce n°110456 : une maison d'habitation à Saint-Orens-de-Gameville (Haute-Garonne), mise à prix : 300 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
-    "type_vente": "Vente aux enchères publiques sur licitation",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SCP Cabinet Mercié, Avocats associés"
-    ],
-    "telephones": [
-      "05 34 45 54 01"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/56/vente-aux-encheres/une-maison-d-habitation/saint-orens-de-gameville/haute-garonne/110456.html",
-    "id": "110456",
-    "mise_a_prix": 300000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Saint-Orens-de-Gameville",
-    "adresse": "9, place du Coustou",
-    "coords": {
-      "latitude": 43.557415,
-      "longitude": 1.5351661
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison d'habitation"
-    ],
-    "description": [
-      "Une maison d'habitation"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 2883,
-      "avg": 3300,
-      "max": 3748
-    },
-    "est_price_m2": 3300,
-    "code_insee": "31506",
-    "code_postal": 31650,
-    "code_departement": "31",
-    "code_region": 76.0,
-    "nom_departement": "Haute-Garonne",
-    "nom_region": "Occitanie"
-  },
-  "110457": {
-    "titre": "Annonce n°110457 : une maison d'habitation à Toulouse (Haute-Garonne), mise à prix : 465 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
-    "type_vente": "Vente aux enchères publiques sur licitation",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SCP Cabinet Mercié, Avocats associés"
-    ],
-    "telephones": [
-      "05 34 45 54 01"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/57/vente-aux-encheres/une-maison-d-habitation/toulouse/haute-garonne/110457.html",
-    "id": "110457",
-    "mise_a_prix": 465000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Toulouse",
-    "adresse": "35 bis, chemin des Côtes de Pech-David",
-    "coords": {
-      "latitude": 43.5706444,
-      "longitude": 1.4461052
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison d'habitation"
-    ],
-    "description": [
-      "Une maison d'habitation"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 2957,
-      "avg": 3797,
-      "max": 5276
-    },
-    "est_price_m2": 3797,
-    "code_insee": "31555",
-    "code_postal": 31000,
-    "code_departement": "31",
-    "code_region": 76.0,
-    "nom_departement": "Haute-Garonne",
-    "nom_region": "Occitanie"
+    "est_price_m2": 8265,
+    "code_insee": "64122",
+    "code_postal": 64200,
+    "code_departement": "64",
+    "code_region": 75.0,
+    "nom_departement": "Pyrénées-Atlantiques",
+    "nom_region": "Nouvelle-Aquitaine"
   },
   "110350": {
     "titre": "Annonce n°110350 : un appartement à Toulouse (Haute-Garonne), mise à prix : 21 000 €",
@@ -16508,6 +16048,158 @@
     "nom_departement": "Haute-Garonne",
     "nom_region": "Occitanie"
   },
+  "110834": {
+    "titre": "Annonce n°110834 : un appartement à Toulouse (Haute-Garonne), mise à prix : 250 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 14:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Philippe Dupuy, de la SELARL Dupuy - Peene, Avocat"
+    ],
+    "telephones": [
+      "05 61 14 00 72"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/34/vente-aux-encheres/un-appartement/toulouse/haute-garonne/110834.html",
+    "id": "110834",
+    "mise_a_prix": 250000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Toulouse",
+    "adresse": "22, rue Déodora 68, allée Demoiselles",
+    "coords": {
+      "latitude": 43.5880585,
+      "longitude": 1.458562
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 5 janvier 2027 de 10h à 11h",
+    "visite_dt": "2027-01-05 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 95,17 m², au 1er étage, de type T4, comprenant : séjour, salon, cuisine, deux chambres, salle de bains, wc Dépendances, chambre de bonne, cave Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 95.17,
+    "stats_bien": {
+      "min": 3104,
+      "avg": 3825,
+      "max": 5091
+    },
+    "est_price_m2": 3825,
+    "code_insee": "31555",
+    "code_postal": 31000,
+    "code_departement": "31",
+    "code_region": 76.0,
+    "nom_departement": "Haute-Garonne",
+    "nom_region": "Occitanie"
+  },
+  "110834_1": {
+    "titre": "Annonce n°110834 : un appartement à Toulouse (Haute-Garonne), mise à prix : 250 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 14:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Philippe Dupuy, de la SELARL Dupuy - Peene, Avocat"
+    ],
+    "telephones": [
+      "05 61 14 00 72"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/34/vente-aux-encheres/un-appartement/toulouse/haute-garonne/110834.html",
+    "id": "110834_1",
+    "mise_a_prix": 40000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Montredon-Labessonnié (Tarn)",
+    "adresse": "8, av. des Docteurs Lavergne",
+    "coords": {
+      "latitude": 43.7198105,
+      "longitude": 2.3305283
+    },
+    "trib_anom": true,
+    "visite": "Visite sur place lundi 4 janvier 2027 de 9h30 à 10h30",
+    "visite_dt": "2027-01-04 09:30",
+    "visite_state": 1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 177 m², comprenant : séjour, salle à manger, cuisine, quatre chambres, salle de bains et wc, garage Jardin Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 177.0,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "81182",
+    "code_postal": 81360,
+    "code_departement": "81",
+    "code_region": 76.0,
+    "nom_departement": "Tarn",
+    "nom_region": "Occitanie"
+  },
+  "110841": {
+    "titre": "Annonce n°110841 : une maison d'habitation à Miremont (Haute-Garonne), mise à prix : 70 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Toulouse (Haute Garonne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-28 14:00",
+    "dt_vente_limit": "2027-02-07",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Isabelle Faivre, Avocat"
+    ],
+    "telephones": [
+      "05 61 21 14 96"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/41/vente-aux-encheres/une-maison-d-habitation/miremont/haute-garonne/110841.html",
+    "id": "110841",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Miremont",
+    "adresse": "211, chemin de Burguerolles",
+    "coords": {
+      "latitude": 43.3895302,
+      "longitude": 1.4047463
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 19 janvier 2027 de 10h à 11h",
+    "visite_dt": "2027-01-19 10:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 264,85 m², de type 9, type ancienne ferme Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 264.85,
+    "stats_bien": {
+      "min": 2153,
+      "avg": 2682,
+      "max": 3498
+    },
+    "est_price_m2": 2682,
+    "code_insee": "31345",
+    "code_postal": 31190,
+    "code_departement": "31",
+    "code_region": 76.0,
+    "nom_departement": "Haute-Garonne",
+    "nom_region": "Occitanie"
+  },
   "110465": {
     "titre": "Annonce n°110465 : une maison individuelle à Lamagistère (Tarn-et-Garonne), mise à prix : 43 000 €",
     "date_publication": "2026-10-28T00:00:00+01:00",
@@ -16610,105 +16302,59 @@
     "nom_departement": "Tarn-et-Garonne",
     "nom_region": "Occitanie"
   },
-  "110375": {
-    "titre": "Annonce n°110375 : un bâtiment industriel à Saint-Étienne (Loire), mise à prix : 60 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Saint-Étienne (Loire)",
+  "110827": {
+    "titre": "Annonce n°110827 : un immeuble à usage d'habitation à Montredon-Labessonnié (Tarn), mise à prix : 12 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Castres (Tarn)",
     "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
+    "dt_vente": "2027-01-08 14:00",
+    "dt_vente_limit": "2027-01-18",
     "sell_state": 0,
     "avocats": [
-      "Maître Romain Maymon, Avocat"
+      "Maître Hélène Arnaud-Laur, de la SCPI Maignial - Arnaud-Laur - Gros - Delheure - Martinet-Gambarotto, Avocat",
+      "Maître Colette Falquet, Avocat"
     ],
     "telephones": [
-      "04 77 25 97 97"
+      "05 63 78 22 68",
+      "05 61 53 10 60"
     ],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/75/vente-aux-encheres/un-batiment-industriel/saint-etienne/loire/110375.html",
-    "id": "110375",
-    "mise_a_prix": 60000,
-    "est_price": null,
-    "fac_baisse": true,
-    "prix_final": null,
-    "ville": "Saint-Étienne",
-    "adresse": "18, rue Bertrand Russel",
-    "coords": {
-      "latitude": 45.4349365,
-      "longitude": 4.4400406
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 13 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-13 11:00",
-    "visite_state": 0,
-    "type": [
-      "Un bâtiment industriel"
-    ],
-    "description": [
-      "Un bâtiment industriel de 406,65 m² loi Carrez, outre 57,85 m² hors Carrez, divisé en deux dépôts en enfilade, comprenant : cabine de douche et wc séparé, et un niveau supérieur avec trois pièces à usage de bureaux Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 406.65,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "42218",
-    "code_postal": 42000,
-    "code_departement": "42",
-    "code_region": 84.0,
-    "nom_departement": "Loire",
-    "nom_region": "Auvergne-Rhône-Alpes"
-  },
-  "110483": {
-    "titre": "Annonce n°110483 : un appartement à Saint-Étienne (Loire), mise à prix : 12 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Saint-Étienne (Loire)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 14:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SARL Lex Mensa, Avocats"
-    ],
-    "telephones": [
-      "04 77 32 79 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/83/vente-aux-encheres/un-appartement/saint-etienne/loire/110483.html",
-    "id": "110483",
+    "url": "https://www.licitor.com/annonce/11/08/27/vente-aux-encheres/un-immeuble-a-usage-d-habitation/montredon-labessonnie/tarn/110827.html",
+    "id": "110827",
     "mise_a_prix": 12000,
     "est_price": null,
     "fac_baisse": null,
     "prix_final": null,
-    "ville": "Saint-Étienne",
-    "adresse": "42, rue de La Montat",
+    "ville": "Montredon-Labessonnié",
+    "adresse": "35 et 37, Grand Rue",
     "coords": {
-      "latitude": 45.4406586,
-      "longitude": 4.4027791
+      "latitude": 43.7200584,
+      "longitude": 2.3286309
     },
     "trib_anom": false,
-    "visite": "Visite sur place vendredi 20 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-20 11:00",
-    "visite_state": 0,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
     "type": [
-      "Un appartement"
+      "Un immeuble à usage d'habitation"
     ],
     "description": [
-      "Un appartement de 49,90 m², au 4ème étage, comprenant : entrée, cuisine, pièce à vivre, chambre, salle de douche, wc Cave Inoccupé"
+      "Un immeuble à usage d'habitation"
     ],
-    "occupation": "Libre",
-    "surface_m2": 49.9,
+    "occupation": null,
+    "surface_m2": null,
     "stats_bien": {
-      "min": 1540,
-      "avg": 1975,
-      "max": 2626
+      "min": 861,
+      "avg": 1171,
+      "max": 1609
     },
-    "est_price_m2": 1975,
-    "code_insee": "42218",
-    "code_postal": 42000,
-    "code_departement": "42",
-    "code_region": 84.0,
-    "nom_departement": "Loire",
-    "nom_region": "Auvergne-Rhône-Alpes"
+    "est_price_m2": 1171,
+    "code_insee": "81182",
+    "code_postal": 81360,
+    "code_departement": "81",
+    "code_region": 76.0,
+    "nom_departement": "Tarn",
+    "nom_region": "Occitanie"
   },
   "110525": {
     "titre": "Annonce n°110525 : un bâtiment à usage d'activités et de commerce à Savigneux (Loire), mise à prix : 200 000 €",
@@ -16788,7 +16434,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-03 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -16840,7 +16486,7 @@
     "trib_anom": false,
     "visite": "Visite sur place jeudi 3 décembre 2026 de 10h à 11h",
     "visite_dt": "2026-12-03 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un local à usage commercial"
     ],
@@ -16904,110 +16550,6 @@
     "code_departement": "42",
     "code_region": 84.0,
     "nom_departement": "Loire",
-    "nom_region": "Auvergne-Rhône-Alpes"
-  },
-  "110366": {
-    "titre": "Annonce n°110366 : un appartement à Lyon 2ème (Rhône), mise à prix : 8 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lyon (Rhône)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 13:30",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Cabinet Juge - Fialaire Avocats, Avocat"
-    ],
-    "telephones": [
-      "04 72 81 28 40"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/66/vente-aux-encheres/un-appartement/lyon-2eme/rhone/110366.html",
-    "id": "110366",
-    "mise_a_prix": 8000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Lyon 2ème",
-    "adresse": "16, rue Palais Grillet",
-    "coords": {
-      "latitude": 45.7625198,
-      "longitude": 4.835001
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mercredi 18 novembre 2026 de 10h à 12h",
-    "visite_dt": "2026-11-18 10:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 34,88 m², au 2ème étage, comprenant : hall d'entrée, chambre, salle de bains, séjour-cuisine, wc, placard de rangement"
-    ],
-    "occupation": null,
-    "surface_m2": 34.88,
-    "stats_bien": {
-      "min": 4275,
-      "avg": 5293,
-      "max": 6285
-    },
-    "est_price_m2": 5293,
-    "code_insee": "69382",
-    "code_postal": 69002,
-    "code_departement": "69",
-    "code_region": 84.0,
-    "nom_departement": "Rhône",
-    "nom_region": "Auvergne-Rhône-Alpes"
-  },
-  "110409": {
-    "titre": "Annonce n°110409 : un ténement immobilier à Cailloux-sur-Fontaines (Rhône), mise à prix : 500 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Lyon (Rhône)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 13:30",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Florence Charvolin, de la SELARL ADK Avocats, Avocat associé"
-    ],
-    "telephones": [
-      "04 72 56 73 33"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/09/vente-aux-encheres/un-tenement-immobilier/cailloux-sur-fontaines/rhone/110409.html",
-    "id": "110409",
-    "mise_a_prix": 500000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Cailloux-sur-Fontaines",
-    "adresse": "195, rue du Petit Guillermet",
-    "coords": {
-      "latitude": 45.853199,
-      "longitude": 4.8757939
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 24 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-24 11:00",
-    "visite_state": 0,
-    "type": [
-      "Un ténement immobilier"
-    ],
-    "description": [
-      "Un ténement immobilier consistant en : Trois terrains à bâtir viabilisés déstinés à la construction de maisons individuelles de 250 m² maximum Un terrain potentiellement constructible, également viabilisé, qui peut accueillir soit une maison individuelle soit un immeuble collectif Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 250.0,
-    "stats_bien": {
-      "min": 3647,
-      "avg": 4671,
-      "max": 6150
-    },
-    "est_price_m2": 4671,
-    "code_insee": "69033",
-    "code_postal": 69270,
-    "code_departement": "69",
-    "code_region": 84.0,
-    "nom_departement": "Rhône",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
   "110529": {
@@ -17750,6 +17292,64 @@
     "nom_departement": "Rhône",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
+  "110815": {
+    "titre": "Annonce n°110815 : un appartement à Dardilly (Rhône), mise à prix : 70 000 €",
+    "date_publication": "2026-12-03T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Lyon (Rhône)",
+    "type_vente": "Vente aux enchères publiques en un seul lot",
+    "dt_vente": "2027-01-28 13:30",
+    "dt_vente_limit": "2027-02-07",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Florence Charvolin, membre de la SELARL ADK, Avocat",
+      "Maître Vincent Perraut, membre de la SELARL Sillard - Cordier et Associés, Avocat"
+    ],
+    "telephones": [
+      "04 72 56 73 33",
+      "01 39 20 15 75"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/15/vente-aux-encheres/un-appartement/dardilly/rhone/110815.html",
+    "id": "110815",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Dardilly",
+    "adresse": "8, chemin des Cuers",
+    "coords": {
+      "latitude": 45.7998314,
+      "longitude": 4.7676921
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 13 janvier 2027 de 10h à 12h",
+    "visite_dt": "2027-01-13 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement",
+      "Un garage",
+      "Un jardin"
+    ],
+    "description": [
+      "Un appartement de 80,94 m² , de type T4, au rez-de-chaussée, comprenant : séjour, buanderie, dégagement, wc, trois chambres",
+      "Un garage",
+      "Un jardin en jouissance privative (Lot n°2) Le bien est occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 80.94,
+    "stats_bien": {
+      "min": 2975,
+      "avg": 3797,
+      "max": 5015
+    },
+    "est_price_m2": 3797,
+    "code_insee": "69072",
+    "code_postal": 69570,
+    "code_departement": "69",
+    "code_region": 84.0,
+    "nom_departement": "Rhône",
+    "nom_region": "Auvergne-Rhône-Alpes"
+  },
   "110697": {
     "titre": "Annonce n°110697 : une maison d'habitation à Belley (Ain), mise à prix : 120 000 €",
     "date_publication": "2026-11-19T00:00:00+01:00",
@@ -18218,6 +17818,58 @@
     "nom_departement": "Haute-Savoie",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
+  "110826": {
+    "titre": "Annonce n°110826 : un appartement à Thonon-les-Bains (Haute-Savoie), mise à prix : 110 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Thonon-les-Bains (Haute Savoie)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-22 15:00",
+    "dt_vente_limit": "2027-02-01",
+    "sell_state": 0,
+    "avocats": [
+      "SELARL Rimondi - Alonso - Huissoud - Caroulle - Piettre, Avocats"
+    ],
+    "telephones": [
+      "04 50 26 31 46"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/26/vente-aux-encheres/un-appartement/thonon-les-bains/haute-savoie/110826.html",
+    "id": "110826",
+    "mise_a_prix": 110000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Thonon-les-Bains",
+    "adresse": "Résidence Le Bel Air 16, bd Bel Air",
+    "coords": {
+      "latitude": 46.367836,
+      "longitude": 6.4672933
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place vendredi 8 janvier 2027 de 14h à 15h",
+    "visite_dt": "2027-01-08 14:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 84,24 m², bâtiment A, au 3ème étage à gauche, 2ème porte sur le palier, de type 3, comprenant : hall d'entrée, cuisine, balcon, espace séjour-salle à manger, deux chambres, toilettes, salle de bains Balcon, cave Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 84.24,
+    "stats_bien": {
+      "min": 2845,
+      "avg": 3428,
+      "max": 4301
+    },
+    "est_price_m2": 3428,
+    "code_insee": "74281",
+    "code_postal": 74200,
+    "code_departement": "74",
+    "code_region": 84.0,
+    "nom_departement": "Haute-Savoie",
+    "nom_region": "Auvergne-Rhône-Alpes"
+  },
   "110546": {
     "titre": "Annonce n°110546 : un magasin, bureaux et réserves à Modane (Savoie), mise à prix : 85 000 €",
     "date_publication": "2026-11-02T00:00:00+01:00",
@@ -18615,6 +18267,59 @@
     "nom_departement": "Savoie",
     "nom_region": "Auvergne-Rhône-Alpes"
   },
+  "110825": {
+    "titre": "Annonce n°110825 : un appartement à Chambéry (Savoie), mise à prix : 127 600 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Chambéry (Savoie)",
+    "type_vente": "Vente aux enchères publiques par suite de saisie immobilière et de surenchère du 10ème",
+    "dt_vente": "2027-01-12 09:00",
+    "dt_vente_limit": "2027-01-22",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Julien Capdeville, de la SCP Louchet - Capdeville, Avocat",
+      "Maître Stéphane Bellina, de la SCP Le Ray - Bellina - Doyen, Avocat"
+    ],
+    "telephones": [
+      "04 79 38 59 01"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/25/vente-aux-encheres/un-appartement/chambery/savoie/110825.html",
+    "id": "110825",
+    "mise_a_prix": 127600,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Chambéry",
+    "adresse": "L'Élipse 645, rue du Pré de l'Ane",
+    "coords": {
+      "latitude": 45.5987549,
+      "longitude": 5.9140892
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 30 décembre 2026 de 11h à 12h",
+    "visite_dt": "2026-12-30 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 65,48 m², au niveau R+5, de type 3, comprenant : entrée, cellier, pièce principale avec séjour, balcon, coin-cuisine, deux chambres, wc, salle de bains, Garage"
+    ],
+    "occupation": null,
+    "surface_m2": 65.48,
+    "stats_bien": {
+      "min": 1934,
+      "avg": 2358,
+      "max": 2974
+    },
+    "est_price_m2": 2358,
+    "code_insee": "73065",
+    "code_postal": 73000,
+    "code_departement": "73",
+    "code_region": 84.0,
+    "nom_departement": "Savoie",
+    "nom_region": "Auvergne-Rhône-Alpes"
+  },
   "110621": {
     "titre": "Annonce n°110621 : vingt-quatre parcelles de terrain agricoles ou naturelle à Flachères (Isère)",
     "date_publication": "2026-11-10T00:00:00+01:00",
@@ -18949,58 +18654,6 @@
     "nom_departement": null,
     "nom_region": null
   },
-  "110454": {
-    "titre": "Annonce n°110454 : deux maisons à usage d'habitation individuelles à Château-Arnoux-Saint-Auban (Alpes-de-Haute-Provence), mise à prix : 300 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Digne-les-Bains (Alpes de Haute Provence)",
-    "type_vente": "Vente aux enchères publiques sur licitation",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Séverine Tartanson, de la SELARL Tartanson, Avocat"
-    ],
-    "telephones": [
-      "04 92 31 30 46"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/54/vente-aux-encheres/deux-maisons-a-usage-d-habitation-individuelles/chateau-arnoux-saint-auban/alpes-de-haute-provence/110454.html",
-    "id": "110454",
-    "mise_a_prix": 300000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Château-Arnoux-Saint-Auban",
-    "adresse": "10, route du Lac",
-    "coords": {
-      "latitude": 44.0877533,
-      "longitude": 6.023016
-    },
-    "trib_anom": null,
-    "visite": "Visite sur place lundi 16 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-16 14:00",
-    "visite_state": 0,
-    "type": [
-      "Deux maisons à usage d'habitation individuelles"
-    ],
-    "description": [
-      "Deux maisons à usage d'habitation individuelles sur terrain de 2692 m² Piscine Occupées"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 2692.0,
-    "stats_bien": {
-      "min": 1984,
-      "avg": 2504,
-      "max": 3274
-    },
-    "est_price_m2": 2504,
-    "code_insee": "04079",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
   "110521": {
     "titre": "Annonce n°110521 : un appartement à Lapalud (Vaucluse), mise à prix : 15 000 €",
     "date_publication": "2026-10-30T00:00:00+01:00",
@@ -19252,111 +18905,6 @@
     "code_departement": "84",
     "code_region": 93.0,
     "nom_departement": "Vaucluse",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "110420": {
-    "titre": "Annonce n°110420 : six appartements à Marseille 7ème (Bouches-du-Rhône), mise à prix : 490 000 €",
-    "date_publication": "2026-10-22T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-02 09:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Rémi Desbordes, de la SELARL Eklar Avocats, Avocat associé",
-      "Maître Philippe Barbier, Avocat"
-    ],
-    "telephones": [
-      "04 94 92 42 81"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/20/vente-aux-encheres/six-appartements/marseille-7eme/bouches-du-rhone/110420.html",
-    "id": "110420",
-    "mise_a_prix": 490000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Marseille 7ème",
-    "adresse": "6, bd de la Rade",
-    "coords": {
-      "latitude": 43.2868423,
-      "longitude": 5.3522973
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place lundi 16 novembre 2026 de 10h à 12h",
-    "visite_dt": "2026-11-16 10:00",
-    "visite_state": 0,
-    "type": [
-      "Six appartements"
-    ],
-    "description": [
-      "Six appartements respectivement : - de 45,75 m², au rez-de-chaussée, de type T3 (loué) - de 32,46 m², au rez-de-chaussée, avec jouissance d'une cour (loué) - de 18,98 m², au 1er étage, de type studio (loué) - de 22,41 m², au 1er étage, de type T2 et avec jouissance d'une terrasse (loué) - de 43,40 m², au rez-de-chaussée, de type T2 avec mezzanine (occupé) - de 29,99 m², au 1er étage, de type T2 (loué)"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 192.99,
-    "stats_bien": {
-      "min": 4979,
-      "avg": 5967,
-      "max": 8441
-    },
-    "est_price_m2": 5967,
-    "code_insee": "13207",
-    "code_postal": 13007,
-    "code_departement": "13",
-    "code_region": 93.0,
-    "nom_departement": "Bouches-du-Rhône",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "110614": {
-    "titre": "Annonce n°110614 : un appartement à Marseille 10ème (Bouches-du-Rhône), mise à prix : 15 643,88 €",
-    "date_publication": "2026-11-09T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
-    "type_vente": "Vente aux enchères publiques sur saisie immobilière",
-    "dt_vente": "2026-12-02 09:30",
-    "dt_vente_limit": "2026-12-12",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Guillaume Fabrice, FJ et Associés, Avocat associé"
-    ],
-    "telephones": [
-      "04 88 15 15 40"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/06/14/vente-aux-encheres/un-appartement/marseille-10eme/bouches-du-rhone/110614.html",
-    "id": "110614",
-    "mise_a_prix": 15643,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Marseille 10ème",
-    "adresse": "Quartier Capelette 28, rue Antoine Blanc",
-    "coords": {
-      "latitude": 43.2852974,
-      "longitude": 5.4003258
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place lundi 23 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-23 11:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 45,81 m², comprenant : entrée, cuisine, séjour, deux chambres, wc Cave Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 45.81,
-    "stats_bien": {
-      "min": 2431,
-      "avg": 2917,
-      "max": 4082
-    },
-    "est_price_m2": 2917,
-    "code_insee": "13210",
-    "code_postal": 13010,
-    "code_departement": "13",
-    "code_region": 93.0,
-    "nom_departement": "Bouches-du-Rhône",
     "nom_region": "Provence-Alpes-Côte d'Azur"
   },
   "110520": {
@@ -19734,58 +19282,6 @@
     "documents": [],
     "url": "https://www.licitor.com/annonce/11/07/97/vente-aux-encheres/un-appartement/marseille-2eme/bouches-du-rhone/110797.html",
     "id": "110797",
-    "mise_a_prix": 10000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Marseille 2ème",
-    "adresse": "Quartier Joliette 66, bd des Dames",
-    "coords": {
-      "latitude": 43.3026123,
-      "longitude": 5.3695998
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place mardi 5 janvier 2027 de 10h à 11h",
-    "visite_dt": "2027-01-05 10:00",
-    "visite_state": 1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 44,13 m², comprenant : hall, salle à manger, chambre, cuisine, wc Cave"
-    ],
-    "occupation": null,
-    "surface_m2": 44.13,
-    "stats_bien": {
-      "min": 2556,
-      "avg": 3072,
-      "max": 3696
-    },
-    "est_price_m2": 3072,
-    "code_insee": "13202",
-    "code_postal": 13002,
-    "code_departement": "13",
-    "code_region": 93.0,
-    "nom_departement": "Bouches-du-Rhône",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "110798": {
-    "titre": "Annonce n°110798 : un appartement à Marseille 2ème (Bouches-du-Rhône), mise à prix : 10 000 €",
-    "date_publication": "2026-11-30T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
-    "type_vente": "Vente par adjudication",
-    "dt_vente": "2027-01-13 09:30",
-    "dt_vente_limit": "2027-01-23",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Charlotte Gauchon, de SOLENT Avocats, Avocat"
-    ],
-    "telephones": [
-      "07 56 28 34 30"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/07/98/vente-aux-encheres/un-appartement/marseille-2eme/bouches-du-rhone/110798.html",
-    "id": "110798",
     "mise_a_prix": 10000,
     "est_price": null,
     "fac_baisse": null,
@@ -20214,7 +19710,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place mercredi 2 décembre 2026 de 11h à 12h et mercredi 9 décembre 2026 de 14h à 15h",
-    "visite_dt": "2026-12-02 11:00",
+    "visite_dt": "2026-12-09 14:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -20236,526 +19732,6 @@
     "code_region": 93.0,
     "nom_departement": "Var",
     "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "110289": {
-    "titre": "Annonce n°110289 : un appartement à Nice (Alpes-Maritimes), mise à prix : 30 000 €",
-    "date_publication": "2026-10-14T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Christophe Nani, Avocat"
-    ],
-    "telephones": [
-      "04 93 16 03 32"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/89/vente-aux-encheres/un-appartement/nice/alpes-maritimes/110289.html",
-    "id": "110289",
-    "mise_a_prix": 30000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Nice",
-    "adresse": "8, rue Abbé Grégoire",
-    "coords": {
-      "latitude": 43.7053986,
-      "longitude": 7.2575674
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place mercredi 18 novembre 2026 de 11h à 12h et mardi 24 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-24 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 35,01 m², au 1er étage, comprenant : entrée, cuisine, séjour, chambre, wc, balcon Inoccupé"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 35.01,
-    "stats_bien": {
-      "min": 3446,
-      "avg": 4117,
-      "max": 5211
-    },
-    "est_price_m2": 4117,
-    "code_insee": "06088",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110382": {
-    "titre": "Annonce n°110382 : un appartement à Cannes (Alpes-Maritimes), mise à prix : 25 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Renaud Essner, de la SELARL Cabinet Essner, Avocat associé",
-      "Maître Emmanuel Voisin-Moncho, Avocat"
-    ],
-    "telephones": [
-      "04 97 06 68 80",
-      "04 93 99 05 31"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/82/vente-aux-encheres/un-appartement/cannes/alpes-maritimes/110382.html",
-    "id": "110382",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Cannes",
-    "adresse": "Lieudit Le Suquet 26, rue du Pré",
-    "coords": {
-      "latitude": 43.5500717,
-      "longitude": 7.0089927
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place mardi 17 novembre 2026 de 11h à 12h et mardi 24 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-24 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 74,18 m² Garage Un autre appartement dégradé par des squatteurs Cour, cave Occupés"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 74.18,
-    "stats_bien": {
-      "min": 5313,
-      "avg": 6540,
-      "max": 9619
-    },
-    "est_price_m2": 6540,
-    "code_insee": "06029",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110385": {
-    "titre": "Annonce n°110385 : un appartement à Antibes (Alpes-Maritimes), mise à prix : 70 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELARL Lauga et associés, Avocats"
-    ],
-    "telephones": [
-      "04 93 38 09 72"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/85/vente-aux-encheres/un-appartement/antibes/alpes-maritimes/110385.html",
-    "id": "110385",
-    "mise_a_prix": 70000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Antibes",
-    "adresse": "La Palmeraire 27, bd de la Pinède",
-    "coords": {
-      "latitude": 43.5698051,
-      "longitude": 7.1172271
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place lundi 16 novembre 2026 à 14h et lundi 23 novembre 2026 à 11h",
-    "visite_dt": "2026-11-23 11:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 66,01 m², de deux pièces, comprenant : entrée, chambre, salon, dressing, cuisine, wc, salle de bains Emplacement de parking, cave Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 66.01,
-    "stats_bien": {
-      "min": 5128,
-      "avg": 6332,
-      "max": 7738
-    },
-    "est_price_m2": 6332,
-    "code_insee": "06004",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110386": {
-    "titre": "Annonce n°110386 : une villa à Villeneuve-Loubet (Alpes-Maritimes), mise à prix : 200 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELARL Kieffer - Monasse et Associés, Avocats"
-    ],
-    "telephones": [
-      "04 93 34 88 40"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/86/vente-aux-encheres/une-villa/villeneuve-loubet/alpes-maritimes/110386.html",
-    "id": "110386",
-    "mise_a_prix": 200000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Villeneuve-Loubet",
-    "adresse": "Les Hameaux du Soleil 7, allée des Hortensias 753, chemin de la Colle",
-    "coords": {
-      "latitude": 43.6687012,
-      "longitude": 7.1180682
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place lundi 16 novembre 2026 de 14h à 15h et vendredi 20 novembre 2026 de 11h à 12h",
-    "visite_dt": "2026-11-20 11:00",
-    "visite_state": 0,
-    "type": [
-      "Une villa"
-    ],
-    "description": [
-      "Une villa de 88,85 m², mitoyenne, comprenant : Au rez-de-chaussée : entrée, cuisine, wc, cellier, séjour/salle à manger, véranda À l'étage : deux chambres, bureau, salle de douche, wc Parking Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 88.85,
-    "stats_bien": {
-      "min": 4221,
-      "avg": 5072,
-      "max": 6553
-    },
-    "est_price_m2": 5072,
-    "code_insee": "06161",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110388": {
-    "titre": "Annonce n°110388 : un appartement à Cannes (Alpes-Maritimes), mise à prix : 120 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "SELARL Hautecoeur - Ducray, Avocats",
-      "Maître Audrey Bagarri, SELARL Ab-Juris, Avocat"
-    ],
-    "telephones": [
-      "04 93 16 36 90",
-      "04 97 02 09 37"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/88/vente-aux-encheres/un-appartement/cannes/alpes-maritimes/110388.html",
-    "id": "110388",
-    "mise_a_prix": 120000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Cannes",
-    "adresse": "4, rue de Colmar",
-    "coords": {
-      "latitude": 43.5549393,
-      "longitude": 7.0278449
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place lundi 16 novembre 2026 de 11h à 12h et lundi 23 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-23 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 108,20 m², au 1er étage, comprenant : hall, séjour-cuisine, cellier, dégagement, wc, salle de bains/placard, trois chambres avec placards, chambre, dressing avec placard, salle de bains, mezzanine, wc Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 108.2,
-    "stats_bien": {
-      "min": 5455,
-      "avg": 7126,
-      "max": 9197
-    },
-    "est_price_m2": 7126,
-    "code_insee": "06029",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110458": {
-    "titre": "Annonce n°110458 : deux petits appartements à Le Cannet (Alpes-Maritimes), mise à prix : 35 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Valérie Bardi, Avocat"
-    ],
-    "telephones": [
-      "04 97 03 16 03"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/58/vente-aux-encheres/deux-petits-appartements/le-cannet/alpes-maritimes/110458.html",
-    "id": "110458",
-    "mise_a_prix": 35000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Le Cannet",
-    "adresse": "217, rue Saint-Sauveur",
-    "coords": {
-      "latitude": 43.5770416,
-      "longitude": 7.0204382
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place mercredi 18 novembre 2026 de 14h30 à 15h30 et mercredi 25 novembre 2026 de 14h30 à 15h30",
-    "visite_dt": "2026-11-25 14:30",
-    "visite_state": 0,
-    "type": [
-      "Deux petits appartements"
-    ],
-    "description": [
-      "Deux petits appartements respectivement aux 2ème et 3ème étages, comprenant chacun une chambre et une petite cuisine Cave au sous-sol Pièce avec wc / débarras au 1er étage Les biens sont inoccupés et à l'état d'abandon"
-    ],
-    "occupation": "Libre",
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 3509,
-      "avg": 4526,
-      "max": 6730
-    },
-    "est_price_m2": 4526,
-    "code_insee": "06030",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110462": {
-    "titre": "Annonce n°110462 : un appartement à Cannes (Alpes-Maritimes), mise à prix : 90 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques en deux lots",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Laurence Sportes, Avocat"
-    ],
-    "telephones": [
-      "04 93 99 51 77"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/62/vente-aux-encheres/un-appartement/cannes/alpes-maritimes/110462.html",
-    "id": "110462",
-    "mise_a_prix": 90000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Cannes",
-    "adresse": "37, rue du Docteur Calmette",
-    "coords": {
-      "latitude": 43.5723152,
-      "longitude": 7.0063429
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place mercredi 18 novembre 2026 de 9h30 à 10h30 et lundi 23 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-23 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 63,05 m², au 1er étage, de trois pièces Cave au sous-sol Mansarde au 4ème étage Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 63.05,
-    "stats_bien": {
-      "min": 3094,
-      "avg": 3493,
-      "max": 4118
-    },
-    "est_price_m2": 3493,
-    "code_insee": "06030",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110462_1": {
-    "titre": "Annonce n°110462 : un appartement à Cannes (Alpes-Maritimes), mise à prix : 90 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques en deux lots",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Laurence Sportes, Avocat"
-    ],
-    "telephones": [
-      "04 93 99 51 77"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/62/vente-aux-encheres/un-appartement/cannes/alpes-maritimes/110462.html",
-    "id": "110462_1",
-    "mise_a_prix": 80000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Le Cannet",
-    "adresse": "Les Cèdres 4, av. Dolce Farniente",
-    "coords": {
-      "latitude": 43.5663605,
-      "longitude": 7.0215516
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place mercredi 18 novembre 2026 de 11h à 12h et lundi 23 novembre 2026 de 15h30 à 16h30",
-    "visite_dt": "2026-11-23 15:30",
-    "visite_state": 0,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 70,78 m², de quatre pièces Cave au sous-sol Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 70.78,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "06029",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110641": {
-    "titre": "Annonce n°110641 : un studio cabine à Cannes (Alpes-Maritimes), mise à prix : 109 600 €",
-    "date_publication": "2026-11-11T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Myriam Lazreug, Avocat"
-    ],
-    "telephones": [
-      "04 97 06 71 97"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/06/41/vente-aux-encheres/un-studio-cabine/cannes/alpes-maritimes/110641.html",
-    "id": "110641",
-    "mise_a_prix": 109600,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Cannes",
-    "adresse": "Dyonisos 78, bd du Midi",
-    "coords": {
-      "latitude": 43.5412827,
-      "longitude": 6.9596906
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place lundi 23 novembre 2026 de 11h à 12h et vendredi 27 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-27 14:00",
-    "visite_state": 0,
-    "type": [
-      "Un studio cabine"
-    ],
-    "description": [
-      "Un studio cabine au 1er étage, escalier B2, portant le n°210, comprenant : entrée avec rangement, séjour, kitchenette, salle de bains avec wc, cabine La jouissance exclusive d'une loggia Cave, au sous-sol, escalier B1-B2, portant le n°68 Emplacement de parking extérieur, portant le n°88 Inoccupé"
-    ],
-    "occupation": "Libre",
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 5569,
-      "avg": 7462,
-      "max": 11628
-    },
-    "est_price_m2": 7462,
-    "code_insee": "06029",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "110642": {
-    "titre": "Annonce n°110642 : une propriété à Châteauneuf-Grasse (Alpes-Maritimes), mise à prix : 600 000 €",
-    "date_publication": "2026-11-11T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-12-03 09:00",
-    "dt_vente_limit": "2026-12-13",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Myriam Lazreug, Avocat"
-    ],
-    "telephones": [
-      "04 97 06 71 97"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/06/42/vente-aux-encheres/une-propriete/chateauneuf-grasse/alpes-maritimes/110642.html",
-    "id": "110642",
-    "mise_a_prix": 600000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": null,
-    "ville": "Châteauneuf-Grasse",
-    "adresse": "154, chemin du Cayan",
-    "coords": {
-      "latitude": 43.6718597,
-      "longitude": 6.9928608
-    },
-    "trib_anom": null,
-    "visite": "Visites sur place lundi 23 novembre 2026 de 11h à 12h et vendredi 27 novembre 2026 de 14h à 15h",
-    "visite_dt": "2026-11-27 14:00",
-    "visite_state": 0,
-    "type": [
-      "Une propriété"
-    ],
-    "description": [
-      "Une propriété comprenant : maison principale, studio annexe indépenant, piscine, garage Inoccupée"
-    ],
-    "occupation": "Libre",
-    "surface_m2": null,
-    "stats_bien": {
-      "min": 4677,
-      "avg": 6080,
-      "max": 8754
-    },
-    "est_price_m2": 6080,
-    "code_insee": "06038",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
   },
   "110383": {
     "titre": "Annonce n°110383 : un immeuble à Cannes (Alpes-Maritimes), mise à prix : 200 000 €",
@@ -20787,7 +19763,7 @@
     "trib_anom": null,
     "visite": "Visites sur place jeudi 26 novembre 2026 de 11h à 12h et jeudi 3 décembre 2026 de 14h à 15h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un immeuble"
     ],
@@ -20839,7 +19815,7 @@
     "trib_anom": null,
     "visite": "Visites sur place jeudi 26 novembre 2026 de 14h à 15h et jeudi 3 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-03 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une propriété"
     ],
@@ -20962,7 +19938,7 @@
     "trib_anom": null,
     "visite": "Visites sur place : Pour la maison : vendredi 27 novembre 2026 de 9h30 à 10h30 et mercredi 2 décembre 2026 de 14h à 15h Pour le terrain : vendredi 27 novembre 2026 de 10h40 à 11h40",
     "visite_dt": "2026-12-02 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison"
     ],
@@ -21014,7 +19990,7 @@
     "trib_anom": null,
     "visite": "Visites sur place jeudi 26 novembre 2026 de 14h à 15h et jeudi 3 décembre 2026 de 14h à 15h",
     "visite_dt": "2026-12-03 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -21446,6 +20422,260 @@
     "nom_departement": null,
     "nom_region": null
   },
+  "110845": {
+    "titre": "Annonce n°110845 : une maison d'habitation à La Gaude (Alpes-Maritimes), mise à prix : 370 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2027-01-14 09:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "SELARL Maxime Rouillot - Franck Gambini, Avocats"
+    ],
+    "telephones": [
+      "04 93 36 05 77"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/45/vente-aux-encheres/une-maison-d-habitation/la-gaude/alpes-maritimes/110845.html",
+    "id": "110845",
+    "mise_a_prix": 370000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "La Gaude",
+    "adresse": "Quartier Les Salles 695, chemin du Val de Cagnes",
+    "coords": {
+      "latitude": 43.7000847,
+      "longitude": 7.1426477
+    },
+    "trib_anom": null,
+    "visite": "Visites sur place lundi 21 décembre 2026 de 10h à 11h et lundi 4 janvier 2027 de 14h à 15h",
+    "visite_dt": "2026-12-21 10:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 138,03 m² Dépendances et terrain attenant Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 138.03,
+    "stats_bien": {
+      "min": 4233,
+      "avg": 5497,
+      "max": 8007
+    },
+    "est_price_m2": 5497,
+    "code_insee": "06065",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
+  "110846": {
+    "titre": "Annonce n°110846 : une maison à Puget-Rostang (Alpes-Maritimes), mise à prix : 70 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 09:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Jessica Dudognon, Avocat"
+    ],
+    "telephones": [
+      "04 93 80 99 19"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/46/vente-aux-encheres/une-maison/puget-rostang/alpes-maritimes/110846.html",
+    "id": "110846",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Puget-Rostang",
+    "adresse": "Lieudit Bertrix",
+    "coords": {
+      "latitude": 43.9872004758,
+      "longitude": 6.93685582204
+    },
+    "trib_anom": false,
+    "visite": "Visites sur place lundi 4 janvier 2027 de 14h à 15h et mardi 5 janvier 2027 de 14h à 15h",
+    "visite_dt": "2027-01-04 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison"
+    ],
+    "description": [
+      "Une maison de 98,55 m² Parcelle de terrain Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 98.55,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": null,
+    "code_postal": 6260,
+    "code_departement": "6",
+    "code_region": 93.0,
+    "nom_departement": "Alpes-Maritimes",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "110847": {
+    "titre": "Annonce n°110847 : une villa à Grasse (Alpes-Maritimes), mise à prix : 498 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 09:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Renaud Essner, de la SELARL Cabinet Essner, Avocat associé",
+      "Maître Jean-Baptiste Durand, Avocat"
+    ],
+    "telephones": [
+      "04 97 06 68 80",
+      "04 94 61 06 49"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/47/vente-aux-encheres/une-villa/grasse/alpes-maritimes/110847.html",
+    "id": "110847",
+    "mise_a_prix": 498000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Grasse",
+    "adresse": "Lieudit Masseboeuf 8, route de Mouans-Sartoux",
+    "coords": {
+      "latitude": 43.6383705,
+      "longitude": 6.9751406
+    },
+    "trib_anom": null,
+    "visite": "Visites sur place mardi 5 janvier 2027 de 14h à 15h et vendredi 8 janvier 2027 de 11h à 12h",
+    "visite_dt": "2027-01-05 14:00",
+    "visite_state": 1,
+    "type": [
+      "Une villa"
+    ],
+    "description": [
+      "Une villa de 154,40 m², divisée en quatre appartements Deux au rez-de-chaussée Deux au 1er étage Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 154.4,
+    "stats_bien": {
+      "min": 4659,
+      "avg": 5571,
+      "max": 7372
+    },
+    "est_price_m2": 5571,
+    "code_insee": "06069",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
+  "110849": {
+    "titre": "Annonce n°110849 : un appartement à Nice (Alpes-Maritimes), mise à prix : 25 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 09:00",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Anne Mancel, Avocat"
+    ],
+    "telephones": [
+      "06 72 81 94 71"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/49/vente-aux-encheres/un-appartement/nice/alpes-maritimes/110849.html",
+    "id": "110849",
+    "mise_a_prix": 25000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Nice",
+    "adresse": "Immeuble Oudaias 146, av. Sainte-Marguerite",
+    "coords": {
+      "latitude": 43.6793671,
+      "longitude": 7.2108736
+    },
+    "trib_anom": null,
+    "visite": "Visites sur place mardi 29 décembre 2026 de 10h à 11h et jeudi 7 janvier 2027 de 14h à 15h",
+    "visite_dt": "2026-12-29 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 52,19 m², bâtiment A, au 1er étage du bloc A, escalier 1, de type T2, comprenant : hall, deux pièces, cuisine, salle d'eau, wc, balcon Cave Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 52.19,
+    "stats_bien": {
+      "min": 4006,
+      "avg": 4571,
+      "max": 5652
+    },
+    "est_price_m2": 4571,
+    "code_insee": "06088",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
+  "110848": {
+    "titre": "Annonce n°110848 : une maison à Sospel (Alpes-Maritimes), mise à prix : 5 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-21 09:00",
+    "dt_vente_limit": "2027-01-31",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Stéphanie Hobsterdre-Hautecoeur, de la SELARL Hautecoeur - Ducray, Avocat"
+    ],
+    "telephones": [
+      "04 93 16 36 90"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/48/vente-aux-encheres/une-maison/sospel/alpes-maritimes/110848.html",
+    "id": "110848",
+    "mise_a_prix": 5000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Sospel",
+    "adresse": "Quartier Fommarina 389, route du Colonel de Saint Jean Est",
+    "coords": {
+      "latitude": 43.8572273,
+      "longitude": 7.4375377
+    },
+    "trib_anom": null,
+    "visite": "Visites sur place mardi 5 janvier 2027 de 11h à 12h et mardi 12 janvier 2027 de 14h à 15h",
+    "visite_dt": "2027-01-05 11:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison"
+    ],
+    "description": [
+      "Une maison de 152,20 m², de deux niveaux sur rez-de-chaussée, à l'état de ruine Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 152.2,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "06136",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
   "110500": {
     "titre": "Annonce n°110500 : diverses parcelles de terres agricoles à Boucoiran-et-Nozières (Gard), mise à prix : 40 000 €",
     "date_publication": "2026-10-29T00:00:00+01:00",
@@ -21540,6 +20770,111 @@
     "est_price_m2": 2189,
     "code_insee": "30120",
     "code_postal": 30160,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
+  "110829": {
+    "titre": "Annonce n°110829 : une maison à usage d'habitation à Générargues (Gard), mise à prix : 75 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Alès (Gard)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-08 15:00",
+    "dt_vente_limit": "2026-12-18",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Aude Guiraudou-Samson, de la SELARL Aude Guiraudou-Samson, Avocat",
+      "SCP Axiojuris - Lexiens, Avocats"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/29/vente-aux-encheres/une-maison-a-usage-d-habitation/generargues/gard/110829.html",
+    "id": "110829",
+    "mise_a_prix": 75000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Générargues",
+    "adresse": "871-873, route de Mialet",
+    "coords": {
+      "latitude": 44.0811272,
+      "longitude": 3.9778111
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 150,90 m² Étage, sous-sol terrasse, terrain, piscine, local piscine Occupée Petite maison, de 21,53 m² Louée Appartement, de 51,09 m² Loué Cabanon à usage d'habitation, de 26,97 m² Loué Mobil-home Libre Mobil-home Occupé"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 250.49,
+    "stats_bien": {
+      "min": 1975,
+      "avg": 2540,
+      "max": 3413
+    },
+    "est_price_m2": 2540,
+    "code_insee": "30129",
+    "code_postal": 30140,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
+  "110832": {
+    "titre": "Annonce n°110832 : un immeuble à usage d'habitation à Saint-Ambroix (Gard), mise à prix : 27 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Alès (Gard)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-08 15:00",
+    "dt_vente_limit": "2026-12-18",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Marion Baillet-Garbouge, Avocat",
+      "Maître Caroline Deixonne, Avocat"
+    ],
+    "telephones": [
+      "04 66 86 61 29",
+      "04 66 36 90 90"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/32/vente-aux-encheres/un-immeuble-a-usage-d-habitation/saint-ambroix/gard/110832.html",
+    "id": "110832",
+    "mise_a_prix": 27000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Saint-Ambroix",
+    "adresse": "96, chemin des Maraichers",
+    "coords": {
+      "latitude": 44.2567596,
+      "longitude": 4.2062759
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un immeuble à usage d'habitation"
+    ],
+    "description": [
+      "Un immeuble à usage d'habitation Terrain"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 1659,
+      "avg": 2114,
+      "max": 2793
+    },
+    "est_price_m2": 2114,
+    "code_insee": "30227",
+    "code_postal": 30500,
     "code_departement": "30",
     "code_region": 76.0,
     "nom_departement": "Gard",
@@ -21905,6 +21240,152 @@
     "nom_departement": "Gard",
     "nom_region": "Occitanie"
   },
+  "110830": {
+    "titre": "Annonce n°110830 : une parcelle de terrain à Beaucaire (Gard), mise à prix : 86 800 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nîmes (Gard)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-10 09:30",
+    "dt_vente_limit": "2026-12-20",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Sonia Harnist, de la SELARL Harnist Avocat, Avocat",
+      "SCP Axiojuris - Lexiens, Avocats"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/30/vente-aux-encheres/une-parcelle-de-terrain/beaucaire/gard/110830.html",
+    "id": "110830",
+    "mise_a_prix": 86800,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Beaucaire",
+    "adresse": "Les Caunelles 50, av. des Collines d'Ugernum",
+    "coords": {
+      "latitude": 43.8219872,
+      "longitude": 4.6223254
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une parcelle de terrain"
+    ],
+    "description": [
+      "Une parcelle de terrain Avec une construction inachavée, comprenant : vide sanitaire, escalier, pièce principale, terrasse"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "30032",
+    "code_postal": 30300,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
+  "110831": {
+    "titre": "Annonce n°110831 : une maison à usage d'habitation à Beauvoisin (Gard), mise à prix : 130 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nîmes (Gard)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-10 09:30",
+    "dt_vente_limit": "2026-12-20",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Sonia Harnist, de la SELARL Harnist Avocat, Avocat",
+      "SCP Axiojuris - Lexiens, Avocats"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/31/vente-aux-encheres/une-maison-a-usage-d-habitation/beauvoisin/gard/110831.html",
+    "id": "110831",
+    "mise_a_prix": 130000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Beauvoisin",
+    "adresse": "Combe Rounive Chemin Puech La Galine Domaine La Galine",
+    "coords": {
+      "latitude": 43.6878357,
+      "longitude": 4.3228278
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation comprenant : Au rez-de-chaussée : séjour, salle à manger, séjour/salon, véranda, cuisine, couloir, wc, salle de bains, chambre, buanderie À l'étage : deux chambres, salle de bains Terrain : terrasse, pool house, piscine, jardin Dépendances Parcelles de vignes Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "30033",
+    "code_postal": 30640,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
+  "110833": {
+    "titre": "Annonce n°110833 : un appartement à Nîmes (Gard), mise à prix : 30 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nîmes (Gard)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2026-12-10 09:30",
+    "dt_vente_limit": "2026-12-20",
+    "sell_state": 0,
+    "avocats": [
+      "SELARL Eve Soulier - Jérôme Privat - Thomas Autric, Avocats"
+    ],
+    "telephones": [
+      "04 66 28 88 30"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/33/vente-aux-encheres/un-appartement/nimes/gard/110833.html",
+    "id": "110833",
+    "mise_a_prix": 30000,
+    "est_price": null,
+    "fac_baisse": true,
+    "prix_final": null,
+    "ville": "Nîmes",
+    "adresse": "24, rue Rivoli",
+    "coords": {
+      "latitude": 43.8258438,
+      "longitude": 4.3730302
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 63,64 m², dans le bâtiment I, Bloc III, au 4ème étage, porte droite, comprenant : entrée, cuisine, salle de séjour, loggia, deux chambres, salle de bains, wc Cave Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 63.64,
+    "stats_bien": {
+      "min": 1484,
+      "avg": 1917,
+      "max": 2808
+    },
+    "est_price_m2": 1917,
+    "code_insee": "30189",
+    "code_postal": 30000,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
   "110784": {
     "titre": "Annonce n°110784 : un local à usage commercial à Nîmes (Gard), mise à prix : 14 338,32 €",
     "date_publication": "2026-11-30T00:00:00+01:00",
@@ -21949,6 +21430,54 @@
     "est_price_m2": null,
     "code_insee": "30189",
     "code_postal": 30000,
+    "code_departement": "30",
+    "code_region": 76.0,
+    "nom_departement": "Gard",
+    "nom_region": "Occitanie"
+  },
+  "110839": {
+    "titre": "Annonce n°110839 : un garage à Saint-Laurent-d'Aigouze (Gard), mise à prix : 5 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nîmes (Gard)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-14 09:30",
+    "dt_vente_limit": "2027-01-24",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascale Comte, de la SELARL Delran - Comte - Bargeton-Dyens - Sergent - Alcalde, Avocat"
+    ],
+    "telephones": [
+      "04 66 36 11 34"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/39/vente-aux-encheres/un-garage/saint-laurent-d-aigouze/gard/110839.html",
+    "id": "110839",
+    "mise_a_prix": 5000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Saint-Laurent-d'Aigouze",
+    "adresse": "18, chemin de Vacaresse",
+    "coords": {
+      "latitude": 43.6374817,
+      "longitude": 4.1953821
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mercredi 23 décembre 2026 de 11h à 12h",
+    "visite_dt": "2026-12-23 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un garage"
+    ],
+    "description": [
+      "Un garage en rez-de-chaussée"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "30276",
+    "code_postal": 30220,
     "code_departement": "30",
     "code_region": 76.0,
     "nom_departement": "Gard",
@@ -22208,6 +21737,58 @@
     "nom_departement": "Hérault",
     "nom_region": "Occitanie"
   },
+  "110857": {
+    "titre": "Annonce n°110857 : une maison à usage d'habitation à Lézignan-la-Cèbe (Hérault), mise à prix : 150 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Béziers (Hérault)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-19 11:00",
+    "dt_vente_limit": "2027-01-29",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Benjamin Jegou, de la SELARL Avocarredhort, Avocat"
+    ],
+    "telephones": [
+      "04 67 28 35 51"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/57/vente-aux-encheres/une-maison-a-usage-d-habitation/lezignan-la-cebe/herault/110857.html",
+    "id": "110857",
+    "mise_a_prix": 150000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Lézignan-la-Cèbe",
+    "adresse": "31, rue des Terrasses Lotissement Le Bellevue",
+    "coords": {
+      "latitude": 43.4926529,
+      "longitude": 3.4307251
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place jeudi 17 décembre 2026 de 9h à 11h",
+    "visite_dt": "2026-12-17 09:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation Garage, terrain Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 2000,
+      "avg": 2665,
+      "max": 3743
+    },
+    "est_price_m2": 2665,
+    "code_insee": "34136",
+    "code_postal": 34120,
+    "code_departement": "34",
+    "code_region": 76.0,
+    "nom_departement": "Hérault",
+    "nom_region": "Occitanie"
+  },
   "110391": {
     "titre": "Annonce n°110391 : une maison de village à Lézignan-Corbières (Aude), mise à prix : 35 000 €",
     "date_publication": "2026-10-21T00:00:00+02:00",
@@ -22357,6 +21938,60 @@
     "est_price_m2": 1534,
     "code_insee": "11254",
     "code_postal": 11290,
+    "code_departement": "11",
+    "code_region": 76.0,
+    "nom_departement": "Aude",
+    "nom_region": "Occitanie"
+  },
+  "110856": {
+    "titre": "Annonce n°110856 : une maison à usage d'habitation à Trèbes (Aude), mise à prix : 54 000 €",
+    "date_publication": "2026-12-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Carcassonne (Aude)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-05 09:30",
+    "dt_vente_limit": "2027-01-15",
+    "sell_state": 0,
+    "avocats": [
+      "SCP Bouissinet-Serres, Avocats",
+      "Maître Benoît Croizier, de la SCP Blanquer - Croizier - Charpy - Selmo, Avocat"
+    ],
+    "telephones": [
+      "04 68 72 39 36",
+      "04 68 90 17 17"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/08/56/vente-aux-encheres/une-maison-a-usage-d-habitation/trebes/aude/110856.html",
+    "id": "110856",
+    "mise_a_prix": 54000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Trèbes",
+    "adresse": "59, rue d'Occitanie",
+    "coords": {
+      "latitude": 43.2060852,
+      "longitude": 2.4541619
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place jeudi 17 décembre 2026 à 14h30",
+    "visite_dt": "2026-12-17 14:30",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 89,10 m², de type V, comprenant : Au rez-de-chaussée : entrée, wc, couloir, pièce de vie, cuisine Au 1er étage : palier, mezzanine, deux chambres, pièce type bureau, salle de bains Garage Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 89.1,
+    "stats_bien": {
+      "min": 1174,
+      "avg": 1620,
+      "max": 2536
+    },
+    "est_price_m2": 1620,
+    "code_insee": "11397",
+    "code_postal": 11800,
     "code_departement": "11",
     "code_region": 76.0,
     "nom_departement": "Aude",
