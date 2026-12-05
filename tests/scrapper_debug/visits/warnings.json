@@ -296,27 +296,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/05/59/vente-aux-encheres/une-maison-a-usage-d-habitation/galgon/gironde/110559.html",
-    "id": "110559",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/39/vente-aux-encheres/une-maison/libourne/gironde/110639.html",
-    "id": "110639",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/39/vente-aux-encheres/une-maison/libourne/gironde/110639.html",
-    "id": "110639_1",
-    "warnings": [
-      "coordonnées géographiques manquantes"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/07/63/vente-aux-encheres/parcelles-de-vigne/vensac/gironde/110763.html",
     "id": "110763",
     "warnings": [
@@ -403,6 +382,13 @@
     "id": "110621_3",
     "warnings": [
       "adresse manquante",
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/08/59/vente-aux-encheres/un-tenement-foncier/cavaillon/vaucluse/110859.html",
+    "id": "110859",
+    "warnings": [
       "visite manquant"
     ]
   },
