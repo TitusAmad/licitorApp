@@ -92,12 +92,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 42.32,
-    "stats_bien": {
-      "min": 2734,
-      "avg": 3201,
-      "max": 3948
-    },
-    "est_price_m2": 3201,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "94073",
     "code_postal": 94320,
     "code_departement": "94",
@@ -159,12 +155,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 31.86,
-    "stats_bien": {
-      "min": 2110,
-      "avg": 2519,
-      "max": 3203
-    },
-    "est_price_m2": 2519,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "94077",
     "code_postal": 94290,
     "code_departement": "94",
@@ -213,12 +205,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 56.38,
-    "stats_bien": {
-      "min": 2670,
-      "avg": 3177,
-      "max": 3983
-    },
-    "est_price_m2": 3177,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91477",
     "code_postal": 91120,
     "code_departement": "91",
@@ -267,12 +255,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": null,
-    "stats_bien": {
-      "min": 2715,
-      "avg": 3376,
-      "max": 4426
-    },
-    "est_price_m2": 3376,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91386",
     "code_postal": 91540,
     "code_departement": "91",
@@ -319,12 +303,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 39.16,
-    "stats_bien": {
-      "min": 2764,
-      "avg": 3317,
-      "max": 4306
-    },
-    "est_price_m2": 3317,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91434",
     "code_postal": 91390,
     "code_departement": "91",
@@ -1519,517 +1499,6 @@
     "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
-  "110044": {
-    "titre": "Annonce n°110044 : un appartement à Livry-Gargan (Seine-Saint-Denis), mise à prix : 45 000 €",
-    "date_publication": "2026-09-19T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Florence Louis, membre de la SELARL Grimaud - Louis - Capraro, Avocat",
-      "Maître Florian Candan, membre du Cabinet Candan Avocat, Avocat"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/44/vente-aux-encheres/un-appartement/livry-gargan/seine-saint-denis/110044.html",
-    "id": "110044",
-    "mise_a_prix": 45000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 140000,
-    "ville": "Livry-Gargan",
-    "adresse": "1, allée des Aubépines",
-    "coords": {
-      "latitude": 48.9128151,
-      "longitude": 2.5389566
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une terrasse",
-      "Un jardin",
-      "Un emplacement de stationnement double"
-    ],
-    "description": [
-      "Un appartement de 65,62 m² , bâtiment C, au rez-de-chaussée, porte face, comprenant : entrée-dégagement, séjour avec cuisine ouverte, deux chambres, salle de bain, wc et placards",
-      "Une terrasse",
-      "Un jardin",
-      "Un emplacement de stationnement double en sous-sol Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 65.62,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93046",
-    "code_postal": 93190,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110105": {
-    "titre": "Annonce n°110105 : un appartement à Neuilly-sur-Marne (Seine-Saint-Denis), mise à prix : 86 000 €",
-    "date_publication": "2026-09-28T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Élise Baraniack, membre du Cabinet Olney Avocats Associés, Avocat",
-      "Maître Paul Buisson, Buisson Alaimo Associés, Avocat"
-    ],
-    "telephones": [
-      "01 34 20 15 64"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/05/vente-aux-encheres/un-appartement/neuilly-sur-marne/seine-saint-denis/110105.html",
-    "id": "110105",
-    "mise_a_prix": 86000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 150000,
-    "ville": "Neuilly-sur-Marne",
-    "adresse": "6, allée Duperrey",
-    "coords": {
-      "latitude": 48.8668861,
-      "longitude": 2.5381711
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave",
-      "Un emplacement"
-    ],
-    "description": [
-      "Un appartement de 97,79 m² (hors balcon), bâtiment Iroise, au 2ème étage, porte à gauche, comprenant : entrée, salle à manger, quatre chambres, cuisine, deux salles d'eau, wc, deux couloirs, placards et balcon",
-      "Une cave",
-      "Un emplacement pour véhicule automobile Occupé à la date du PVD (au 26.04.2024)"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 97.79,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93050",
-    "code_postal": 93330,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110108": {
-    "titre": "Annonce n°110108 : un appartement à Saint-Denis (Seine-Saint-Denis), mise à prix : 10 000 €",
-    "date_publication": "2026-09-26T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/08/vente-aux-encheres/un-appartement/saint-denis/seine-saint-denis/110108.html",
-    "id": "110108",
-    "mise_a_prix": 10000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 165000,
-    "ville": "Saint-Denis",
-    "adresse": "108 bis, rue Gabriel Péri",
-    "coords": {
-      "latitude": 48.9395943,
-      "longitude": 2.3570254
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave",
-      "Un parking"
-    ],
-    "description": [
-      "Un appartement de 60,48 m² , bâtiment A, au 2ème étage, comprenant : entrée avec placards, séjour, deux chambres, cuisine, salle de bain, wc et balcon",
-      "Une cave",
-      "Un parking Occupé à la date du P.V de constat (19.03.2026)"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 60.48,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93066",
-    "code_postal": 93200,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110109": {
-    "titre": "Annonce n°110109 : un logement à Bagnolet (Seine-Saint-Denis), mise à prix : 42 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "SELARL Puget - Léopold-Couturier, Avocats",
-      "Maître Thierry Baquet, membre de la SCP Droux - Baquet, Avocat"
-    ],
-    "telephones": [
-      "01 47 66 59 89",
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/09/vente-aux-encheres/un-logement/bagnolet/seine-saint-denis/110109.html",
-    "id": "110109",
-    "mise_a_prix": 42000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 161000,
-    "ville": "Bagnolet",
-    "adresse": "65, rue Marie-Anne Colombier",
-    "coords": {
-      "latitude": 48.8719559,
-      "longitude": 2.4144347
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un logement",
-      "Deux pièces"
-    ],
-    "description": [
-      "Un logement bâtiment A, au rez-de-chaussée, accessible depuis la cour, de deux pièces principales , en travaux (Lot n°1)",
-      "Deux pièces au sous-sol, reliées au lot n°1 par une trémie (Lot n°32)"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93006",
-    "code_postal": 93170,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110110": {
-    "titre": "Annonce n°110110 : un appartement à Montfermeil (Seine-Saint-Denis), mise à prix : 80 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "SELARL Puget - Léopold-Couturier, Avocats",
-      "Maître Thierry Baquet, membre de la SCP Droux - Baquet, Avocat"
-    ],
-    "telephones": [
-      "01 47 66 59 89",
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/10/vente-aux-encheres/un-appartement/montfermeil/seine-saint-denis/110110.html",
-    "id": "110110",
-    "mise_a_prix": 80000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 144000,
-    "ville": "Montfermeil",
-    "adresse": "46, allée Notre Dame des Anges",
-    "coords": {
-      "latitude": 48.9006271,
-      "longitude": 2.5557604
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Deux parkings extérieurs"
-    ],
-    "description": [
-      "Un appartement lot volume 1, bâtiment 3, au 1er étage, à gauche en sortant de l'ascenseur, porte au fond du couloir, de quatre pièces principales avec balcon (Lot n°58)",
-      "Deux parkings extérieurs sous pergola, n°s 14 et 13 (Lots n°s 134 et 135)"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93047",
-    "code_postal": 93370,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110179": {
-    "titre": "Annonce n°110179 : un logement à Pantin (Seine-Saint-Denis), mise à prix : 25 000 €",
-    "date_publication": "2026-09-30T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-03 14:00",
-    "dt_vente_limit": "2026-11-13",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux et Baquet, Avocats",
-      "Maître Julien Semeria, de la SELARL 9 Janvier, Avocat"
-    ],
-    "telephones": [
-      "01 48 47 43 47",
-      "01 34 24 94 40"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/79/vente-aux-encheres/un-logement/pantin/seine-saint-denis/110179.html",
-    "id": "110179",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 25000,
-    "ville": "Pantin",
-    "adresse": "30/32, rue Cartier Bresson",
-    "coords": {
-      "latitude": 48.9030991,
-      "longitude": 2.3962307
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un logement"
-    ],
-    "description": [
-      "Un logement 1ère porte à gauche dans l'entrée commune, au rez-de-chaussée, comprenant : entrée, salle de séjour, chambre, débarras Deux locaux"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93055",
-    "code_postal": 93500,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110075": {
-    "titre": "Annonce n°110075 : un appartement à Paris 18ème, mise à prix : 65 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-10-29 14:00",
-    "dt_vente_limit": "2026-11-08",
-    "sell_state": -1,
-    "avocats": [
-      "Maître F. Puget, de la SELARL Puget - Léopold-Couturier, Avocat"
-    ],
-    "telephones": [
-      "01 47 66 59 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/75/vente-aux-encheres/un-appartement/paris-18eme/paris/110075.html",
-    "id": "110075",
-    "mise_a_prix": 65000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 171000,
-    "ville": "Paris 18ème",
-    "adresse": "62, rue Marx Dormoy",
-    "coords": {
-      "latitude": 48.8886299,
-      "longitude": 2.3600709
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement au 1er étage du bâtiment C, escalier 2, de deux pièces principales, avec loggia (Lot n°109)"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "75118",
-    "code_postal": 75018,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "109659": {
-    "titre": "Annonce n°109659 : un appartement à Saint-Mandé (Val-de-Marne), mise à prix : 240 000 €",
-    "date_publication": "2026-08-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 09:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat",
-      "Maître Élise Baraniack, de la SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocat"
-    ],
-    "telephones": [
-      "01 48 66 75 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/96/59/vente-aux-encheres/un-appartement/saint-mande/val-de-marne/109659.html",
-    "id": "109659",
-    "mise_a_prix": 240000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 493000,
-    "ville": "Saint-Mandé",
-    "adresse": "54, rue de l'Alouette",
-    "coords": {
-      "latitude": 48.8375816,
-      "longitude": 2.413882
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement comprenant : couloir d'entrée, séjour, trois chambres, cuisine, salle de bains avec wc, salle d'eau, wc, dégagement Et le droit à la jouissance exclusive et privative d'un balcon Cadastré section G n°2 à G n°5 formant le lot n°1.012"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94067",
-    "code_postal": 94160,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "109793": {
-    "titre": "Annonce n°109793 : un appartement à Nogent-sur-Marne (Val-de-Marne), mise à prix : 25 000 €",
-    "date_publication": "2026-09-05T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 09:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Laurine Salomoni, membre de la SARL Fricaudet - Larroumet - Salomoni, Avocat",
-      "Maître Adèle Orzoni, membre de la SELARL BJA, Avocat associée"
-    ],
-    "telephones": [
-      "09 72 53 65 89",
-      "01 84 25 34 30"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/97/93/vente-aux-encheres/un-appartement/nogent-sur-marne/val-de-marne/109793.html",
-    "id": "109793",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 206000,
-    "ville": "Nogent-sur-Marne",
-    "adresse": "155, bd de Strasbourg",
-    "coords": {
-      "latitude": 48.8463249,
-      "longitude": 2.4903953
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave"
-    ],
-    "description": [
-      "Un appartement de 52,53 m² (hors balcon), au 7ème étage, 1ère porte à droite après l'ascenseur, comprenant : pièce principale avec cuisine ouverte en entrant, chambre, salle de bain, wc, dégagement, placards et balcon (2,77 m²)",
-      "Une cave Loué en meublé au 10/04/2025 (date du PVD)"
-    ],
-    "occupation": null,
-    "surface_m2": 52.53,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94052",
-    "code_postal": 94130,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "109893": {
-    "titre": "Annonce n°109893 : un appartement à Ablon-sur-Seine (Val-de-Marne), mise à prix : 17 000 €",
-    "date_publication": "2026-09-08T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 09:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Florence Chopin, de la SCP Langlais - Chopin, Avocat associé"
-    ],
-    "telephones": [
-      "01 48 70 71 75"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/98/93/vente-aux-encheres/un-appartement/ablon-sur-seine/val-de-marne/109893.html",
-    "id": "109893",
-    "mise_a_prix": 17000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 212000,
-    "ville": "Ablon-sur-Seine",
-    "adresse": "4/17, allée de l'Orangerie Allée des Peupliers Allée de l'Ecole Allée du Bois Allée des Cèdres",
-    "coords": {
-      "latitude": 48.7223167,
-      "longitude": 2.4113476
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 68,23 m², au rez-de-chaussée gauche, comprenant : entrée, cuisine, quatre pièces, couloir, salle de bains/wc, wc Droit à la jouissance de la cave Occupé",
-      "Un appartement de 69,13 m², au 3ème étage, porte gauche, comprenant : entrée, cuisine, quatre pièces, couloir, débarras, salle de bains, wc Droit à la jouissance de la cave Parking Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 137.36,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94001",
-    "code_postal": 94480,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
   "110264": {
     "titre": "Annonce n°110264 : une chambre à Paris 13ème, mise à prix : 10 000 €",
     "date_publication": "2026-10-12T00:00:00+02:00",
@@ -2184,12 +1653,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 7.7,
-    "stats_bien": {
-      "min": 9444,
-      "avg": 10767,
-      "max": 12485
-    },
-    "est_price_m2": 10767,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "75105",
     "code_postal": 75005,
     "code_departement": "75",
@@ -2238,12 +1703,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 7.3,
-    "stats_bien": {
-      "min": 9444,
-      "avg": 10767,
-      "max": 12485
-    },
-    "est_price_m2": 10767,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "75105",
     "code_postal": 75005,
     "code_departement": "75",
@@ -2540,6 +2001,71 @@
     "nom_departement": "Hauts-de-Seine",
     "nom_region": "Île-de-France"
   },
+  "110425": {
+    "titre": "Annonce n°110425 : un pavillon à Chamigny (Seine-et-Marne), mise à prix : 66 000 €",
+    "date_publication": "2026-10-24T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Meaux (Seine et Marne)",
+    "type_vente": "Vente aux enchères publiques en un seul lot",
+    "dt_vente": "2026-12-03 10:00",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Emmanuel Vautier, de la SELARL Lexialis, Avocat associé"
+    ],
+    "telephones": [
+      "01 64 33 96 66"
+    ],
+    "documents": [
+      {
+        "type": "Cahier des conditions de vente",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/25/110425.000.001.9733bd2226f2.pdf"
+      },
+      {
+        "type": "PV descriptif",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/25/110425.000.002.311b943cfbaf.pdf"
+      }
+    ],
+    "url": "https://www.licitor.com/annonce/11/04/25/vente-aux-encheres/un-pavillon/chamigny/seine-et-marne/110425.html",
+    "id": "110425",
+    "mise_a_prix": 66000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 100000,
+    "ville": "Chamigny",
+    "adresse": "Domaine de Tanqueux 12, Villa de l'Ibis Rouge",
+    "coords": {
+      "latitude": 48.9705696,
+      "longitude": 3.1383946
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un pavillon",
+      "Un jardin",
+      "Un abri de jardin"
+    ],
+    "description": [
+      "Un pavillon de 82,66 m² , comprenant : sas d'entrée, entrée, séjour-salon, cuisine, wc, salle de bains, trois chambres, balcon Au sous-sol : garage, buanderie Chauffage à air pulsé et électrique",
+      "Un jardin",
+      "Un abri de jardin Cadastré AT, n°224, 12 Villa de l'Ibis Rouge, 9a 38ca Le bien est occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 82.66,
+    "stats_bien": {
+      "min": 1886,
+      "avg": 2426,
+      "max": 3204
+    },
+    "est_price_m2": 2426,
+    "code_insee": "77078",
+    "code_postal": 77260,
+    "code_departement": "77",
+    "code_region": 11.0,
+    "nom_departement": "Seine-et-Marne",
+    "nom_region": "Île-de-France"
+  },
   "110202": {
     "titre": "Annonce n°110202 : une maison individuelle à Chennevières-sur-Marne (Val-de-Marne), mise à prix : 500 000 €",
     "date_publication": "2026-10-02T00:00:00+02:00",
@@ -2596,12 +2122,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 343.76,
-    "stats_bien": {
-      "min": 3367,
-      "avg": 4105,
-      "max": 5749
-    },
-    "est_price_m2": 4105,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "94019",
     "code_postal": 94430,
     "code_departement": "94",
@@ -2655,12 +2177,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 91.0,
-    "stats_bien": {
-      "min": 3743,
-      "avg": 4297,
-      "max": 5111
-    },
-    "est_price_m2": 4297,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "94073",
     "code_postal": 94320,
     "code_departement": "94",
@@ -2707,12 +2225,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 301.45,
-    "stats_bien": {
-      "min": 4782,
-      "avg": 5387,
-      "max": 6653
-    },
-    "est_price_m2": 5387,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "78418",
     "code_postal": 78360,
     "code_departement": "78",
@@ -2759,12 +2273,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 115.14,
-    "stats_bien": {
-      "min": 2984,
-      "avg": 3590,
-      "max": 4255
-    },
-    "est_price_m2": 3590,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91691",
     "code_postal": 91330,
     "code_departement": "91",
@@ -2811,12 +2321,8 @@
     ],
     "occupation": null,
     "surface_m2": 78.00999999999999,
-    "stats_bien": {
-      "min": 3167,
-      "avg": 3772,
-      "max": 4876
-    },
-    "est_price_m2": 3772,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91421",
     "code_postal": 91230,
     "code_departement": "91",
@@ -2863,12 +2369,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": null,
-    "stats_bien": {
-      "min": 2259,
-      "avg": 2724,
-      "max": 3556
-    },
-    "est_price_m2": 2724,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "91639",
     "code_postal": 91820,
     "code_departement": "91",
@@ -3265,56 +2767,6 @@
     "code_departement": "94",
     "code_region": 11.0,
     "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "109657": {
-    "titre": "Annonce n°109657 : une maison d'habitation à Chatou (Yvelines), mise à prix : 364 100 €",
-    "date_publication": "2026-08-22T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
-    "type_vente": "Vente aux enchères publiques sur surenchère en un lot",
-    "dt_vente": "2026-10-21 09:30",
-    "dt_vente_limit": "2026-10-31",
-    "sell_state": -1,
-    "avocats": [
-      "Maître François Perrault, membre de la SELARL Mayet et Perrault, Avocat"
-    ],
-    "telephones": [
-      "01 39 20 36 90"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/96/57/vente-aux-encheres/une-maison-d-habitation/chatou/yvelines/109657.html",
-    "id": "109657",
-    "mise_a_prix": 364100,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 420000,
-    "ville": "Chatou",
-    "adresse": "16, rue des Paniers Gonds",
-    "coords": {
-      "latitude": 48.9083366,
-      "longitude": 2.1392229
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison d'habitation",
-      "Un jardin"
-    ],
-    "description": [
-      "Une maison d'habitation Surface Loi Carrez : 115,91 m²",
-      "Un jardin Les lieux sont occupés"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "78146",
-    "code_postal": 78400,
-    "code_departement": "78",
-    "code_region": 11.0,
-    "nom_departement": "Yvelines",
     "nom_region": "Île-de-France"
   },
   "109839": {
@@ -4450,6 +3902,102 @@
     "nom_departement": "Cher",
     "nom_region": "Centre-Val de Loire"
   },
+  "110376": {
+    "titre": "Annonce n°110376 : un appartement à Roquebrune-sur-Argens (Var), mise à prix : 10 000 €",
+    "date_publication": "2026-10-21T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-11-20 09:30",
+    "dt_vente_limit": "2026-11-30",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Céline Castinetti, de la SELARL Alvarez - Arlabosse, Avocat"
+    ],
+    "telephones": [
+      "04 98 11 45 00"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/76/vente-aux-encheres/un-appartement/roquebrune-sur-argens/var/110376.html",
+    "id": "110376",
+    "mise_a_prix": 10000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 24000,
+    "ville": "Roquebrune-sur-Argens",
+    "adresse": "8 bis bd de la Liberté 1, place de l'Église",
+    "coords": {
+      "latitude": 43.4429092,
+      "longitude": 6.6371098
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 39,85 m² loi Carrez, au 2ème étage, portant le n°4, à l'état brut Les lieux sont en l'état inhabitables et inhabités"
+    ],
+    "occupation": null,
+    "surface_m2": 39.85,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "83107",
+    "code_postal": 83380,
+    "code_departement": "83",
+    "code_region": 93.0,
+    "nom_departement": "Var",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "110380": {
+    "titre": "Annonce n°110380 : un appartement à Sainte-Maxime (Var), mise à prix : 130 000 €",
+    "date_publication": "2026-10-21T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
+    "type_vente": "Vente aux enchères publiques sur licitation partage",
+    "dt_vente": "2026-11-20 09:30",
+    "dt_vente_limit": "2026-11-30",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Angélique Fernandes-Thomann, de la SCP Drap - Hestin - Nardini - Fernandes-Thomann, Avocat"
+    ],
+    "telephones": [
+      "04 94 73 98 60"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/80/vente-aux-encheres/un-appartement/sainte-maxime/var/110380.html",
+    "id": "110380",
+    "mise_a_prix": 130000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 100000,
+    "ville": "Sainte-Maxime",
+    "adresse": "Le Capet d'Azur 2, rue des Virgiles",
+    "coords": {
+      "latitude": 43.3138351,
+      "longitude": 6.6284275
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 76,24 m² loi Carrez, bâtiment B Les Anémones, au 4ème étage, comprenant : entrée, séjour-salle à manger avec balcon, cuisine donnant sur cellier, dégagement, trois chambres (dont une avec balcon), salle de bains, wc Cave, bâtiment B, au sous-sol, portant le n°29 Place de parking, à l'extérieur, portant le n°65 Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 76.24,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "83115",
+    "code_postal": 83120,
+    "code_departement": "83",
+    "code_region": 93.0,
+    "nom_departement": "Var",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
   "110252": {
     "titre": "Annonce n°110252 : un appartement à Cannes-la-Bocca (Alpes-Maritimes), mise à prix : 100 000 €",
     "date_publication": "2026-10-12T00:00:00+02:00",
@@ -4836,97 +4384,101 @@
     "nom_departement": "Pyrénées-Orientales",
     "nom_region": "Occitanie"
   },
-  "109944": {
-    "titre": "Annonce n°109944 : un appartement à Nice (Alpes-Maritimes), mise à prix : 25 000 €",
-    "date_publication": "2026-09-09T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
+  "110387": {
+    "titre": "Annonce n°110387 : une propriété à Grimaud (Var), mise à prix : 200 000 €",
+    "date_publication": "2026-10-21T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
     "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 09:00",
-    "dt_vente_limit": "2026-11-01",
+    "dt_vente": "2026-11-20 09:30",
+    "dt_vente_limit": "2026-11-30",
     "sell_state": -1,
     "avocats": [
-      "Maître Gaëlle Harrar, Avocat associé"
+      "Maître Gilbert Manceau, Avocat",
+      "Maître Grégory Kerkerian, de la SELARL Grégory Kerkerian et Associé, Avocat"
     ],
     "telephones": [
-      "04 92 47 73 17"
+      "01 47 34 78 03",
+      "04 94 50 99 88"
     ],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/10/99/44/vente-aux-encheres/un-appartement/nice/alpes-maritimes/109944.html",
-    "id": "109944",
-    "mise_a_prix": 25000,
+    "url": "https://www.licitor.com/annonce/11/03/87/vente-aux-encheres/une-propriete/grimaud/var/110387.html",
+    "id": "110387",
+    "mise_a_prix": 200000,
     "est_price": null,
     "fac_baisse": null,
-    "prix_final": 124000,
-    "ville": "Nice",
-    "adresse": "L'Atlantis 248, bd de la Madeleine",
+    "prix_final": 365000,
+    "ville": "Grimaud",
+    "adresse": "Quartier des Rascas Bas Lieudit Les Salettes",
     "coords": {
-      "latitude": 43.7058296,
-      "longitude": 7.2329721
-    },
-    "trib_anom": null,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 62,21 m², au 3ème étage, de trois pièces principales, comprenant : hall d'entrée, cuisine, wc, deux chambres, salle de bains, salon-séjour, loggia Local à usage de cave, au sous-sol, portant le n°9 Emplacement de parking, au rez-de-chaussée, portant le n°3 Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 62.21,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "06088",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
-  },
-  "109866": {
-    "titre": "Annonce n°109866 : un appartement à Toulon (Var), mise à prix : 25 500 €",
-    "date_publication": "2026-09-08T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Toulon (Var)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 15:00",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Laetitia Criscola, de la SELARL Imavocats, Avocat associé"
-    ],
-    "telephones": [
-      "04 94 18 98 98"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/98/66/vente-aux-encheres/un-appartement/toulon/var/109866.html",
-    "id": "109866",
-    "mise_a_prix": 25500,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 87000,
-    "ville": "Toulon",
-    "adresse": "Le Parc Avenue 2 7, av. Franklin Roosevelt",
-    "coords": {
-      "latitude": 43.1208992,
-      "longitude": 5.9406996
+      "latitude": 43.2820282501,
+      "longitude": 6.53303224114
     },
     "trib_anom": false,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
     "type": [
-      "Un appartement"
+      "Une propriété"
     ],
     "description": [
-      "Un appartement au 4ème étage, de type T3, comprenant : vestibule d'entrée, cuisine, deux chambres, wc, salle de bains, pièce principale Cave Libre de toute occupation"
+      "Une propriété de 136,97 m², comprenant : ancien cabanon restauré et agrandi de quatre pièces principales, salle d'eau, wc, salle de bains, wc, mezzanine Terrain en nature de jardin d'agrément avec puits"
     ],
-    "occupation": "Libre",
-    "surface_m2": null,
+    "occupation": null,
+    "surface_m2": 136.97,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "83137",
-    "code_postal": 83000,
+    "code_insee": null,
+    "code_postal": 83310,
+    "code_departement": "83",
+    "code_region": 93.0,
+    "nom_departement": "Var",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "110390": {
+    "titre": "Annonce n°110390 : une villa individuelle à Mons (Var), mise à prix : 200 000 €",
+    "date_publication": "2026-10-21T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-11-20 09:30",
+    "dt_vente_limit": "2026-11-30",
+    "sell_state": -1,
+    "avocats": [
+      "SELARL Donsimoni et Associés, Avocats",
+      "Maître Grégory Kerkerian, de la SELARL Grégory Kerkerian et Associé, Avocat"
+    ],
+    "telephones": [
+      "04 91 71 44 10",
+      "04 94 50 99 88"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/90/vente-aux-encheres/une-villa-individuelle/mons/var/110390.html",
+    "id": "110390",
+    "mise_a_prix": 200000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 476000,
+    "ville": "Mons",
+    "adresse": "Lieudit Deffends de la Gray",
+    "coords": {
+      "latitude": 43.6931686,
+      "longitude": 6.7316728
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une villa individuelle"
+    ],
+    "description": [
+      "Une villa individuelle de 209,58 m², sur trois niveaux, de type T6, avec piscine"
+    ],
+    "occupation": null,
+    "surface_m2": 209.58,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "83080",
+    "code_postal": 83440,
     "code_departement": "83",
     "code_region": 93.0,
     "nom_departement": "Var",
@@ -5071,103 +4623,6 @@
     "est_price_m2": null,
     "code_insee": "83130",
     "code_postal": 83210,
-    "code_departement": "83",
-    "code_region": 93.0,
-    "nom_departement": "Var",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "109865": {
-    "titre": "Annonce n°109865 : une maison individuelle à Gonfaron (Var), mise à prix : 280 500 €",
-    "date_publication": "2026-09-08T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
-    "type_vente": "Vente aux enchères publiques sur surenchère",
-    "dt_vente": "2026-10-16 09:30",
-    "dt_vente_limit": "2026-10-26",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Grégory Kerkerian, de la SELARL Grégory Kerkerian et Associé, Avocat associé",
-      "Maître Marie-Noëlle Blanc-Gillmann, Avocat"
-    ],
-    "telephones": [
-      "04 94 50 99 80"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/98/65/vente-aux-encheres/une-maison-individuelle/gonfaron/var/109865.html",
-    "id": "109865",
-    "mise_a_prix": 280500,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 280500,
-    "ville": "Gonfaron",
-    "adresse": "Lieudit Saint-Tiburce 225, chemin de la Resclauvette",
-    "coords": {
-      "latitude": 43.312439,
-      "longitude": 6.280653
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison individuelle"
-    ],
-    "description": [
-      "Une maison individuelle avec jardin, garage et piscine"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "83067",
-    "code_postal": 83590,
-    "code_departement": "83",
-    "code_region": 93.0,
-    "nom_departement": "Var",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
-  },
-  "110026": {
-    "titre": "Annonce n°110026 : une bâtisse à Seillans (Var), mise à prix : 121 000 €",
-    "date_publication": "2026-09-15T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Draguignan (Var)",
-    "type_vente": "Vente aux enchères publiques sur surenchère sur licitation",
-    "dt_vente": "2026-10-16 09:30",
-    "dt_vente_limit": "2026-10-26",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Florent Ladouce, Avocat"
-    ],
-    "telephones": [
-      "04 94 99 15 57"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/26/vente-aux-encheres/une-batisse/seillans/var/110026.html",
-    "id": "110026",
-    "mise_a_prix": 121000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 230000,
-    "ville": "Seillans",
-    "adresse": "4924, route de Draguignan",
-    "coords": {
-      "latitude": 43.594883,
-      "longitude": 6.6470466
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une bâtisse"
-    ],
-    "description": [
-      "Une bâtisse consistant en un hameau, élevée d'un niveau sur rez-de-jardin, avec garage indépendant"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "83124",
-    "code_postal": 83440,
     "code_departement": "83",
     "code_region": 93.0,
     "nom_departement": "Var",
