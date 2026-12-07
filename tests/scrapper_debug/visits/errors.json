@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "url": "https://www.licitor.com/annonce/11/07/27/vente-aux-encheres/une-maison-individuelle/toulouse/haute-garonne/110727.html",
+    "type": "http",
+    "error": "404 Client Error: Not Found for url: https://www.licitor.com/404.html?url=%2Fannonce%2F11%2F07%2F27%2Fvente-aux-encheres%2Fune-maison-individuelle%2Ftoulouse%2Fhaute-garonne%2F110727.html"
+  }
+]

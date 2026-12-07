@@ -198,6 +198,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/08/83/vente-aux-encheres/un-appartement/landivisiau/finistere/110883.html",
+    "id": "110883",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/06/16/vente-aux-encheres/une-maison-d-habitation/evran/cotes-d-armor/110616.html",
     "id": "110616",
     "warnings": [
@@ -342,13 +349,6 @@
     "id": "110768",
     "warnings": [
       "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/07/11/vente-aux-encheres/un-appartement/albiez-montrond/savoie/110711.html",
-    "id": "110711",
-    "warnings": [
-      "adresse manquante"
     ]
   },
   {
