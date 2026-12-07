@@ -56,7 +56,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-26 09:30",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Olivier Tournillon, membre de la SELARL Modéré Avocats, Avocat"
     ],
@@ -108,7 +108,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-26 09:30",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Loren Maquin-Joffre, membre de la SELARL A.K.P.R., Avocat"
     ],
@@ -171,7 +171,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Charlotte Guittard, membre de la SCP Damoiseau et Associés, Avocat"
     ],
@@ -221,7 +221,7 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître T. Floquet, de la SCP Floquet - Garet - Noachovitch, Avocat associé"
     ],
@@ -271,7 +271,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Jean-Sébastien Tesler, de la SELARL Ad Litem Juris, Avocat"
     ],
@@ -1619,7 +1619,7 @@
     "type_vente": "Vente aux enchères publiques en deux lots",
     "dt_vente": "2026-11-26 14:00",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Vanessa Grynwajc, membre de l'AARPI DGS - Grynwajc - Stibbe, Avocat",
       "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
@@ -1669,7 +1669,7 @@
     "type_vente": "Vente aux enchères publiques en deux lots",
     "dt_vente": "2026-11-26 14:00",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Vanessa Grynwajc, membre de l'AARPI DGS - Grynwajc - Stibbe, Avocat",
       "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
@@ -2073,7 +2073,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-26 09:30",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Olivier Tournillon, membre de la SELARL Modéré Avocats, Avocat",
       "Maître Éric Simonnet, membre de la SELARL Simonnet Avocats, Avocat"
@@ -2138,7 +2138,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation en un seul lot",
     "dt_vente": "2026-11-26 09:30",
     "dt_vente_limit": "2026-12-06",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Martin Isal, Avocat"
     ],
@@ -2193,7 +2193,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation judiciaire et sur réitération des enchères en un seul lot",
     "dt_vente": "2026-11-25 09:30",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Élisa Gueilhers, Avocat"
     ],
@@ -2241,7 +2241,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Emmanuelle Guedj, de la Société d'Avocats Guedj - Haas-Biri, Avocat"
     ],
@@ -2289,7 +2289,7 @@
     "type_vente": "Vente aux enchères publiques après subrogation",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Charlotte Guittard, membre de la SCP Damoiseau et Associés, Avocat"
     ],
@@ -2337,7 +2337,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation en un seul lot",
     "dt_vente": "2026-11-25 10:00",
     "dt_vente_limit": "2026-12-05",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître T. Floquet, de la SCP Floquet - Garet et Noachovitch, Avocat associé"
     ],
