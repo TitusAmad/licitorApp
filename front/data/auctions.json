@@ -35,7 +35,7 @@
       "latitude": 48.8435364,
       "longitude": 2.3421564
     },
-    "trib_anom": false,
+    "trib_anom": null,
     "visite": "Visite sur place lundi 11 janvier 2027 de 14h à 15h",
     "visite_dt": "2027-01-11 14:00",
     "visite_state": 1,
@@ -53,12 +53,12 @@
       "max": 15102
     },
     "est_price_m2": 12858,
-    "code_insee": "75105",
-    "code_postal": 75005,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
+    "code_insee": null,
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
   },
   "110694": {
     "titre": "Annonce n°110694 : une chambre de service à Paris 16ème, mise à prix : 48 000 €",
@@ -625,7 +625,7 @@
       "latitude": 48.8533669,
       "longitude": 2.373924
     },
-    "trib_anom": false,
+    "trib_anom": null,
     "visite": "Visite sur place lundi 11 janvier 2027 de 11h30 à 12h30",
     "visite_dt": "2027-01-11 11:30",
     "visite_state": 1,
@@ -643,12 +643,12 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "75111",
-    "code_postal": 75011,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
+    "code_insee": null,
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
   },
   "110876": {
     "titre": "Annonce n°110876 : un appartement à Paris 12ème, mise à prix : 15 000 €",
@@ -4658,7 +4658,7 @@
       "max": 4285
     },
     "est_price_m2": 3233,
-    "code_insee": "95116",
+    "code_insee": null,
     "code_postal": 95820,
     "code_departement": "95",
     "code_region": 11.0,
@@ -5291,7 +5291,7 @@
       "max": 3113
     },
     "est_price_m2": 2456,
-    "code_insee": "95127",
+    "code_insee": null,
     "code_postal": 95000,
     "code_departement": "95",
     "code_region": 11.0,
@@ -5739,7 +5739,7 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "59650",
+    "code_insee": null,
     "code_postal": 59150,
     "code_departement": "59",
     "code_region": 32.0,
@@ -6543,7 +6543,7 @@
       "max": 2009
     },
     "est_price_m2": 1412,
-    "code_insee": "59574",
+    "code_insee": null,
     "code_postal": 59490,
     "code_departement": "59",
     "code_region": 32.0,
@@ -7261,7 +7261,7 @@
       "max": 3079
     },
     "est_price_m2": 2446,
-    "code_insee": "60057",
+    "code_insee": null,
     "code_postal": 60000,
     "code_departement": "60",
     "code_region": 32.0,
@@ -7824,7 +7824,7 @@
       "max": 2718
     },
     "est_price_m2": 1983,
-    "code_insee": "10344",
+    "code_insee": null,
     "code_postal": 10800,
     "code_departement": "10",
     "code_region": 44.0,
@@ -8557,7 +8557,7 @@
     "surface_m2": 80.8,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "21166",
+    "code_insee": null,
     "code_postal": 21300,
     "code_departement": "21",
     "code_region": 27.0,
@@ -9417,7 +9417,7 @@
       "max": 2442
     },
     "est_price_m2": 1671,
-    "code_insee": "22199",
+    "code_insee": null,
     "code_postal": 22740,
     "code_departement": "22",
     "code_region": 53.0,
@@ -10024,7 +10024,7 @@
       "max": 3702
     },
     "est_price_m2": 2850,
-    "code_insee": "56121",
+    "code_insee": null,
     "code_postal": 56100,
     "code_departement": "56",
     "code_region": 53.0,
@@ -12620,7 +12620,7 @@
       "max": 2192
     },
     "est_price_m2": 1619,
-    "code_insee": "45116",
+    "code_insee": null,
     "code_postal": 45190,
     "code_departement": "45",
     "code_region": 24.0,
@@ -13032,7 +13032,7 @@
       "max": 1745
     },
     "est_price_m2": 1275,
-    "code_insee": "41241",
+    "code_insee": null,
     "code_postal": 41300,
     "code_departement": "41",
     "code_region": 24.0,
@@ -13388,7 +13388,7 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "87085",
+    "code_insee": null,
     "code_postal": 87000,
     "code_departement": "87",
     "code_region": 75.0,
@@ -13674,7 +13674,7 @@
       "latitude": 46.1272278,
       "longitude": 3.4245713
     },
-    "trib_anom": null,
+    "trib_anom": false,
     "visite": "Visite sur place mercredi 6 janvier 2027 à 14h",
     "visite_dt": "2027-01-06 14:00",
     "visite_state": 1,
@@ -13692,12 +13692,12 @@
       "max": 2984
     },
     "est_price_m2": 2134,
-    "code_insee": "03310",
-    "code_postal": null,
-    "code_departement": null,
-    "code_region": null,
-    "nom_departement": null,
-    "nom_region": null
+    "code_insee": null,
+    "code_postal": 3200,
+    "code_departement": "3",
+    "code_region": 84.0,
+    "nom_departement": "Allier",
+    "nom_region": "Auvergne-Rhône-Alpes"
   },
   "110851": {
     "titre": "Annonce n°110851 : une parcelle de terrain à Aigueperse (Puy-de-Dôme), mise à prix : 25 000 €",
@@ -14184,7 +14184,7 @@
     "trib_anom": false,
     "visite": "Visites sur place vendredi 11 décembre 2026 à 14h30 et samedi 12 décembre 2026 à 10h",
     "visite_dt": "2026-12-12 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison individuelle à usage d'habitation"
     ],
@@ -14947,7 +14947,7 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "33323",
+    "code_insee": null,
     "code_postal": 33490,
     "code_departement": "33",
     "code_region": 75.0,
@@ -16761,7 +16761,7 @@
       "max": 4773
     },
     "est_price_m2": 4090,
-    "code_insee": "69266",
+    "code_insee": null,
     "code_postal": 69100,
     "code_departement": "69",
     "code_region": 84.0,
@@ -18338,7 +18338,7 @@
       "max": 3222
     },
     "est_price_m2": 2818,
-    "code_insee": "38185",
+    "code_insee": null,
     "code_postal": 38000,
     "code_departement": "38",
     "code_region": 84.0,
@@ -20424,7 +20424,7 @@
     "surface_m2": 58.05,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "30189",
+    "code_insee": null,
     "code_postal": 30000,
     "code_departement": "30",
     "code_region": 76.0,
@@ -21903,7 +21903,7 @@
       "max": 3179
     },
     "est_price_m2": 2403,
-    "code_insee": "66174",
+    "code_insee": null,
     "code_postal": 66170,
     "code_departement": "66",
     "code_region": 76.0,
