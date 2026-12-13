@@ -486,7 +486,7 @@
       "latitude": 48.6411591,
       "longitude": 2.3498092
     },
-    "trib_anom": false,
+    "trib_anom": true,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
@@ -506,12 +506,12 @@
       "max": 3499
     },
     "est_price_m2": 2874,
-    "code_insee": "91549",
-    "code_postal": 91700,
-    "code_departement": "91",
-    "code_region": 11.0,
-    "nom_departement": "Essonne",
-    "nom_region": "Île-de-France"
+    "code_insee": null,
+    "code_postal": 45230,
+    "code_departement": "45",
+    "code_region": 24.0,
+    "nom_departement": "Loiret",
+    "nom_region": "Centre-Val de Loire"
   },
   "110276": {
     "titre": "Annonce n°110276 : un appartement à Cergy (Val-d'Oise), mise à prix : 70 000 €",
@@ -1362,7 +1362,7 @@
       "latitude": 48.8657074,
       "longitude": 2.3471968
     },
-    "trib_anom": false,
+    "trib_anom": null,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
@@ -1376,12 +1376,12 @@
     "surface_m2": 35.17,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "75102",
-    "code_postal": 75002,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
+    "code_insee": null,
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
   },
   "110140": {
     "titre": "Annonce n°110140 : un appartement à Garges-lès-Gonesse (Val-d'Oise), mise à prix : 20 000 €",
@@ -1667,7 +1667,7 @@
     "surface_m2": 47.35,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "93047",
+    "code_insee": null,
     "code_postal": 93370,
     "code_departement": "93",
     "code_region": 11.0,
@@ -1869,255 +1869,6 @@
     "est_price_m2": null,
     "code_insee": "93066",
     "code_postal": 93200,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110127": {
-    "titre": "Annonce n°110127 : un appartement à Sevran (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-09-29T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/27/vente-aux-encheres/un-appartement/sevran/seine-saint-denis/110127.html",
-    "id": "110127",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 53000,
-    "ville": "Sevran",
-    "adresse": "6, av. Youri Gagarine",
-    "coords": {
-      "latitude": 48.9484291,
-      "longitude": 2.5224977
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Un parking"
-    ],
-    "description": [
-      "Un appartement de 51,46 m² (hors balcon), bâtiment B, au niveau rez-de-chaussée droite, comprenant : séjour en entrant avec cuisine ouverte, chambre, salle de bain, wc et balcon Occupé à la date du P.V.D (18.03.2026)",
-      "Un parking"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 51.46,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93071",
-    "code_postal": 93270,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110165": {
-    "titre": "Annonce n°110165 : un appartement à Rosny-sous-Bois (Seine-Saint-Denis), mise à prix : 30 000 €",
-    "date_publication": "2026-10-01T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Myriam Calestroupat, de la SCP Calestroupat - Thomas et Associés, Avocat associé",
-      "Maître Martin Isal, Avocat"
-    ],
-    "telephones": [
-      "01 48 58 17 06",
-      "01 89 38 50 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/65/vente-aux-encheres/un-appartement/rosny-sous-bois/seine-saint-denis/110165.html",
-    "id": "110165",
-    "mise_a_prix": 30000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 155000,
-    "ville": "Rosny-sous-Bois",
-    "adresse": "9, rue de la Mare Huguet",
-    "coords": {
-      "latitude": 48.865406,
-      "longitude": 2.4864986
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Un emplacement de stationnement"
-    ],
-    "description": [
-      "Un appartement de 67,67 m² , comprenant : entrée, wc, pièce principale avec cuisine, deux chambres, couloir, alcôve, salle de bains, balcon",
-      "Un emplacement de stationnement au 2ème sous-sol Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 67.67,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93064",
-    "code_postal": 93110,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110231": {
-    "titre": "Annonce n°110231 : un appartement à Aulnay-sous-Bois (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-10-09T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/31/vente-aux-encheres/un-appartement/aulnay-sous-bois/seine-saint-denis/110231.html",
-    "id": "110231",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 107000,
-    "ville": "Aulnay-sous-Bois",
-    "adresse": "48, av. de Savigny",
-    "coords": {
-      "latitude": 48.9515762,
-      "longitude": 2.510565
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave"
-    ],
-    "description": [
-      "Un appartement de 62,08 m² (hors balcon), bâtiment B, escalier B, au 5ème étage, porte face droite, comprenant : entrée, séjour, deux chambres, cuisine, couloir, salle de bains, wc et balcon Occupé",
-      "Une cave au sous-sol"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 62.08,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93005",
-    "code_postal": 93600,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110305": {
-    "titre": "Annonce n°110305 : un appartement à Clichy-sous-Bois (Seine-Saint-Denis), mise à prix : 69 000 €",
-    "date_publication": "2026-10-15T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Myriam Calestroupat, de la SCP Calestroupat - Thomas et Associés, Avocat associé",
-      "Maître Matthieu Roquel, de la SCP Axiojuris - Lexiens, Avocat"
-    ],
-    "telephones": [
-      "01 48 58 17 06"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/05/vente-aux-encheres/un-appartement/clichy-sous-bois/seine-saint-denis/110305.html",
-    "id": "110305",
-    "mise_a_prix": 69000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 69000,
-    "ville": "Clichy-sous-Bois",
-    "adresse": "5, allée de la Fontaine",
-    "coords": {
-      "latitude": 48.8928185,
-      "longitude": 2.5135937
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement dans le bâtiment La Fontaine, escalier E, au 4ème étage, comprenant : salon/séjour, cuisine, salle de bains, wc, trois chambres, balcon Cave"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93062",
-    "code_postal": 93340,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110308": {
-    "titre": "Annonce n°110308 : un appartement à Épinay-sur-Seine (Seine-Saint-Denis), mise à prix : 25 000 €",
-    "date_publication": "2026-10-15T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
-    ],
-    "telephones": [
-      "01 48 30 11 11"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/08/vente-aux-encheres/un-appartement/epinay-sur-seine/seine-saint-denis/110308.html",
-    "id": "110308",
-    "mise_a_prix": 25000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 95000,
-    "ville": "Épinay-sur-Seine",
-    "adresse": "51/53, bd Foch Chemin du Halage",
-    "coords": {
-      "latitude": 48.9489174,
-      "longitude": 2.3297863
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 67,06 m², au 9ème étage du bâitment G, ecalier B, 1ère porte à gauche, comprenant : entrée, séjour, balcon, cuisine, couloir, trois chambres, wc, deux salle d'eau Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 67.06,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93031",
-    "code_postal": 93800,
     "code_departement": "93",
     "code_region": 11.0,
     "nom_departement": "Seine-Saint-Denis",
@@ -2914,7 +2665,7 @@
       "max": 6279
     },
     "est_price_m2": 4729,
-    "code_insee": "94017",
+    "code_insee": null,
     "code_postal": 94500,
     "code_departement": "94",
     "code_region": 11.0,
@@ -3396,7 +3147,7 @@
     "surface_m2": 91.0,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "94073",
+    "code_insee": null,
     "code_postal": 94320,
     "code_departement": "94",
     "code_region": 11.0,
@@ -4459,7 +4210,7 @@
       "latitude": 49.9336281,
       "longitude": 2.9473107
     },
-    "trib_anom": false,
+    "trib_anom": true,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
@@ -4473,12 +4224,12 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "80620",
-    "code_postal": 80200,
-    "code_departement": "80",
-    "code_region": 32.0,
-    "nom_departement": "Somme",
-    "nom_region": "Hauts-de-France"
+    "code_insee": null,
+    "code_postal": 71260,
+    "code_departement": "71",
+    "code_region": 27.0,
+    "nom_departement": "Saône-et-Loire",
+    "nom_region": "Bourgogne-Franche-Comté"
   },
   "110513": {
     "titre": "Annonce n°110513 : dix-huit appartements à Rouen (Seine-Maritime), mise à prix : 100 000 €",
@@ -6497,7 +6248,7 @@
       "latitude": 43.6931686,
       "longitude": 6.7316728
     },
-    "trib_anom": false,
+    "trib_anom": true,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
@@ -6511,12 +6262,12 @@
     "surface_m2": 209.58,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "83080",
-    "code_postal": 83440,
-    "code_departement": "83",
-    "code_region": 93.0,
-    "nom_departement": "Var",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
+    "code_insee": null,
+    "code_postal": 16140,
+    "code_departement": "16",
+    "code_region": 75.0,
+    "nom_departement": "Charente",
+    "nom_region": "Nouvelle-Aquitaine"
   },
   "110288": {
     "titre": "Annonce n°110288 : une maison d'habitation à Vence (Alpes-Maritimes), mise à prix : 95 000 €",
@@ -6704,7 +6455,7 @@
     "surface_m2": null,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "83067",
+    "code_insee": null,
     "code_postal": 83590,
     "code_departement": "83",
     "code_region": 93.0,
