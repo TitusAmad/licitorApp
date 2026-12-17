@@ -1,4 +1,58 @@
 {
+  "110473": {
+    "titre": "Annonce n°110473 : un appartement à Les Mureaux (Yvelines), mise à prix : 18 500 €",
+    "date_publication": "2026-10-29T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-12-16 09:30",
+    "dt_vente_limit": "2026-12-26",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Aude Alexandre, membre de l'AARPI Trianon Avocats, Avocat"
+    ],
+    "telephones": [
+      "01 39 56 04 13"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/04/73/vente-aux-encheres/un-appartement/les-mureaux/yvelines/110473.html",
+    "id": "110473",
+    "mise_a_prix": 18500,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 61000,
+    "ville": "Les Mureaux",
+    "adresse": "12, rue Masson",
+    "coords": {
+      "latitude": 48.9940186,
+      "longitude": 1.9090037
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement",
+      "Un garage"
+    ],
+    "description": [
+      "Un appartement de 40,35 m² , bâtiment A, escalier A1, au 1er étage, comprenant : entrée, salon, cuisine, chambre, salle de bains, wc (Lots n°11 et 12 réunis)",
+      "Un garage bâtiment B, escalier A1, au sous-sol Le bien est classé catégorie E au diagnostic de performance énergétique Les lieux sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 40.35,
+    "stats_bien": {
+      "min": 2124,
+      "avg": 2615,
+      "max": 3744
+    },
+    "est_price_m2": 2615,
+    "code_insee": "78440",
+    "code_postal": 78130,
+    "code_departement": "78",
+    "code_region": 11.0,
+    "nom_departement": "Yvelines",
+    "nom_region": "Île-de-France"
+  },
   "110283": {
     "titre": "Annonce n°110283 : un appartement en duplex à Saint-Ouen-l'Aumône (Val-d'Oise), mise à prix : 31 000 €",
     "date_publication": "2026-10-15T00:00:00+02:00",
@@ -121,6 +175,62 @@
     "code_departement": "95",
     "code_region": 11.0,
     "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
+  "110618": {
+    "titre": "Annonce n°110618 : un appartement à Pierrefitte-sur-Seine (Seine-Saint-Denis), mise à prix : 22 000 €",
+    "date_publication": "2026-11-10T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques sur réitération en un lot",
+    "dt_vente": "2026-12-15 14:00",
+    "dt_vente_limit": "2026-12-25",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Thierry Baquet, membre de la SCP Droux - Baquet, Avocat",
+      "Maître Gaëlle Le Deun, membre de la SELARL Le Nair-Bouyer et Associés, Avocat"
+    ],
+    "telephones": [
+      "01 48 47 43 47",
+      "01 34 15 95 04"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/06/18/vente-aux-encheres/un-appartement/pierrefitte-sur-seine/seine-saint-denis/110618.html",
+    "id": "110618",
+    "mise_a_prix": 22000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 86000,
+    "ville": "Pierrefitte-sur-Seine",
+    "adresse": "5 et 27, rue des Sablons",
+    "coords": {
+      "latitude": 48.9629326,
+      "longitude": 2.3583889
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement",
+      "Un parking privatif"
+    ],
+    "description": [
+      "Un appartement Au 5 rue des Sablons, de 72,59 m² , de quatre pièces principales type maison de ville Occupé",
+      "Un parking privatif Au 27, rue des Sablons"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 72.59,
+    "stats_bien": {
+      "min": 2244,
+      "avg": 2972,
+      "max": 3798
+    },
+    "est_price_m2": 2972,
+    "code_insee": "93066",
+    "code_postal": 93200,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
   "110426": {
@@ -1798,358 +1908,6 @@
     "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
-  "110399": {
-    "titre": "Annonce n°110399 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 33 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Harry Orhon, de la SELARL Makosso - Orhon, Avocat"
-    ],
-    "telephones": [
-      "01 49 77 10 04"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/99/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110399.html",
-    "id": "110399",
-    "mise_a_prix": 33000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 91000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "3, rue Roland Garros",
-    "coords": {
-      "latitude": 48.7520027,
-      "longitude": 2.452328
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 80,39 m², au 9ème étage, comprenant : entrée, cuisine, séjour, salle de bains, trois chambres, wc, penderie emplacement de parking Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 80.39,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110400": {
-    "titre": "Annonce n°110400 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 35 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Patrick Varinot, Avocat",
-      "Maître Justin Berest, Avocat"
-    ],
-    "telephones": [
-      "01 48 71 03 78",
-      "01 89 43 14 14"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/00/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110400.html",
-    "id": "110400",
-    "mise_a_prix": 35000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 81000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "8, place Pierre Sémard",
-    "coords": {
-      "latitude": 48.7291336,
-      "longitude": 2.4472787
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 73,15 m², dans le bâtiment A, au 2ème étage, porte gauche, divisé en deux parties, comprenant : 1ère partie : dégagement, séjour avec coin-cuisine, chambre, salle d'eau avec wc 2ème partie : dégagement, séjour, chambre, cuisine, sanitaire avec wc Cave Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 73.15,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110401": {
-    "titre": "Annonce n°110401 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 20 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Patrick Varinot, Avocat",
-      "Maître Justin Berest, Avocat"
-    ],
-    "telephones": [
-      "01 48 71 03 78",
-      "01 89 43 14 14"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/01/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110401.html",
-    "id": "110401",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 25000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "8, place Pierre Sémard",
-    "coords": {
-      "latitude": 48.7291336,
-      "longitude": 2.4472787
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 22,51 m², bâtiment A, au 4ème étage, porte face gauche, comprenant : entrée, séjour, cuisine, chambre, salle d'eau avec wc Cave Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 22.51,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110103": {
-    "titre": "Annonce n°110103 : un logement à Saint-Denis (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocats"
-    ],
-    "telephones": [
-      "01 48 66 75 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/03/vente-aux-encheres/un-logement/saint-denis/seine-saint-denis/110103.html",
-    "id": "110103",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 121000,
-    "ville": "Saint-Denis",
-    "adresse": "1 bis, rue Gabriel Péri",
-    "coords": {
-      "latitude": 48.9306641,
-      "longitude": 2.3562677
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un logement",
-      "UN LOGEMENT",
-      "Deux caves"
-    ],
-    "description": [
-      "Un logement de 19,27 m² , bâtiment G, au 1er étage, couloir prenant accès escalier bâtiment F, comprenant : entrée/cuisine, salle d'eau avec wc, pièce principale (Lot n°134)",
-      "UN LOGEMENT de 50,22 m² , au 1er étage, au fond du couloir prenant accès escalier bâtiment F, comprenant : entrée avec placard, cuisine, pièce principale, deux chambres, salle de bains avec wc (Lot n°135)",
-      "Deux caves bâtiment F, au sous-sol (Lots n°119 - 121) Formant les lots n°134, 135, 119 et 121 Cadastrés section BI n°50, pour 25a 76ca"
-    ],
-    "occupation": null,
-    "surface_m2": 69.49,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93066",
-    "code_postal": 93200,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110127": {
-    "titre": "Annonce n°110127 : un appartement à Sevran (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-09-29T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/27/vente-aux-encheres/un-appartement/sevran/seine-saint-denis/110127.html",
-    "id": "110127",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 53000,
-    "ville": "Sevran",
-    "adresse": "6, av. Youri Gagarine",
-    "coords": {
-      "latitude": 48.9484291,
-      "longitude": 2.5224977
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Un parking"
-    ],
-    "description": [
-      "Un appartement de 51,46 m² (hors balcon), bâtiment B, au niveau rez-de-chaussée droite, comprenant : séjour en entrant avec cuisine ouverte, chambre, salle de bain, wc et balcon Occupé à la date du P.V.D (18.03.2026)",
-      "Un parking"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 51.46,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93071",
-    "code_postal": 93270,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110165": {
-    "titre": "Annonce n°110165 : un appartement à Rosny-sous-Bois (Seine-Saint-Denis), mise à prix : 30 000 €",
-    "date_publication": "2026-10-01T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Myriam Calestroupat, de la SCP Calestroupat - Thomas et Associés, Avocat associé",
-      "Maître Martin Isal, Avocat"
-    ],
-    "telephones": [
-      "01 48 58 17 06",
-      "01 89 38 50 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/65/vente-aux-encheres/un-appartement/rosny-sous-bois/seine-saint-denis/110165.html",
-    "id": "110165",
-    "mise_a_prix": 30000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 155000,
-    "ville": "Rosny-sous-Bois",
-    "adresse": "9, rue de la Mare Huguet",
-    "coords": {
-      "latitude": 48.865406,
-      "longitude": 2.4864986
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Un emplacement de stationnement"
-    ],
-    "description": [
-      "Un appartement de 67,67 m² , comprenant : entrée, wc, pièce principale avec cuisine, deux chambres, couloir, alcôve, salle de bains, balcon",
-      "Un emplacement de stationnement au 2ème sous-sol Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 67.67,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93064",
-    "code_postal": 93110,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110231": {
-    "titre": "Annonce n°110231 : un appartement à Aulnay-sous-Bois (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-10-09T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/31/vente-aux-encheres/un-appartement/aulnay-sous-bois/seine-saint-denis/110231.html",
-    "id": "110231",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 107000,
-    "ville": "Aulnay-sous-Bois",
-    "adresse": "48, av. de Savigny",
-    "coords": {
-      "latitude": 48.9515762,
-      "longitude": 2.510565
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave"
-    ],
-    "description": [
-      "Un appartement de 62,08 m² (hors balcon), bâtiment B, escalier B, au 5ème étage, porte face droite, comprenant : entrée, séjour, deux chambres, cuisine, couloir, salle de bains, wc et balcon Occupé",
-      "Une cave au sous-sol"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 62.08,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93005",
-    "code_postal": 93600,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
   "110467": {
     "titre": "Annonce n°110467 : un studio à Paris 17ème, mise à prix : 99 000 €",
     "date_publication": "2026-10-28T00:00:00+01:00",
@@ -2630,11 +2388,119 @@
     "surface_m2": 10.1,
     "stats_bien": null,
     "est_price_m2": null,
-    "code_insee": "92064",
+    "code_insee": null,
     "code_postal": 92210,
     "code_departement": "92",
     "code_region": 11.0,
     "nom_departement": "Hauts-de-Seine",
+    "nom_region": "Île-de-France"
+  },
+  "110353": {
+    "titre": "Annonce n°110353 : une maison d'habitation à Mantes-la-Ville (Yvelines), mise à prix : 58 000 €",
+    "date_publication": "2026-10-22T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
+    "type_vente": "Vente aux enchères publiques sur réitération en un seul lot",
+    "dt_vente": "2026-12-16 09:30",
+    "dt_vente_limit": "2026-12-26",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
+    ],
+    "telephones": [
+      "01 39 20 15 75"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/53/vente-aux-encheres/une-maison-d-habitation/mantes-la-ville/yvelines/110353.html",
+    "id": "110353",
+    "mise_a_prix": 58000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 157000,
+    "ville": "Mantes-la-Ville",
+    "adresse": "55, rue Maximilien Robespierre",
+    "coords": {
+      "latitude": 48.9711304,
+      "longitude": 1.7055004
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 152,64 m² , sur cave partielle , comprenant : Au rez-de-chaussée : entrée avec placard, wc, séjour, salle à manger, chambre avec salle de bains attenante, cuisine aménagée À l'étage : palier, buanderie, grenier, salle de bains avec wc, dégagement desservant trois chambres Combles Au niveau inférieur : garage et cave Jardin Sur un terrain cadastré section AP, lieudit \"55 rue Maximilien Robespierre\", n°517 pour 6a 23ca, n°770 pour 13ca, n°771 pour 1a 86ca, soit une contenance totale de 8a 22ca Les lieux sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 152.64,
+    "stats_bien": {
+      "min": 2479,
+      "avg": 2772,
+      "max": 3292
+    },
+    "est_price_m2": 2772,
+    "code_insee": "78362",
+    "code_postal": 78711,
+    "code_departement": "78",
+    "code_region": 11.0,
+    "nom_departement": "Yvelines",
+    "nom_region": "Île-de-France"
+  },
+  "110572": {
+    "titre": "Annonce n°110572 : une maison d'habitation à Plaisir (Yvelines), mise à prix : 120 000 €",
+    "date_publication": "2026-11-11T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Versailles (Yvelines)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-16 09:30",
+    "dt_vente_limit": "2026-12-26",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
+    ],
+    "telephones": [
+      "01 39 20 15 75"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/05/72/vente-aux-encheres/une-maison-d-habitation/plaisir/yvelines/110572.html",
+    "id": "110572",
+    "mise_a_prix": 120000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 281000,
+    "ville": "Plaisir",
+    "adresse": "1238, rue de la Boissière",
+    "coords": {
+      "latitude": 48.8189507,
+      "longitude": 1.9311768
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation",
+      "Un jardin",
+      "La moitié indivise d'une parcelle à usage de chemin d'accès"
+    ],
+    "description": [
+      "Une maison d'habitation de 141,70 m² (hors surface non prise en compte de 54,45 m²), élevée sur sous-sol total et comprenant : Au sous-sol : garage, buanderie, chaufferie et caves Au rez-de-chaussée : entrée et couloir, salon/séjour traversant, cuisine, deux chambres, dressing/vestiaire, salle d'eau et wc À l'étage : chambre, salle d'eau avec wc et grenier",
+      "Un jardin autour Sur un terrain de 6a 33ca Libre",
+      "La moitié indivise d'une parcelle à usage de chemin d'accès aux parcelles cadastrées section AR n°s 501 et 502, figurant au cadastre section AR n°503 lieudit \"rue de la Boissière\" pour 1a 41ca"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 196.14999999999998,
+    "stats_bien": {
+      "min": 3373,
+      "avg": 3877,
+      "max": 4435
+    },
+    "est_price_m2": 3877,
+    "code_insee": "78490",
+    "code_postal": 78370,
+    "code_departement": "78",
+    "code_region": 11.0,
+    "nom_departement": "Yvelines",
     "nom_region": "Île-de-France"
   },
   "110607": {
@@ -2698,6 +2564,236 @@
     "code_departement": "95",
     "code_region": 11.0,
     "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
+  "110448": {
+    "titre": "Annonce n°110448 : un pavillon d'habitation à Le Blanc-Mesnil (Seine-Saint-Denis), mise à prix : 95 000 €",
+    "date_publication": "2026-10-29T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-12-15 14:00",
+    "dt_vente_limit": "2026-12-25",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Anne Sevin, de la SCP Martins et Sevin, Avocat associé",
+      "SELAS Realyze, Avocats"
+    ],
+    "telephones": [
+      "01 48 55 10 88",
+      "01 43 87 73 07"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/04/48/vente-aux-encheres/un-pavillon-d-habitation/le-blanc-mesnil/seine-saint-denis/110448.html",
+    "id": "110448",
+    "mise_a_prix": 95000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 325000,
+    "ville": "Le Blanc-Mesnil",
+    "adresse": "7, av. Gouverneur Général Félix Eboué",
+    "coords": {
+      "latitude": 48.9361,
+      "longitude": 2.4633241
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un pavillon d'habitation",
+      "garage double",
+      "Terrasses",
+      "Un jardin"
+    ],
+    "description": [
+      "Un pavillon d'habitation de 92,03 m² , élevé sur sous-sol total, comprenant : Au rez-de-chaussée : entrée, cuisine, chambre, pièce principale, salle d'eau avec wc, balcon Au 1er étage : palier mezzanine, deux chambres, salle d'eau avec wc Au rez-de-jardin : deux pièces dont une aménagée en cuisine, petite pièce,",
+      "garage double",
+      "Terrasses avant et arrière du pavillon",
+      "Un jardin Cadastré section AV n°239 pour 3a 73ca Les biens sont occupés"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 92.03,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "93007",
+    "code_postal": 93150,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110569": {
+    "titre": "Annonce n°110569 : un pavillon à Le Blanc-Mesnil (Seine-Saint-Denis), mise à prix : 110 000 €",
+    "date_publication": "2026-11-04T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-12-15 14:00",
+    "dt_vente_limit": "2026-12-25",
+    "sell_state": 1,
+    "avocats": [
+      "Maître E. Baraniack, de la SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocat associé",
+      "Maître Justin Berest, de la SELARL JB Avocat, Avocat"
+    ],
+    "telephones": [
+      "01 48 66 75 00",
+      "01 89 43 14 14"
+    ],
+    "documents": [
+      {
+        "type": "Cahier des conditions de vente",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.001.b2acd46fdff0.pdf"
+      },
+      {
+        "type": "PV descriptif",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.002.26fc65d437ab.pdf"
+      },
+      {
+        "type": "Diagnostics",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.003.763d50d044a3.pdf"
+      }
+    ],
+    "url": "https://www.licitor.com/annonce/11/05/69/vente-aux-encheres/un-pavillon/le-blanc-mesnil/seine-saint-denis/110569.html",
+    "id": "110569",
+    "mise_a_prix": 110000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 200000,
+    "ville": "Le Blanc-Mesnil",
+    "adresse": "16 bis, av. Georges Clémenceau",
+    "coords": {
+      "latitude": 48.9278183,
+      "longitude": 2.4635718
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un pavillon",
+      "Jardin - Cour"
+    ],
+    "description": [
+      "Un pavillon d'habitation, construit sur cave totale, comprenant : Au sous-sol : dégagement, trois chambres, réserve, cuisine, salle d'eau avec wc Au rez-de-chaussée : séjour, chambre, dégagement, wc, salle de bains, cuisine À l'étage : deux chambres, salle d'eau avec wc Remise à l'arrière",
+      "Jardin - Cour Cadastré section AR n°490 pour 3a 55ca Le bien est occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 3261,
+      "avg": 4084,
+      "max": 5107
+    },
+    "est_price_m2": 4084,
+    "code_insee": "93007",
+    "code_postal": 93150,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110677": {
+    "titre": "Annonce n°110677 : une seule unité d'habitation à Aulnay-sous-Bois (Seine-Saint-Denis), mise à prix : 26 000 €",
+    "date_publication": "2026-11-13T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-15 14:00",
+    "dt_vente_limit": "2026-12-25",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
+    ],
+    "telephones": [
+      "01 48 30 11 11"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/06/77/vente-aux-encheres/une-seule-unite-d-habitation/aulnay-sous-bois/seine-saint-denis/110677.html",
+    "id": "110677",
+    "mise_a_prix": 26000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 81000,
+    "ville": "Aulnay-sous-Bois",
+    "adresse": "18, allée de l'Union",
+    "coords": {
+      "latitude": 48.9223366,
+      "longitude": 2.5134032
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une seule unité d'habitation"
+    ],
+    "description": [
+      "Une seule unité d'habitation de 22,15 m², comprenant : pièce avec entrée, coin-cuisine, salle d'eau avec wc et mezzanine Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 22.15,
+    "stats_bien": {
+      "min": 2879,
+      "avg": 3459,
+      "max": 4771
+    },
+    "est_price_m2": 3459,
+    "code_insee": "93005",
+    "code_postal": 93600,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110678": {
+    "titre": "Annonce n°110678 : un pavillon à Vaujours (Seine-Saint-Denis), mise à prix : 42 000 €",
+    "date_publication": "2026-11-13T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-12-15 14:00",
+    "dt_vente_limit": "2026-12-25",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Nathalie Auffray, Avocat",
+      "Maître Olivier Bohbot, Avocat"
+    ],
+    "telephones": [
+      "01 43 28 73 28"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/06/78/vente-aux-encheres/un-pavillon/vaujours/seine-saint-denis/110678.html",
+    "id": "110678",
+    "mise_a_prix": 42000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 210000,
+    "ville": "Vaujours",
+    "adresse": "16, rue du Pré aux Saules",
+    "coords": {
+      "latitude": 48.9355621,
+      "longitude": 2.5836728
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un pavillon"
+    ],
+    "description": [
+      "Un pavillon de 109,78 m², comprenant : Au rez-de-chaussée : entrée, salle à manger et cuisine, deux chambres, salle de bains avec wc, garage Au 1er étage : deux chambres, wc, salon, salle de bains Mezzanine Jardin Loué"
+    ],
+    "occupation": null,
+    "surface_m2": 109.78,
+    "stats_bien": {
+      "min": 2662,
+      "avg": 3310,
+      "max": 4496
+    },
+    "est_price_m2": 3310,
+    "code_insee": "93074",
+    "code_postal": 93410,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
   "110284": {
@@ -3907,54 +4003,6 @@
     "est_price_m2": null,
     "code_insee": "94068",
     "code_postal": 94100,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110097": {
-    "titre": "Annonce n°110097 : un pavillon à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 200 000 €",
-    "date_publication": "2026-09-25T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques en un lot de vente",
-    "dt_vente": "2026-11-05 14:00",
-    "dt_vente_limit": "2026-11-15",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
-    ],
-    "telephones": [
-      "09 75 40 31 39"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/97/vente-aux-encheres/un-pavillon/villeneuve-saint-georges/val-de-marne/110097.html",
-    "id": "110097",
-    "mise_a_prix": 200000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 133334,
-    "ville": "Villeneuve-Saint-Georges (Val-de-Marne)",
-    "adresse": "260, rue de Paris et rue Danton (sans n°)",
-    "coords": {
-      "latitude": 48.7441711,
-      "longitude": 2.4468029
-    },
-    "trib_anom": true,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un pavillon"
-    ],
-    "description": [
-      "Un pavillon composé d'un rez-de-chaussée, d'un 1er étage et d'un 2ème étage sous toiture, comprenant : Au rez-de-chaussée : un espace à usage de laboratoire, un espace à usage de stockage, un quai de livraison et chambres froides Au 1er étage : un appartement utilisé à usage de stockage, comprenant : palier avec dégagement, trois pièces, terrasse extérieure, cuisine, wc, salle d'eau Au 2ème étage : un espace sous les toits aménagé en lieu de stockage et dortoir Cadastré section AE 61 pour 4a 25ca Les lieux sont occupés"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
     "code_departement": "94",
     "code_region": 11.0,
     "nom_departement": "Val-de-Marne",
