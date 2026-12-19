@@ -9,13 +9,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/04/68/vente-aux-encheres/un-immeuble/paris-15eme/paris/110468.html",
-    "id": "110468",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/09/67/vente-aux-encheres/un-appartement/puteaux/hauts-de-seine/110967.html",
     "id": "110967",
     "warnings": [
@@ -58,15 +51,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/06/98/vente-aux-encheres/parts-sociales-de-la-sas-saving/-/essonne/110698.html",
-    "id": "110698",
-    "warnings": [
-      "adresse manquante",
-      "coordonnées géographiques manquantes",
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/09/29/vente-aux-encheres/un-local-a-usage-commercial/evry-courcouronnes/essonne/110929.html",
     "id": "110929",
     "warnings": [
@@ -85,13 +69,6 @@
     "id": "110617",
     "warnings": [
       "coordonnées géographiques manquantes"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/33/vente-aux-encheres/un-immeuble-a-usage-professionnel/quievrechain/nord/110633.html",
-    "id": "110633",
-    "warnings": [
-      "visite manquant"
     ]
   },
   {
@@ -137,6 +114,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/10/85/vente-aux-encheres/un-immeuble/bar-le-duc/meuse/111085.html",
+    "id": "111085",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/09/32/vente-aux-encheres/une-maison-d-habitation/saint-usuge/saone-et-loire/110932.html",
     "id": "110932",
     "warnings": [
@@ -146,6 +130,13 @@
   {
     "url": "https://www.licitor.com/annonce/11/10/25/vente-aux-encheres/un-tenement-immobilier-a-usage-de-commerce-et-d-habitation/tournus/saone-et-loire/111025.html",
     "id": "111025",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/10/86/vente-aux-encheres/une-propriete/cussy-en-morvan/saone-et-loire/111086.html",
+    "id": "111086",
     "warnings": [
       "visite manquant"
     ]
@@ -186,15 +177,36 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/07/19/vente-aux-encheres/un-studio/nantes/loire-atlantique/110719.html",
-    "id": "110719",
+    "url": "https://www.licitor.com/annonce/11/10/79/vente-aux-encheres/une-maison-a-usage-d-habitation/ploeuc-l-hermitage/cotes-d-armor/111079.html",
+    "id": "111079",
     "warnings": [
       "visite manquant"
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/06/90/vente-aux-encheres/une-maison-d-habitation/chailly-en-gatinais/loiret/110690.html",
-    "id": "110690",
+    "url": "https://www.licitor.com/annonce/11/10/80/vente-aux-encheres/une-maison-d-habitation/cantenay-epinard/maine-et-loire/111080.html",
+    "id": "111080",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/10/70/vente-aux-encheres/un-bien-immobillier/le-havre/seine-maritime/111070.html",
+    "id": "111070",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/10/82/vente-aux-encheres/une-maison-d-habitation/amilly/loiret/111082.html",
+    "id": "111082",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/10/83/vente-aux-encheres/une-maison-d-habitation/boismorand/loiret/111083.html",
+    "id": "111083",
     "warnings": [
       "visite manquant"
     ]
@@ -277,13 +289,6 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/09/64/vente-aux-encheres/un-bien/pau/pyrenees-atlantiques/110964.html",
-    "id": "110964",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/09/90/vente-aux-encheres/un-terrain-a-batir/cintegabelle/haute-garonne/110990.html",
     "id": "110990",
     "warnings": [
@@ -291,29 +296,8 @@
     ]
   },
   {
-    "url": "https://www.licitor.com/annonce/11/06/69/vente-aux-encheres/une-maison/gimat/tarn-et-garonne/110669.html",
-    "id": "110669",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
     "url": "https://www.licitor.com/annonce/11/08/27/vente-aux-encheres/un-immeuble-a-usage-d-habitation/montredon-labessonnie/tarn/110827.html",
     "id": "110827",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/63/vente-aux-encheres/une-maison-a-usage-d-habitation/genay/rhone/110663.html",
-    "id": "110663",
-    "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/04/86/vente-aux-encheres/un-appartement/annemasse/haute-savoie/110486.html",
-    "id": "110486",
     "warnings": [
       "visite manquant"
     ]
@@ -329,40 +313,6 @@
     "url": "https://www.licitor.com/annonce/11/07/68/vente-aux-encheres/un-batiment-a-usage-de-commerce/les-contamines-montjoie/haute-savoie/110768.html",
     "id": "110768",
     "warnings": [
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/21/vente-aux-encheres/vingt-quatre-parcelles-de-terrain-agricoles-ou-naturelle/flacheres/isere/110621.html",
-    "id": "110621",
-    "warnings": [
-      "mise_a_prix manquante",
-      "adresse manquante",
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/21/vente-aux-encheres/vingt-quatre-parcelles-de-terrain-agricoles-ou-naturelle/flacheres/isere/110621.html",
-    "id": "110621_1",
-    "warnings": [
-      "adresse manquante",
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/21/vente-aux-encheres/vingt-quatre-parcelles-de-terrain-agricoles-ou-naturelle/flacheres/isere/110621.html",
-    "id": "110621_2",
-    "warnings": [
-      "mise_a_prix manquante",
-      "adresse manquante",
-      "visite manquant"
-    ]
-  },
-  {
-    "url": "https://www.licitor.com/annonce/11/06/21/vente-aux-encheres/vingt-quatre-parcelles-de-terrain-agricoles-ou-naturelle/flacheres/isere/110621.html",
-    "id": "110621_3",
-    "warnings": [
-      "adresse manquante",
       "visite manquant"
     ]
   },
