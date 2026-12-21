@@ -303,7 +303,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Florence Chopin, membre de la SCP Langlais - Chopin, Avocat",
       "Maître Éric Audineau, membre de la SELAS Audineau - Guitton, Avocat"
@@ -359,7 +359,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Anne-Françoise Mathonnet, Avocat"
     ],
@@ -422,7 +422,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marie-Odile Perot-Cannarozzo, Avocat"
     ],
@@ -474,7 +474,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Florence Chopin, membre de la SCP Langlais - Chopin, Avocat",
       "Maître Romain Hairon, de la SELEURL RHA, Avocat"
@@ -525,7 +525,7 @@
     "type_vente": "Vente aux enchères publiques sur surenchère",
     "dt_vente": "2026-12-10 14:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Grégoire Azzaro, de JCD Avocats, Avocat"
     ],
@@ -573,7 +573,7 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-12-09 09:30",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
     ],
@@ -623,7 +623,7 @@
     "type_vente": "Vente aux enchères publiques sur saisie immobilière",
     "dt_vente": "2026-12-09 09:30",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Delphine Duranceau, de la SELARL Duranceau - Partenaires et Associés, Avocat associé",
       "Maître Élisa Gueilhers, de la SELARLU Élisa Gueilhers Avocat, Avocat"
@@ -673,7 +673,7 @@
     "type_vente": "Vente aux enchères publiques en un lot",
     "dt_vente": "2026-12-09 10:00",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Priscillia Miorini, Avocat"
     ],
@@ -725,7 +725,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-09 10:00",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SELARL Morelli, Avocats"
     ],
@@ -1571,497 +1571,6 @@
     "nom_departement": "Paris",
     "nom_region": "Île-de-France"
   },
-  "110140": {
-    "titre": "Annonce n°110140 : un appartement à Garges-lès-Gonesse (Val-d'Oise), mise à prix : 20 000 €",
-    "date_publication": "2026-10-01T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Mélanie Guyodo, Avocat",
-      "Maître Valérie Garçon, Avocat"
-    ],
-    "telephones": [
-      "06 12 80 70 71",
-      "01 48 54 90 87"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/40/vente-aux-encheres/un-appartement/garges-les-gonesse/val-d-oise/110140.html",
-    "id": "110140",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 80000,
-    "ville": "Garges-lès-Gonesse",
-    "adresse": "3, rue Jean Racine",
-    "coords": {
-      "latitude": 48.9759369,
-      "longitude": 2.391716
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement",
-      "Une cave"
-    ],
-    "description": [
-      "Un appartement de 52,73 m² , au 1er étage, comprenant : entrée, wc, cuisine/balcon, salle d'eau, deux chambres, séjour, balcon",
-      "Une cave au sous-sol ( Occupé )"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 52.73,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "95268",
-    "code_postal": 95140,
-    "code_departement": "95",
-    "code_region": 11.0,
-    "nom_departement": "Val-d'Oise",
-    "nom_region": "Île-de-France"
-  },
-  "110111": {
-    "titre": "Annonce n°110111 : un appartement à Sevran (Seine-Saint-Denis), mise à prix : 31 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Ingrid Foy, Avocat",
-      "Maître Magali Tardieu-Confavreux, Avocat"
-    ],
-    "telephones": [
-      "01 49 35 70 13",
-      "01 58 56 75 11"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/11/vente-aux-encheres/un-appartement/sevran/seine-saint-denis/110111.html",
-    "id": "110111",
-    "mise_a_prix": 31000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 74000,
-    "ville": "Sevran",
-    "adresse": "1, allée Maryse Hilsz",
-    "coords": {
-      "latitude": 48.9347572,
-      "longitude": 2.5189891
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 75,54 m² , au 3ème étage, 1ère porte gauche, de type 3PA, comprenant : entrée, dégagement, salle de séjour, cuisine, wc, salle de bains, deux chambres, balcon Ce bien est occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 75.54,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93071",
-    "code_postal": 93270,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110269": {
-    "titre": "Annonce n°110269 : un appartement à Bondy (Seine-Saint-Denis), mise à prix : 60 000 €",
-    "date_publication": "2026-10-12T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Nathalie Garlin, de la SCPA Garlin - Boust - Mahi, Avocat associé",
-      "Maître Isabelle Simonneau, de la SELARLU IS Avocat, Avocat associé"
-    ],
-    "telephones": [
-      "01 48 30 31 31"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/69/vente-aux-encheres/un-appartement/bondy/seine-saint-denis/110269.html",
-    "id": "110269",
-    "mise_a_prix": 60000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 81000,
-    "ville": "Bondy",
-    "adresse": "38, rue Michelet 5, passage Michelet",
-    "coords": {
-      "latitude": 48.8995094,
-      "longitude": 2.4731297
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 39,44 m², dans le bâtiment A, au 2ème étage, escalier A, comprenant : pièce principale, terrasse, cuisine ouverte, chambre, salle de bains avec wc Cave, parking Loué"
-    ],
-    "occupation": null,
-    "surface_m2": 39.44,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93010",
-    "code_postal": 93140,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110396": {
-    "titre": "Annonce n°110396 : un appartement à Clichy-sous-Bois (Seine-Saint-Denis), mise à prix : 9 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [
-      "01 48 47 43 47"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/96/vente-aux-encheres/un-appartement/clichy-sous-bois/seine-saint-denis/110396.html",
-    "id": "110396",
-    "mise_a_prix": 9000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 75000,
-    "ville": "Clichy-sous-Bois",
-    "adresse": "46, Résidence Sévigné",
-    "coords": {
-      "latitude": 48.9067116,
-      "longitude": 2.5391386
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 68,59 m², au 3ème étage gauche du bâtiment D, escalier F, comprenant : séjour, trois chambres, cuisine, salle d'eau, wc, loggia Cellier, parking Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 68.59,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93014",
-    "code_postal": 93390,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110463": {
-    "titre": "Annonce n°110463 : deux appartements à Pantin (Seine-Saint-Denis), mise à prix : 28 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/63/vente-aux-encheres/deux-appartements/pantin/seine-saint-denis/110463.html",
-    "id": "110463",
-    "mise_a_prix": 28000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 93000,
-    "ville": "Pantin",
-    "adresse": "68, rue Cartier Bresson",
-    "coords": {
-      "latitude": 48.9022522,
-      "longitude": 2.3995717
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Deux appartements"
-    ],
-    "description": [
-      "Deux appartements au rez-de-chaussée Deux caves"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93055",
-    "code_postal": 93500,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110464": {
-    "titre": "Annonce n°110464 : un appartement à Montfermeil (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-10-28T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Droux - Baquet, Avocats"
-    ],
-    "telephones": [],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/64/vente-aux-encheres/un-appartement/montfermeil/seine-saint-denis/110464.html",
-    "id": "110464",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 104000,
-    "ville": "Montfermeil",
-    "adresse": "2, av. Violette",
-    "coords": {
-      "latitude": 48.8984756,
-      "longitude": 2.5472431
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 47,35 m², au 1er étage Parking double Loué"
-    ],
-    "occupation": null,
-    "surface_m2": 47.35,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93047",
-    "code_postal": 93370,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110399": {
-    "titre": "Annonce n°110399 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 33 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Harry Orhon, de la SELARL Makosso - Orhon, Avocat"
-    ],
-    "telephones": [
-      "01 49 77 10 04"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/99/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110399.html",
-    "id": "110399",
-    "mise_a_prix": 33000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 91000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "3, rue Roland Garros",
-    "coords": {
-      "latitude": 48.7520027,
-      "longitude": 2.452328
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 80,39 m², au 9ème étage, comprenant : entrée, cuisine, séjour, salle de bains, trois chambres, wc, penderie emplacement de parking Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 80.39,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110400": {
-    "titre": "Annonce n°110400 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 35 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Patrick Varinot, Avocat",
-      "Maître Justin Berest, Avocat"
-    ],
-    "telephones": [
-      "01 48 71 03 78",
-      "01 89 43 14 14"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/00/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110400.html",
-    "id": "110400",
-    "mise_a_prix": 35000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 81000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "8, place Pierre Sémard",
-    "coords": {
-      "latitude": 48.7291336,
-      "longitude": 2.4472787
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 73,15 m², dans le bâtiment A, au 2ème étage, porte gauche, divisé en deux parties, comprenant : 1ère partie : dégagement, séjour avec coin-cuisine, chambre, salle d'eau avec wc 2ème partie : dégagement, séjour, chambre, cuisine, sanitaire avec wc Cave Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 73.15,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110401": {
-    "titre": "Annonce n°110401 : un appartement à Villeneuve-Saint-Georges (Val-de-Marne), mise à prix : 20 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Patrick Varinot, Avocat",
-      "Maître Justin Berest, Avocat"
-    ],
-    "telephones": [
-      "01 48 71 03 78",
-      "01 89 43 14 14"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/04/01/vente-aux-encheres/un-appartement/villeneuve-saint-georges/val-de-marne/110401.html",
-    "id": "110401",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 25000,
-    "ville": "Villeneuve-Saint-Georges",
-    "adresse": "8, place Pierre Sémard",
-    "coords": {
-      "latitude": 48.7291336,
-      "longitude": 2.4472787
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un appartement"
-    ],
-    "description": [
-      "Un appartement de 22,51 m², bâtiment A, au 4ème étage, porte face gauche, comprenant : entrée, séjour, cuisine, chambre, salle d'eau avec wc Cave Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 22.51,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94078",
-    "code_postal": 94190,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110103": {
-    "titre": "Annonce n°110103 : un logement à Saint-Denis (Seine-Saint-Denis), mise à prix : 20 000 €",
-    "date_publication": "2026-09-24T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-10 14:00",
-    "dt_vente_limit": "2026-11-20",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocats"
-    ],
-    "telephones": [
-      "01 48 66 75 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/03/vente-aux-encheres/un-logement/saint-denis/seine-saint-denis/110103.html",
-    "id": "110103",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 121000,
-    "ville": "Saint-Denis",
-    "adresse": "1 bis, rue Gabriel Péri",
-    "coords": {
-      "latitude": 48.9306641,
-      "longitude": 2.3562677
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un logement",
-      "UN LOGEMENT",
-      "Deux caves"
-    ],
-    "description": [
-      "Un logement de 19,27 m² , bâtiment G, au 1er étage, couloir prenant accès escalier bâtiment F, comprenant : entrée/cuisine, salle d'eau avec wc, pièce principale (Lot n°134)",
-      "UN LOGEMENT de 50,22 m² , au 1er étage, au fond du couloir prenant accès escalier bâtiment F, comprenant : entrée avec placard, cuisine, pièce principale, deux chambres, salle de bains avec wc (Lot n°135)",
-      "Deux caves bâtiment F, au sous-sol (Lots n°119 - 121) Formant les lots n°134, 135, 119 et 121 Cadastrés section BI n°50, pour 25a 76ca"
-    ],
-    "occupation": null,
-    "surface_m2": 69.49,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93066",
-    "code_postal": 93200,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
   "110467": {
     "titre": "Annonce n°110467 : un studio à Paris 17ème, mise à prix : 99 000 €",
     "date_publication": "2026-10-28T00:00:00+01:00",
@@ -2069,7 +1578,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 14:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Isabelle Simonneau, Avocat"
     ],
@@ -2302,247 +1811,6 @@
     "code_departement": "75",
     "code_region": 11.0,
     "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "110183": {
-    "titre": "Annonce n°110183 : un studio à Goussainville (Val-d'Oise), mise à prix : 12 000 €",
-    "date_publication": "2026-10-01T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
-    "type_vente": "Vente aux enchères publiques sur saisie immobilière",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Séverine Gallas-Le Gal, membre de la SCP PMH et Associés, Avocat"
-    ],
-    "telephones": [
-      "01 34 35 34 35"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/83/vente-aux-encheres/un-studio/goussainville/val-d-oise/110183.html",
-    "id": "110183",
-    "mise_a_prix": 12000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 32000,
-    "ville": "Goussainville",
-    "adresse": "121/123, bd Paul Vaillant Couturier",
-    "coords": {
-      "latitude": 49.0326767,
-      "longitude": 2.472667
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio d'une superficie de 21,54 m² Formant le lot n°55 de la copropriété Dépendant d'un ensemble immobilier cadastré section AR n°281 pour une contenance de 8a et 2ca"
-    ],
-    "occupation": null,
-    "surface_m2": 21.54,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "95280",
-    "code_postal": 95190,
-    "code_departement": "95",
-    "code_region": 11.0,
-    "nom_departement": "Val-d'Oise",
-    "nom_region": "Île-de-France"
-  },
-  "110270": {
-    "titre": "Annonce n°110270 : un studio à Paris 18ème, mise à prix : 20 000 €",
-    "date_publication": "2026-10-12T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-05 14:00",
-    "dt_vente_limit": "2026-11-15",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Éric Simonnet, de la SELARL Simonnet Avocats, Avocat"
-    ],
-    "telephones": [
-      "01 47 64 48 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/70/vente-aux-encheres/un-studio/paris-18eme/paris/110270.html",
-    "id": "110270",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 60000,
-    "ville": "Paris 18ème",
-    "adresse": "35, rue Myrha",
-    "coords": {
-      "latitude": 48.8870239,
-      "longitude": 2.3533368
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio de 17,04 m², au 2ème étage, porte en face, sur la gauche dans le dégagement, comprenant : pièce principale avec coin-cuisine, salle de douche avec lave-mains et wc Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 17.04,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "75118",
-    "code_postal": 75018,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "110007": {
-    "titre": "Annonce n°110007 : un studio à Paris 11ème, mise à prix : 100 000 €",
-    "date_publication": "2026-09-15T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Paris",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-10-29 14:00",
-    "dt_vente_limit": "2026-11-08",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Benjamin Bayi, Avocat"
-    ],
-    "telephones": [
-      "01 39 24 88 46"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/07/vente-aux-encheres/un-studio/paris-11eme/paris/110007.html",
-    "id": "110007",
-    "mise_a_prix": 100000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 100000,
-    "ville": "Paris 11ème",
-    "adresse": "4-6, Cité de l'Industrie et 100, rue Oberkampf",
-    "coords": {
-      "latitude": 48.8653297,
-      "longitude": 2.3784778
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio de 18,38 m² , au 2ème étage, escaliers A-B et C, porte n°207, comprenant : entrée avec coin cuisine, une pièce principale, salle d'eau avec wc (lot n° 73) Les lieux sont loués (bail commercial)"
-    ],
-    "occupation": null,
-    "surface_m2": 18.38,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "75111",
-    "code_postal": 75011,
-    "code_departement": "75",
-    "code_region": 11.0,
-    "nom_departement": "Paris",
-    "nom_region": "Île-de-France"
-  },
-  "109980": {
-    "titre": "Annonce n°109980 : un studio à Villeneuve-le-Roi (Val-de-Marne), mise à prix : 31 000 €",
-    "date_publication": "2026-09-10T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-10-22 09:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "SELARL Puget - Léopold-Couturier, Avocats",
-      "Maître Harry Orhon, Avocat"
-    ],
-    "telephones": [
-      "01 47 66 59 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/99/80/vente-aux-encheres/un-studio/villeneuve-le-roi/val-de-marne/109980.html",
-    "id": "109980",
-    "mise_a_prix": 31000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 51000,
-    "ville": "Villeneuve-le-Roi",
-    "adresse": "2, rue de Jouy",
-    "coords": {
-      "latitude": 48.7349052,
-      "longitude": 2.4097123
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio au rez-de-chaussée du bâtiment A (accès par le lot n°8), avec terrasse/jardin privatif à l'arrière, à rénover (Formant les lots n°3 - 8 - 16)"
-    ],
-    "occupation": null,
-    "surface_m2": null,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94077",
-    "code_postal": 94290,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
-  "110040": {
-    "titre": "Annonce n°110040 : une pièce à Saint-Cloud (Hauts-de-Seine), mise à prix : 18 000 €",
-    "date_publication": "2026-09-18T00:00:00+02:00",
-    "tribunal": "À l'Annexe du Tribunal Judiciaire de Nanterre (Hauts de Seine)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-22 14:30",
-    "dt_vente_limit": "2026-11-01",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Florence Fricaudet, membre de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
-    ],
-    "telephones": [
-      "09 72 53 65 89"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/40/vente-aux-encheres/une-piece/saint-cloud/hauts-de-seine/110040.html",
-    "id": "110040",
-    "mise_a_prix": 18000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 18001,
-    "ville": "Saint-Cloud",
-    "adresse": "14, rue du Mont Valérien",
-    "coords": {
-      "latitude": 48.8535614,
-      "longitude": 2.2162266
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une pièce"
-    ],
-    "description": [
-      "Une pièce de 10,10 m² , en rez-de-jardin numéro 1, 3ème porte à gauche en sortant de l'ascenseur B, avec droit de jouissance en commun aux wc, cabinet de toilette et douche situés près de la chaufferie Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 10.1,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "92064",
-    "code_postal": 92210,
-    "code_departement": "92",
-    "code_region": 11.0,
-    "nom_departement": "Hauts-de-Seine",
     "nom_region": "Île-de-France"
   },
   "110353": {
@@ -2953,7 +2221,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Bruno Picard, Avocat",
       "Maître Anne-Françoise Mathonnet, Avocat"
@@ -3020,7 +2288,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Dominique Trouvé, Avocat"
     ],
@@ -3070,7 +2338,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
     ],
@@ -3131,7 +2399,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat",
       "Maître Michel Ronzeau, membre de la SCP Ronzeau et Associés, Avocat"
@@ -3185,7 +2453,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Laurine Salomoni, de la SARL Fricaudet - Larroumet - Salomoni, Avocat"
     ],
@@ -3235,7 +2503,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Sylvie Ex-Ignotis, Avocat"
     ],
@@ -3283,7 +2551,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:30",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Martin Isal, Avocat",
       "Maître Matthieu Roquel, de la SCP Axiojuris - Lexiens, Avocat"
@@ -3330,7 +2598,7 @@
     "type_vente": "Vente aux enchères publiques en un lot",
     "dt_vente": "2026-12-09 09:30",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Pascale Regrettier, membre de la SCP Hadengue et Associés, Avocat"
     ],
@@ -3380,7 +2648,7 @@
     "type_vente": "Vente aux enchères publiques sur réitération",
     "dt_vente": "2026-12-09 09:30",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
     ],
@@ -3430,7 +2698,7 @@
     "type_vente": "Vente aux enchères publiques sur surenchère en un lot",
     "dt_vente": "2026-12-09 10:00",
     "dt_vente_limit": "2026-12-19",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Amir Ben Majed, Avocat"
     ],
@@ -3869,251 +3137,6 @@
     "nom_departement": "Essonne",
     "nom_region": "Île-de-France"
   },
-  "110045": {
-    "titre": "Annonce n°110045 : un pavillon d'habitation à Fosses (Val-d'Oise), mise à prix : 70 000 €",
-    "date_publication": "2026-09-18T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Pascal Pibault, de la SCP PMH et Associés (Petit - Marçot - Houillon et Associés), Avocat"
-    ],
-    "telephones": [
-      "01 34 35 34 35"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/00/45/vente-aux-encheres/un-pavillon-d-habitation/fosses/val-d-oise/110045.html",
-    "id": "110045",
-    "mise_a_prix": 70000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 166000,
-    "ville": "Fosses",
-    "adresse": "Lotissement Beau Soleil 20, av. Debussy",
-    "coords": {
-      "latitude": 49.0973434,
-      "longitude": 2.5080941
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un pavillon d'habitation"
-    ],
-    "description": [
-      "Un pavillon d'habitation d'une superficie de 95,26 m² Aux termes du procès-verbal de description dressé le 12 décembre 2025 : une maison d'habitation en simple mitoyenneté, construite sur un terrain de forme rectangulaire de 207 m², gros oeuvre en parpaings, façades enduites, toiture en tuiles mécaniques sur charpente en bois, menuiseries extérieures en PVC à double vitrage, comprenant : Au rez-de-chaussée : une entrée, un séjour double avec cheminée, une cuisine, un rangement, un garage, une buanderie et un wc Au 1er étage : trois chambres, une salle de bains, un wc et des placards Au 2ème étage : deux chambres Jardin en arrière de la maison avec abri de jardin Bien cadastré section AC n°743, pour une contenance de 2a 7ca Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 302.26,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "95250",
-    "code_postal": 95470,
-    "code_departement": "95",
-    "code_region": 11.0,
-    "nom_departement": "Val-d'Oise",
-    "nom_region": "Île-de-France"
-  },
-  "110221": {
-    "titre": "Annonce n°110221 : deux maisons à Stains (Seine-Saint-Denis), mise à prix : 310 000 €",
-    "date_publication": "2026-10-07T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques en un lot",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocats"
-    ],
-    "telephones": [
-      "01 48 66 75 00"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/02/21/vente-aux-encheres/deux-maisons/stains/seine-saint-denis/110221.html",
-    "id": "110221",
-    "mise_a_prix": 310000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 315000,
-    "ville": "Stains",
-    "adresse": "67, av. de Stalingrad",
-    "coords": {
-      "latitude": 48.9491577,
-      "longitude": 2.3820076
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Deux maisons",
-      "Une maison principale",
-      "Une maison"
-    ],
-    "description": [
-      "Deux maisons divisées en logements , à savoir :",
-      "Une maison principale de 187,17 m², divisée en quatre logements , comprenant : Au sous-sol : Un studio avec entrée, cuisine, chambre, salle d'eau avec wc, deux débarras Un garage Un débarras Au rez-de-chaussée : Un logement avec entrée, salon/cuisine, deux chambres, salle d'eau avec wc Un cagibi Au 1er étage : Un logement avec entrée, deux chambres, salon, salle de bains, wc, cuisine Au 2ème étage : Un logement avec entrée/cuisine, deux chambres, salle de bains avec wc",
-      "Une maison de 168,77 m², sur cour, divisée en six logements , comprenant : Au rez-de-chaussée : Un logement avec entrée, cuisine, couloir, salle d'eau avec wc, salon, deux chambres Au 1er étage : Un logement , à gauche, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Un logement , à droite, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Au 2ème étage : Un logement , à droite, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Un logement , à gauche, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Au 3ème étage : Un logement avec cuisine, salle de bains avec wc, chambre Cadastrées section P n°27"
-    ],
-    "occupation": null,
-    "surface_m2": 355.94,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93072",
-    "code_postal": 93240,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110307": {
-    "titre": "Annonce n°110307 : une maison d'habitation à Les Pavillons-sous-Bois (Seine-Saint-Denis), mise à prix : 72 000 €",
-    "date_publication": "2026-10-15T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
-    ],
-    "telephones": [
-      "01 48 30 11 11"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/07/vente-aux-encheres/une-maison-d-habitation/les-pavillons-sous-bois/seine-saint-denis/110307.html",
-    "id": "110307",
-    "mise_a_prix": 72000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 290000,
-    "ville": "Les Pavillons-sous-Bois",
-    "adresse": "18, impasse Villa Victor Hugo",
-    "coords": {
-      "latitude": 48.9093475,
-      "longitude": 2.5127306
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison d'habitation"
-    ],
-    "description": [
-      "Une maison d'habitation de 148,79 m², comprenant : Au rez-de-chaussée : entrée, cuisine, salon, wc Combles aménagés : palier, deux chambres, wc, salle de bains Au rez-de-jardin : trois pièces Extérieur : garage, jardin, appentis Libre"
-    ],
-    "occupation": "Libre",
-    "surface_m2": 148.79,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93057",
-    "code_postal": 93320,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110397": {
-    "titre": "Annonce n°110397 : une maison à usage d'habitation à Livry-Gargan (Seine-Saint-Denis), mise à prix : 97 000 €",
-    "date_publication": "2026-10-21T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-17 14:00",
-    "dt_vente_limit": "2026-11-27",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
-    ],
-    "telephones": [
-      "01 48 30 11 11"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/03/97/vente-aux-encheres/une-maison-a-usage-d-habitation/livry-gargan/seine-saint-denis/110397.html",
-    "id": "110397",
-    "mise_a_prix": 97000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 241000,
-    "ville": "Livry-Gargan",
-    "adresse": "123, bd Jean Jaurès",
-    "coords": {
-      "latitude": 48.9230957,
-      "longitude": 2.5234158
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Une maison à usage d'habitation"
-    ],
-    "description": [
-      "Une maison à usage d'habitation de 94 m², comprenant : Au rez-de-chaussée surélevé : entrée, couloir, salon, véranda, cuisine, wc, salle de bains, deux chambres Combles : palier, deux chambres, salle de bains Au sous-sol : garage, hall, bureau, buanderie, wc, pièce, terrasse, jardin Occupée"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 94.0,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "93046",
-    "code_postal": 93190,
-    "code_departement": "93",
-    "code_region": 11.0,
-    "nom_departement": "Seine-Saint-Denis",
-    "nom_region": "Île-de-France"
-  },
-  "110181": {
-    "titre": "Annonce n°110181 : un pavillon d'habitation à Saint-Maur-des-Fossés (Val-de-Marne), mise à prix : 850 000 €",
-    "date_publication": "2026-09-30T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Créteil (Val de Marne)",
-    "type_vente": "Vente aux enchères publiques sur licitation",
-    "dt_vente": "2026-11-12 09:30",
-    "dt_vente_limit": "2026-11-22",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Julie Gallais, Avocat associé",
-      "Maître Laurent Laloum Alkan, de la SCP Referens, Avocat"
-    ],
-    "telephones": [
-      "01 84 19 08 19"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/81/vente-aux-encheres/un-pavillon-d-habitation/saint-maur-des-fosses/val-de-marne/110181.html",
-    "id": "110181",
-    "mise_a_prix": 850000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 631000,
-    "ville": "Saint-Maur-des-Fossés",
-    "adresse": "60, rue Rochambeau",
-    "coords": {
-      "latitude": 48.8061371,
-      "longitude": 2.5127671
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un pavillon d'habitation"
-    ],
-    "description": [
-      "Un pavillon d'habitation de 194,53 m², comprenant : Au rez-de-chaussée : entrée, couloir, séjour, salle à manger, espace sanitaire, cuisine Au 1er étage : palier, salle d'eau, trois chambres, dressing, espace sanitaire Au 2ème étage : palier, salle de bains, espace sanitaire, trois chambres, combles aménageables Au sous-sol : chaufferie, buanderie, deux pièces À l'extérieur : véranda, piscine, serre, remise, garage"
-    ],
-    "occupation": null,
-    "surface_m2": 194.53,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "94068",
-    "code_postal": 94100,
-    "code_departement": "94",
-    "code_region": 11.0,
-    "nom_departement": "Val-de-Marne",
-    "nom_region": "Île-de-France"
-  },
   "110377": {
     "titre": "Annonce n°110377 : une maison d'habitation à Béhen (Somme), mise à prix : 67 000 €",
     "date_publication": "2026-10-21T00:00:00+02:00",
@@ -4121,7 +3144,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 15:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Fabrice Chivot, de la SELARL Chivot - Soufflet, Avocat"
     ],
@@ -5490,7 +4513,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation en deux lots",
     "dt_vente": "2026-12-10 09:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marianne Piget, Avocat",
       "SELARL Ab-Juris, Avocats"
@@ -5540,7 +4563,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation en deux lots",
     "dt_vente": "2026-12-10 09:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marianne Piget, Avocat",
       "SELARL Ab-Juris, Avocats"
@@ -6832,7 +5855,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Valérie Cardona, Avocat"
     ],
@@ -6880,7 +5903,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SELARL Cabinet Draillard et Associés, Avocats"
     ],
@@ -7413,7 +6436,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-10 09:00",
     "dt_vente_limit": "2026-12-20",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Valérie Cardona, Avocat"
     ],
