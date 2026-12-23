@@ -311,12 +311,7 @@
     "telephones": [
       "01 42 07 29 56"
     ],
-    "documents": [
-      {
-        "type": "PV descriptif et Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/26/110426.000.001.263a763d213b.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/26/vente-aux-encheres/deux-remises/charenton-le-pont/val-de-marne/110426.html",
     "id": "110426",
     "mise_a_prix": 22000,
@@ -366,20 +361,7 @@
     "telephones": [
       "01 48 71 25 71"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/28/110428.000.001.e9ff464b8a82.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/28/110428.000.002.f5161b8c9910.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/28/110428.000.003.6c8b9e9ba104.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/28/vente-aux-encheres/un-appartement/vincennes/val-de-marne/110428.html",
     "id": "110428",
     "mise_a_prix": 240000,
@@ -2230,24 +2212,7 @@
       "06 72 78 33 02",
       "01 48 71 25 71"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/84/110284.000.001.b5825fc3927c.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/84/110284.000.002.c141c8611261.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/84/110284.000.003.c656fafd48fe.pdf"
-      },
-      {
-        "type": "Urbanisme",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/84/110284.000.004.63561ecfc494.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/02/84/vente-aux-encheres/une-maison-d-habitation/vincennes/val-de-marne/110284.html",
     "id": "110284",
     "mise_a_prix": 145000,
@@ -2345,16 +2310,7 @@
     "telephones": [
       "09 72 53 65 89"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/33/110533.000.001.7e4e64de2e3a.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/33/110533.000.002.a7213879cf90.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/33/vente-aux-encheres/une-propriete/le-plessis-trevise/val-de-marne/110533.html",
     "id": "110533",
     "mise_a_prix": 300000,
@@ -2847,6 +2803,61 @@
     "nom_departement": "Seine-et-Marne",
     "nom_region": "Île-de-France"
   },
+  "110196": {
+    "titre": "Annonce n°110196 : une maison principale à Marnes-la-Coquette (Hauts-de-Seine), mise à prix : 2 900 000 €",
+    "date_publication": "2026-10-05T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Nanterre (Hauts de Seine)",
+    "type_vente": "Vente aux enchères publiques sur licitation en un lot",
+    "dt_vente": "2026-12-03 14:30",
+    "dt_vente_limit": "2026-12-13",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Sophie Jean, Avocat",
+      "Maître Stéphanie Dalet-Venot, Avocat"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/01/96/vente-aux-encheres/une-maison-principale/marnes-la-coquette/hauts-de-seine/110196.html",
+    "id": "110196",
+    "mise_a_prix": 2900000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 1890000,
+    "ville": "Marnes-la-Coquette",
+    "adresse": "5, rue Georges et Xavier Schlumberger",
+    "coords": {
+      "latitude": 48.8300285,
+      "longitude": 2.1763844
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison principale",
+      "UNE MAISON ANNEXE",
+      "Un jardin",
+      "Caves",
+      "Une chaufferie"
+    ],
+    "description": [
+      "Une maison principale de 621,59 m² , élevée sur sous-sol d'un rez-de-chaussée et trois étages",
+      "UNE MAISON ANNEXE composée d'un rez-de-chaussée servant de garage et d'un étage La moitié indivise d'un chemin",
+      "Un jardin de 5.300 m²",
+      "Caves",
+      "Une chaufferie Cadastrés section AD n°255, lieudit \"5 rue G et X Schlumberger\" pour 81a"
+    ],
+    "occupation": null,
+    "surface_m2": 626.89,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "92047",
+    "code_postal": 92430,
+    "code_departement": "92",
+    "code_region": 11.0,
+    "nom_departement": "Hauts-de-Seine",
+    "nom_region": "Île-de-France"
+  },
   "110202": {
     "titre": "Annonce n°110202 : une maison individuelle à Chennevières-sur-Marne (Val-de-Marne), mise à prix : 500 000 €",
     "date_publication": "2026-10-02T00:00:00+02:00",
@@ -3135,6 +3146,202 @@
     "code_departement": "91",
     "code_region": 11.0,
     "nom_departement": "Essonne",
+    "nom_region": "Île-de-France"
+  },
+  "110045": {
+    "titre": "Annonce n°110045 : un pavillon d'habitation à Fosses (Val-d'Oise), mise à prix : 70 000 €",
+    "date_publication": "2026-09-18T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
+    "type_vente": "Vente aux enchères publiques en un seul lot",
+    "dt_vente": "2026-11-17 14:00",
+    "dt_vente_limit": "2026-11-27",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Pascal Pibault, de la SCP PMH et Associés (Petit - Marçot - Houillon et Associés), Avocat"
+    ],
+    "telephones": [
+      "01 34 35 34 35"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/00/45/vente-aux-encheres/un-pavillon-d-habitation/fosses/val-d-oise/110045.html",
+    "id": "110045",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 166000,
+    "ville": "Fosses",
+    "adresse": "Lotissement Beau Soleil 20, av. Debussy",
+    "coords": {
+      "latitude": 49.0973434,
+      "longitude": 2.5080941
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un pavillon d'habitation"
+    ],
+    "description": [
+      "Un pavillon d'habitation d'une superficie de 95,26 m² Aux termes du procès-verbal de description dressé le 12 décembre 2025 : une maison d'habitation en simple mitoyenneté, construite sur un terrain de forme rectangulaire de 207 m², gros oeuvre en parpaings, façades enduites, toiture en tuiles mécaniques sur charpente en bois, menuiseries extérieures en PVC à double vitrage, comprenant : Au rez-de-chaussée : une entrée, un séjour double avec cheminée, une cuisine, un rangement, un garage, une buanderie et un wc Au 1er étage : trois chambres, une salle de bains, un wc et des placards Au 2ème étage : deux chambres Jardin en arrière de la maison avec abri de jardin Bien cadastré section AC n°743, pour une contenance de 2a 7ca Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 302.26,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "95250",
+    "code_postal": 95470,
+    "code_departement": "95",
+    "code_region": 11.0,
+    "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
+  "110221": {
+    "titre": "Annonce n°110221 : deux maisons à Stains (Seine-Saint-Denis), mise à prix : 310 000 €",
+    "date_publication": "2026-10-07T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques en un lot",
+    "dt_vente": "2026-11-17 14:00",
+    "dt_vente_limit": "2026-11-27",
+    "sell_state": -1,
+    "avocats": [
+      "SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocats"
+    ],
+    "telephones": [
+      "01 48 66 75 00"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/02/21/vente-aux-encheres/deux-maisons/stains/seine-saint-denis/110221.html",
+    "id": "110221",
+    "mise_a_prix": 310000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 315000,
+    "ville": "Stains",
+    "adresse": "67, av. de Stalingrad",
+    "coords": {
+      "latitude": 48.9491577,
+      "longitude": 2.3820076
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Deux maisons",
+      "Une maison principale",
+      "Une maison"
+    ],
+    "description": [
+      "Deux maisons divisées en logements , à savoir :",
+      "Une maison principale de 187,17 m², divisée en quatre logements , comprenant : Au sous-sol : Un studio avec entrée, cuisine, chambre, salle d'eau avec wc, deux débarras Un garage Un débarras Au rez-de-chaussée : Un logement avec entrée, salon/cuisine, deux chambres, salle d'eau avec wc Un cagibi Au 1er étage : Un logement avec entrée, deux chambres, salon, salle de bains, wc, cuisine Au 2ème étage : Un logement avec entrée/cuisine, deux chambres, salle de bains avec wc",
+      "Une maison de 168,77 m², sur cour, divisée en six logements , comprenant : Au rez-de-chaussée : Un logement avec entrée, cuisine, couloir, salle d'eau avec wc, salon, deux chambres Au 1er étage : Un logement , à gauche, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Un logement , à droite, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Au 2ème étage : Un logement , à droite, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Un logement , à gauche, avec entrée/cuisine, couloir, salle d'eau, wc, chambre Au 3ème étage : Un logement avec cuisine, salle de bains avec wc, chambre Cadastrées section P n°27"
+    ],
+    "occupation": null,
+    "surface_m2": 355.94,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "93072",
+    "code_postal": 93240,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110307": {
+    "titre": "Annonce n°110307 : une maison d'habitation à Les Pavillons-sous-Bois (Seine-Saint-Denis), mise à prix : 72 000 €",
+    "date_publication": "2026-10-15T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-11-17 14:00",
+    "dt_vente_limit": "2026-11-27",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
+    ],
+    "telephones": [
+      "01 48 30 11 11"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/07/vente-aux-encheres/une-maison-d-habitation/les-pavillons-sous-bois/seine-saint-denis/110307.html",
+    "id": "110307",
+    "mise_a_prix": 72000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 290000,
+    "ville": "Les Pavillons-sous-Bois",
+    "adresse": "18, impasse Villa Victor Hugo",
+    "coords": {
+      "latitude": 48.9093475,
+      "longitude": 2.5127306
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison d'habitation"
+    ],
+    "description": [
+      "Une maison d'habitation de 148,79 m², comprenant : Au rez-de-chaussée : entrée, cuisine, salon, wc Combles aménagés : palier, deux chambres, wc, salle de bains Au rez-de-jardin : trois pièces Extérieur : garage, jardin, appentis Libre"
+    ],
+    "occupation": "Libre",
+    "surface_m2": 148.79,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "93057",
+    "code_postal": 93320,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
+    "nom_region": "Île-de-France"
+  },
+  "110397": {
+    "titre": "Annonce n°110397 : une maison à usage d'habitation à Livry-Gargan (Seine-Saint-Denis), mise à prix : 97 000 €",
+    "date_publication": "2026-10-21T00:00:00+02:00",
+    "tribunal": "Tribunal Judiciaire de Bobigny (Seine Saint Denis)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2026-11-17 14:00",
+    "dt_vente_limit": "2026-11-27",
+    "sell_state": -1,
+    "avocats": [
+      "Maître Alain Cieol, du Cabinet BCMH, Avocat"
+    ],
+    "telephones": [
+      "01 48 30 11 11"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/03/97/vente-aux-encheres/une-maison-a-usage-d-habitation/livry-gargan/seine-saint-denis/110397.html",
+    "id": "110397",
+    "mise_a_prix": 97000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 241000,
+    "ville": "Livry-Gargan",
+    "adresse": "123, bd Jean Jaurès",
+    "coords": {
+      "latitude": 48.9230957,
+      "longitude": 2.5234158
+    },
+    "trib_anom": false,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 94 m², comprenant : Au rez-de-chaussée surélevé : entrée, couloir, salon, véranda, cuisine, wc, salle de bains, deux chambres Combles : palier, deux chambres, salle de bains Au sous-sol : garage, hall, bureau, buanderie, wc, pièce, terrasse, jardin Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 94.0,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "93046",
+    "code_postal": 93190,
+    "code_departement": "93",
+    "code_region": 11.0,
+    "nom_departement": "Seine-Saint-Denis",
     "nom_region": "Île-de-France"
   },
   "110377": {
@@ -4461,7 +4668,7 @@
     "type_vente": "Vente aux enchères publiques sur sisie immobilière",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SCP Sagard - Coderch-Herre, Avocats associés"
     ],
@@ -4493,12 +4700,8 @@
     ],
     "occupation": null,
     "surface_m2": null,
-    "stats_bien": {
-      "min": 990,
-      "avg": 1169,
-      "max": 1457
-    },
-    "est_price_m2": 1169,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "66136",
     "code_postal": 66000,
     "code_departement": "66",
@@ -5433,7 +5636,7 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Harald Knoepffler, Avocat",
       "Maître Édith Saint-Cène, membre de l'AARPI ASM Avocats, Avocat"
@@ -5442,28 +5645,7 @@
       "04 68 51 22 29",
       "01 88 61 49 40"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/39/110439.000.001.44cf4f590a51.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/39/110439.000.002.77f91564e19c.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/39/110439.000.003.1413751d8c65.pdf"
-      },
-      {
-        "type": "Urbanisme",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/39/110439.000.004.41a4adfc6b30.pdf"
-      },
-      {
-        "type": "Bail",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/39/110439.000.005.3978b0712f15.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/39/vente-aux-encheres/une-chambre-d-hotel/argeles-sur-mer/pyrenees-orientales/110439.html",
     "id": "110439",
     "mise_a_prix": 4000,
@@ -5504,7 +5686,7 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Harald Knoepffler, Avocat",
       "Maître Édith Saint-Cène, membre de l'AARPI ASM Avocats, Avocat"
@@ -5513,32 +5695,7 @@
       "04 68 51 22 29",
       "01 88 61 49 40"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.001.261fe8472417.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.002.5a5d4fa54f3e.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.003.a398aaa59a0a.pdf"
-      },
-      {
-        "type": "Urbanisme",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.004.b794e4a6651e.pdf"
-      },
-      {
-        "type": "Matrice cadastrale",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.005.dc9431d21065.pdf"
-      },
-      {
-        "type": "Bail",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/40/110440.000.006.698a24ca4da7.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/40/vente-aux-encheres/une-chambre-d-hotel/argeles-sur-mer/pyrenees-orientales/110440.html",
     "id": "110440",
     "mise_a_prix": 4000,
@@ -5579,7 +5736,7 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Harald Knoepffler, Avocat",
       "Maître Édith Saint-Cène, membre de l'AARPI ASM Avocats, Avocat"
@@ -5588,32 +5745,7 @@
       "04 68 51 22 29",
       "01 88 61 49 40"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.001.3ba3246f4433.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.002.01dd38db7726.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.003.4902abf18ce1.pdf"
-      },
-      {
-        "type": "Urbanisme",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.004.dd1b409f0a1d.pdf"
-      },
-      {
-        "type": "Matrice cadastrale",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.005.6fce84085045.pdf"
-      },
-      {
-        "type": "Bail",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/41/110441.000.006.0f600e3455a9.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/41/vente-aux-encheres/une-chambre-d-hotel/argeles-sur-mer/pyrenees-orientales/110441.html",
     "id": "110441",
     "mise_a_prix": 3600,
@@ -5750,7 +5882,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SCP Sagard - Coderch-Herre, Avocats associés"
     ],
@@ -5782,12 +5914,8 @@
     ],
     "occupation": null,
     "surface_m2": null,
-    "stats_bien": {
-      "min": 2733,
-      "avg": 3375,
-      "max": 4482
-    },
-    "est_price_m2": 3375,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "66037",
     "code_postal": 66140,
     "code_departement": "66",
@@ -5802,7 +5930,7 @@
     "type_vente": "Vente aux enchères publiques après surenchère sur saisie immobilière",
     "dt_vente": "2026-12-11 09:00",
     "dt_vente_limit": "2026-12-21",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Aurore Andrieux, Avocat",
       "SCP Sagard - Coderch-Herre, Avocats associés"
@@ -5835,12 +5963,8 @@
     ],
     "occupation": null,
     "surface_m2": 90.62,
-    "stats_bien": {
-      "min": 1198,
-      "avg": 1557,
-      "max": 2175
-    },
-    "est_price_m2": 1557,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "66108",
     "code_postal": 66170,
     "code_departement": "66",
