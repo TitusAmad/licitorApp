@@ -4415,6 +4415,58 @@
     "nom_departement": "Haute-Vienne",
     "nom_region": "Nouvelle-Aquitaine"
   },
+  "110644": {
+    "titre": "Annonce n°110644 : un appartement à Nice (Alpes-Maritimes), mise à prix : 137 280 €",
+    "date_publication": "2026-11-11T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
+    "type_vente": "Vente aux enchères publiques sur licitation",
+    "dt_vente": "2026-12-17 09:00",
+    "dt_vente_limit": "2026-12-27",
+    "sell_state": 1,
+    "avocats": [
+      "Maître Lauriane Paquis, Avocat"
+    ],
+    "telephones": [
+      "07 86 07 07 75"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/06/44/vente-aux-encheres/un-appartement/nice/alpes-maritimes/110644.html",
+    "id": "110644",
+    "mise_a_prix": 137280,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": 166000,
+    "ville": "Nice",
+    "adresse": "Le Cordoue 84, av. de la Californie",
+    "coords": {
+      "latitude": 43.6881752,
+      "longitude": 7.2387753
+    },
+    "trib_anom": null,
+    "visite": null,
+    "visite_dt": null,
+    "visite_state": -1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 52,11 m², au 3ème étage, de type F3 Cave Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 52.11,
+    "stats_bien": {
+      "min": 4202,
+      "avg": 5297,
+      "max": 7804
+    },
+    "est_price_m2": 5297,
+    "code_insee": "06088",
+    "code_postal": null,
+    "code_departement": null,
+    "code_region": null,
+    "nom_departement": null,
+    "nom_region": null
+  },
   "110568": {
     "titre": "Annonce n°110568 : un plateau à aménager à Lyon 2ème (Rhône), mise à prix : 300 000 €",
     "date_publication": "2026-11-04T00:00:00+01:00",
@@ -5581,48 +5633,52 @@
     "nom_departement": "Var",
     "nom_region": "Provence-Alpes-Côte d'Azur"
   },
-  "110173": {
-    "titre": "Annonce n°110173 : un appartement à Cagnes-sur-Mer (Alpes-Maritimes), mise à prix : 30 000 €",
-    "date_publication": "2026-09-30T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
+  "110643": {
+    "titre": "Annonce n°110643 : un studio à Nice (Alpes-Maritimes), mise à prix : 57 400 €",
+    "date_publication": "2026-11-11T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Nice (Alpes maritimes)",
     "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-11-05 09:00",
-    "dt_vente_limit": "2026-11-15",
-    "sell_state": -1,
+    "dt_vente": "2026-12-17 09:00",
+    "dt_vente_limit": "2026-12-27",
+    "sell_state": 1,
     "avocats": [
-      "Maître Sarah Sahnoun, de la SELARL Sahnoun et Avocats Associés, Avocat"
+      "SELARL Rouillot - Gambini, Avocats"
     ],
     "telephones": [
-      "04 93 30 30 70"
+      "04 93 80 48 03 4"
     ],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/11/01/73/vente-aux-encheres/un-appartement/cagnes-sur-mer/alpes-maritimes/110173.html",
-    "id": "110173",
-    "mise_a_prix": 30000,
+    "url": "https://www.licitor.com/annonce/11/06/43/vente-aux-encheres/un-studio/nice/alpes-maritimes/110643.html",
+    "id": "110643",
+    "mise_a_prix": 57400,
     "est_price": null,
     "fac_baisse": null,
-    "prix_final": 67000,
-    "ville": "Cagnes-sur-Mer",
-    "adresse": "Le Crystal 1, av. de Passau",
+    "prix_final": 91000,
+    "ville": "Nice",
+    "adresse": "Nice Étoile 30 et 36, av. Jean Médecin",
     "coords": {
-      "latitude": 43.6641159,
-      "longitude": 7.1530509
+      "latitude": 43.7018051,
+      "longitude": 7.267427
     },
     "trib_anom": null,
     "visite": null,
     "visite_dt": null,
     "visite_state": -1,
     "type": [
-      "Un appartement"
+      "Un studio"
     ],
     "description": [
-      "Un appartement de 30,61 m², bâtiment B, au 3ème étage, de deux pièces, comprenant : salon avec coin-cuisine, chambre, salle d'eau, wc Balcon, parking Loué à des saisonniers, actuellement inoccupés Emplacement de stationnement"
+      "Un studio de 29,51 m², au niveau +5, portant le n° 2.592, comprenant : entrée, salle de séjour, cuisine, salle de bains avec wc Libre"
     ],
     "occupation": "Libre",
-    "surface_m2": 30.61,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": "06027",
+    "surface_m2": 29.51,
+    "stats_bien": {
+      "min": 4878,
+      "avg": 6421,
+      "max": 8406
+    },
+    "est_price_m2": 6421,
+    "code_insee": "06088",
     "code_postal": null,
     "code_departement": null,
     "code_region": null,
@@ -5826,54 +5882,6 @@
     "code_region": null,
     "nom_departement": null,
     "nom_region": null
-  },
-  "109769": {
-    "titre": "Annonce n°109769 : un studio à Grasse (Alpes-Maritimes), mise à prix : 20 000 €",
-    "date_publication": "2026-09-02T00:00:00+02:00",
-    "tribunal": "Tribunal Judiciaire de Grasse (Alpes maritimes)",
-    "type_vente": "Vente aux enchères publiques",
-    "dt_vente": "2026-10-01 09:00",
-    "dt_vente_limit": "2026-10-11",
-    "sell_state": -1,
-    "avocats": [
-      "Maître Fiona Starzak, du Cabinet SELARL GHM, Avocat"
-    ],
-    "telephones": [
-      "04 93 83 38 88"
-    ],
-    "documents": [],
-    "url": "https://www.licitor.com/annonce/10/97/69/vente-aux-encheres/un-studio/grasse/alpes-maritimes/109769.html",
-    "id": "109769",
-    "mise_a_prix": 20000,
-    "est_price": null,
-    "fac_baisse": null,
-    "prix_final": 42000,
-    "ville": "Grasse",
-    "adresse": "2, Traverse du Marché",
-    "coords": {
-      "latitude": 43.655639428,
-      "longitude": 6.93190508233
-    },
-    "trib_anom": false,
-    "visite": null,
-    "visite_dt": null,
-    "visite_state": -1,
-    "type": [
-      "Un studio"
-    ],
-    "description": [
-      "Un studio de 28,15 m² loi Carrez, au 3ème étage, comprenant : entrée, séjour avec coin-cuisine, salle de bains et wc Occupé"
-    ],
-    "occupation": "Occupé",
-    "surface_m2": 28.15,
-    "stats_bien": null,
-    "est_price_m2": null,
-    "code_insee": null,
-    "code_postal": 6130,
-    "code_departement": "6",
-    "code_region": 93.0,
-    "nom_departement": "Alpes-Maritimes",
-    "nom_region": "Provence-Alpes-Côte d'Azur"
   },
   "110490": {
     "titre": "Annonce n°110490 : une maison d'habitation à Canet-en-Roussillon (Pyrénées-Orientales), mise à prix : 90 000 €",
