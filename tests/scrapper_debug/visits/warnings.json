@@ -86,6 +86,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/11/26/vente-aux-encheres/un-immeuble/la-madeleine/nord/111126.html",
+    "id": "111126",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/10/33/vente-aux-encheres/une-maison-a-usage-d-habitation/lahoussoye/somme/111033.html",
     "id": "111033",
     "warnings": [
@@ -116,6 +123,13 @@
   {
     "url": "https://www.licitor.com/annonce/11/10/85/vente-aux-encheres/un-immeuble/bar-le-duc/meuse/111085.html",
     "id": "111085",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/11/40/vente-aux-encheres/une-maison-a-usage-d-habitation/champlitte/haute-saone/111140.html",
+    "id": "111140",
     "warnings": [
       "visite manquant"
     ]
@@ -296,6 +310,20 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/11/37/vente-aux-encheres/une-maison-a-usage-d-habitation/maubourguet/hautes-pyrenees/111137.html",
+    "id": "111137",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/11/13/vente-aux-encheres/une-maison-d-habitation/cazaubon/gers/111113.html",
+    "id": "111113",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/08/27/vente-aux-encheres/un-immeuble-a-usage-d-habitation/montredon-labessonnie/tarn/110827.html",
     "id": "110827",
     "warnings": [
@@ -326,6 +354,13 @@
   {
     "url": "https://www.licitor.com/annonce/11/09/62/vente-aux-encheres/un-appartement/avignon/vaucluse/110962.html",
     "id": "110962",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/11/56/vente-aux-encheres/un-immeuble/bourgs-sur-colagne/lozere/111156.html",
+    "id": "111156",
     "warnings": [
       "visite manquant"
     ]
