@@ -51,6 +51,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/11/89/vente-aux-encheres/un-appartement/saint-mande/val-de-marne/111189.html",
+    "id": "111189",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/09/29/vente-aux-encheres/un-local-a-usage-commercial/evry-courcouronnes/essonne/110929.html",
     "id": "110929",
     "warnings": [
@@ -296,6 +303,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/11/48/vente-aux-encheres/quatre-grands-bassins/marennes-hiers-brouages/charente-maritime/111148.html",
+    "id": "111148",
+    "warnings": [
+      "coordonnées géographiques manquantes"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/07/63/vente-aux-encheres/parcelles-de-vigne/vensac/gironde/110763.html",
     "id": "110763",
     "warnings": [
@@ -345,6 +359,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/11/73/vente-aux-encheres/un-batiment-a-usage-d-entrepot/gap/hautes-alpes/111173.html",
+    "id": "111173",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/08/59/vente-aux-encheres/un-tenement-foncier/cavaillon/vaucluse/110859.html",
     "id": "110859",
     "warnings": [
@@ -356,6 +377,13 @@
     "id": "110962",
     "warnings": [
       "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/11/76/vente-aux-encheres/un-appartement/marseille-13eme/bouches-du-rhone/111176.html",
+    "id": "111176",
+    "warnings": [
+      "coordonnées géographiques manquantes"
     ]
   },
   {
