@@ -49,12 +49,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 76.7,
-    "stats_bien": {
-      "min": 3792,
-      "avg": 4542,
-      "max": 5724
-    },
-    "est_price_m2": 4542,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "93001",
     "code_postal": 93300,
     "code_departement": "93",
@@ -69,7 +65,7 @@
     "type_vente": "Vente aux enchères publiques en un lot",
     "dt_vente": "2026-12-16 09:30",
     "dt_vente_limit": "2026-12-26",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Aude Alexandre, membre de l'AARPI Trianon Avocats, Avocat"
     ],
@@ -103,12 +99,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 40.35,
-    "stats_bien": {
-      "min": 2124,
-      "avg": 2615,
-      "max": 3744
-    },
-    "est_price_m2": 2615,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "78440",
     "code_postal": 78130,
     "code_departement": "78",
@@ -123,23 +115,14 @@
     "type_vente": "Vente aux enchères publiques en un seul lot",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Pascal Pibault, membre de la SCP PMH et Associés, Avocat"
     ],
     "telephones": [
       "01 34 35 34 35"
     ],
-    "documents": [
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/83/110283.000.001.8e809faa5eaf.pdf"
-      },
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/02/83/110283.000.002.e1aa801f6961.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/02/83/vente-aux-encheres/un-appartement-en-duplex/saint-ouen-l-aumone/val-d-oise/110283.html",
     "id": "110283",
     "mise_a_prix": 31000,
@@ -168,12 +151,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 47.01,
-    "stats_bien": {
-      "min": 2681,
-      "avg": 3332,
-      "max": 3940
-    },
-    "est_price_m2": 3332,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "95572",
     "code_postal": 95310,
     "code_departement": "95",
@@ -188,19 +167,14 @@
     "type_vente": "Vente aux enchères publiques sur saisie immobilière",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Séverine Gallas-Le Gal, membre de la SCP PMH et Associés, Avocat"
     ],
     "telephones": [
       "01 34 35 34 35"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/03/46/110346.000.001.5f31861ad6bc.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/03/46/vente-aux-encheres/un-appartement/montmorency/val-d-oise/110346.html",
     "id": "110346",
     "mise_a_prix": 90000,
@@ -227,12 +201,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 66.47,
-    "stats_bien": {
-      "min": 2412,
-      "avg": 2913,
-      "max": 3493
-    },
-    "est_price_m2": 2913,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "95428",
     "code_postal": 95160,
     "code_departement": "95",
@@ -247,7 +217,7 @@
     "type_vente": "Vente aux enchères publiques sur réitération en un lot",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Thierry Baquet, membre de la SCP Droux - Baquet, Avocat",
       "Maître Gaëlle Le Deun, membre de la SELARL Le Nair-Bouyer et Associés, Avocat"
@@ -283,12 +253,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 72.59,
-    "stats_bien": {
-      "min": 2244,
-      "avg": 2972,
-      "max": 3798
-    },
-    "est_price_m2": 2972,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "93066",
     "code_postal": 93200,
     "code_departement": "93",
@@ -1802,7 +1768,7 @@
     "type_vente": "Vente aux enchères publiques sur réitération en un seul lot",
     "dt_vente": "2026-12-16 09:30",
     "dt_vente_limit": "2026-12-26",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
     ],
@@ -1834,12 +1800,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 152.64,
-    "stats_bien": {
-      "min": 2479,
-      "avg": 2772,
-      "max": 3292
-    },
-    "est_price_m2": 2772,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "78362",
     "code_postal": 78711,
     "code_departement": "78",
@@ -1854,7 +1816,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-16 09:30",
     "dt_vente_limit": "2026-12-26",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Marion Cordier, membre de la SELARL Sillard - Cordier et Associés, Avocat"
     ],
@@ -1890,12 +1852,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 196.14999999999998,
-    "stats_bien": {
-      "min": 3373,
-      "avg": 3877,
-      "max": 4435
-    },
-    "est_price_m2": 3877,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "78490",
     "code_postal": 78370,
     "code_departement": "78",
@@ -1910,23 +1868,14 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Mélanie Guyodo, Avocat"
     ],
     "telephones": [
       "01 30 30 50 82"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/06/07/110607.000.001.8420a61da47a.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/06/07/110607.000.002.74646377041c.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/06/07/vente-aux-encheres/une-maison-d-habitation/persan/val-d-oise/110607.html",
     "id": "110607",
     "mise_a_prix": 110000,
@@ -1953,12 +1902,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 90.16,
-    "stats_bien": {
-      "min": 2644,
-      "avg": 3207,
-      "max": 4260
-    },
-    "est_price_m2": 3207,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "95487",
     "code_postal": 95340,
     "code_departement": "95",
@@ -1973,7 +1918,7 @@
     "type_vente": "Vente aux enchères publiques en un lot",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Anne Sevin, de la SCP Martins et Sevin, Avocat associé",
       "SELAS Realyze, Avocats"
@@ -2029,7 +1974,7 @@
     "type_vente": "Vente aux enchères publiques en un lot",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître E. Baraniack, de la SCP Wuilque - Bosqué - Taouil - Baraniack - Dewinne, Avocat associé",
       "Maître Justin Berest, de la SELARL JB Avocat, Avocat"
@@ -2038,20 +1983,7 @@
       "01 48 66 75 00",
       "01 89 43 14 14"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.001.b2acd46fdff0.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.002.26fc65d437ab.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/69/110569.000.003.763d50d044a3.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/69/vente-aux-encheres/un-pavillon/le-blanc-mesnil/seine-saint-denis/110569.html",
     "id": "110569",
     "mise_a_prix": 110000,
@@ -2078,12 +2010,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": null,
-    "stats_bien": {
-      "min": 3261,
-      "avg": 4084,
-      "max": 5107
-    },
-    "est_price_m2": 4084,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "93007",
     "code_postal": 93150,
     "code_departement": "93",
@@ -2098,7 +2026,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Alain Cieol, du Cabinet BCMH, Avocat"
     ],
@@ -2130,12 +2058,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 22.15,
-    "stats_bien": {
-      "min": 2879,
-      "avg": 3459,
-      "max": 4771
-    },
-    "est_price_m2": 3459,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "93005",
     "code_postal": 93600,
     "code_departement": "93",
@@ -2150,7 +2074,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-15 14:00",
     "dt_vente_limit": "2026-12-25",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Nathalie Auffray, Avocat",
       "Maître Olivier Bohbot, Avocat"
@@ -2183,12 +2107,8 @@
     ],
     "occupation": null,
     "surface_m2": 109.78,
-    "stats_bien": {
-      "min": 2662,
-      "avg": 3310,
-      "max": 4496
-    },
-    "est_price_m2": 3310,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "93074",
     "code_postal": 93410,
     "code_departement": "93",
@@ -4454,12 +4374,8 @@
     ],
     "occupation": "Occupé",
     "surface_m2": 52.11,
-    "stats_bien": {
-      "min": 4202,
-      "avg": 5297,
-      "max": 7804
-    },
-    "est_price_m2": 5297,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "06088",
     "code_postal": null,
     "code_departement": null,
@@ -5672,12 +5588,8 @@
     ],
     "occupation": "Libre",
     "surface_m2": 29.51,
-    "stats_bien": {
-      "min": 4878,
-      "avg": 6421,
-      "max": 8406
-    },
-    "est_price_m2": 6421,
+    "stats_bien": null,
+    "est_price_m2": null,
     "code_insee": "06088",
     "code_postal": null,
     "code_departement": null,
