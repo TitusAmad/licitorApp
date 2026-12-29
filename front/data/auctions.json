@@ -4383,7 +4383,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 à 8h30",
     "visite_dt": "2026-12-29 08:30",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -5095,7 +5095,7 @@
     "trib_anom": false,
     "visite": "Visites sur place mardi 29 décembre 2026 de 9h à 11h et de 11h30 à 13h30",
     "visite_dt": "2026-12-29 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -5156,7 +5156,7 @@
     "trib_anom": false,
     "visite": "Visites sur place mardi 22 décembre 2026 de 14h à 16h et lundi 28 décembre 2026 de 14h à 16h",
     "visite_dt": "2026-12-28 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -7098,7 +7098,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 de 14h à 15h",
     "visite_dt": "2026-12-28 14:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une nue propriété à usage d'habitation"
     ],
@@ -8291,6 +8291,58 @@
     "nom_departement": "Pas-de-Calais",
     "nom_region": "Hauts-de-France"
   },
+  "111206": {
+    "titre": "Annonce n°111206 : une maison à usage d'habitation à Billy-Berclau (Pas-de-Calais), mise à prix : 10 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Béthune (Pas de Calais)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-28 11:00",
+    "dt_vente_limit": "2027-02-07",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Éric Devaux, de la SCP Devaux - Chabé, Avocat"
+    ],
+    "telephones": [
+      "03 21 57 55 36"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/06/vente-aux-encheres/une-maison-a-usage-d-habitation/billy-berclau/pas-de-calais/111206.html",
+    "id": "111206",
+    "mise_a_prix": 10000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Billy-Berclau",
+    "adresse": "1, rue Sergent Kleber Hupliez",
+    "coords": {
+      "latitude": 50.510479,
+      "longitude": 2.8504188
+    },
+    "trib_anom": false,
+    "visite": "Visites sur place vendredi 15 janvier 2027 à 14h30 et mercredi 20 janvier 2027 à 14h30",
+    "visite_dt": "2027-01-15 14:30",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": {
+      "min": 1658,
+      "avg": 2176,
+      "max": 2463
+    },
+    "est_price_m2": 2176,
+    "code_insee": "62132",
+    "code_postal": 62138,
+    "code_departement": "62",
+    "code_region": 32.0,
+    "nom_departement": "Pas-de-Calais",
+    "nom_region": "Hauts-de-France"
+  },
   "111033": {
     "titre": "Annonce n°111033 : une maison à usage d'habitation à Lahoussoye (Somme), mise à prix : 145 200 €",
     "date_publication": "2026-12-16T00:00:00+01:00",
@@ -8386,85 +8438,6 @@
     "est_price_m2": null,
     "code_insee": "80722",
     "code_postal": 80310,
-    "code_departement": "80",
-    "code_region": 32.0,
-    "nom_departement": "Somme",
-    "nom_region": "Hauts-de-France"
-  },
-  "111119": {
-    "titre": "Annonce n°111119 : une maison d'habitation à Allery (Somme), mise à prix : 15 000 €",
-    "date_publication": "2026-12-24T00:00:00+01:00",
-    "tribunal": "Tribunal Judiciaire d'Amiens (Somme)",
-    "type_vente": "Vente aux enchères publiques en un seul lot",
-    "dt_vente": "2027-02-11 15:00",
-    "dt_vente_limit": "2027-02-21",
-    "sell_state": 0,
-    "avocats": [
-      "Maître Mathilde Lefèvre, Avocat",
-      "Maître Édith Saint-Cène, membre de l'AARPI ASM Avocats, Avocat"
-    ],
-    "telephones": [
-      "03 22 92 16 54",
-      "01 88 61 49 40"
-    ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/11/19/111119.000.001.b3e68e8059b4.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/11/19/111119.000.002.d1693430c10d.pdf"
-      },
-      {
-        "type": "Diagnostics",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/11/19/111119.000.003.67a3245fc046.pdf"
-      },
-      {
-        "type": "Urbanisme",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/11/19/111119.000.004.aebfe271404a.pdf"
-      },
-      {
-        "type": "Matrice cadastrale",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/11/19/111119.000.005.dba82754b101.pdf"
-      }
-    ],
-    "url": "https://www.licitor.com/annonce/11/11/19/vente-aux-encheres/une-maison-d-habitation/allery/somme/111119.html",
-    "id": "111119",
-    "mise_a_prix": 15000,
-    "est_price": null,
-    "fac_baisse": false,
-    "prix_final": null,
-    "ville": "Allery",
-    "adresse": "25, rue du Bas Quayet",
-    "coords": {
-      "latitude": 49.9660034,
-      "longitude": 1.9031762
-    },
-    "trib_anom": false,
-    "visite": "Visite sur place vendredi 22 janvier 2027 de 15h à 17h",
-    "visite_dt": "2027-01-22 15:00",
-    "visite_state": 1,
-    "type": [
-      "Une maison d'habitation",
-      "Un jardin",
-      "Un garage"
-    ],
-    "description": [
-      "Une maison d'habitation de 68,02 m² , comprenant : Au rez-de-chaussée : entrée, séjour, cuisine, salle d'eau, deux chambres dont une avec point d'eau, débarras, wc, dégagement extérieur À l'extérieur : dépendance, cour",
-      "Un jardin",
-      "Un garage Vides"
-    ],
-    "occupation": null,
-    "surface_m2": 68.02,
-    "stats_bien": {
-      "min": 1112,
-      "avg": 1522,
-      "max": 1744
-    },
-    "est_price_m2": 1522,
-    "code_insee": "80019",
-    "code_postal": 80270,
     "code_departement": "80",
     "code_region": 32.0,
     "nom_departement": "Somme",
@@ -9204,7 +9177,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 de 10h à 11h",
     "visite_dt": "2026-12-28 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -9743,7 +9716,7 @@
     "nom_region": "Grand Est"
   },
   "111146": {
-    "titre": "Annonce n°111146 : un ensemble immobilier à Épinal (Vosges), mise à prix : 14 500 €",
+    "titre": "Annonce n°111146 : un appartement à Épinal (Vosges), mise à prix : 14 500 €",
     "date_publication": "2026-12-27T00:00:00+01:00",
     "tribunal": "Tribunal Judiciaire d'Épinal (Vosges)",
     "type_vente": "Vente aux enchères publiques",
@@ -9757,7 +9730,7 @@
       "03 29 82 20 22"
     ],
     "documents": [],
-    "url": "https://www.licitor.com/annonce/11/11/46/vente-aux-encheres/un-ensemble-immobilier/epinal/vosges/111146.html",
+    "url": "https://www.licitor.com/annonce/11/11/46/vente-aux-encheres/un-appartement/epinal/vosges/111146.html",
     "id": "111146",
     "mise_a_prix": 14500,
     "est_price": null,
@@ -9774,19 +9747,19 @@
     "visite_dt": "2027-01-18 14:00",
     "visite_state": 1,
     "type": [
-      "Un ensemble immobilier"
+      "Un appartement"
     ],
     "description": [
-      "Un ensemble immobilier à usage commercial et d'habitation, comprenant : deux appartements, cour intérieure"
+      "Un appartement bâtiment A, en duplex, comprenant : Au 3ème étage : hall d'entrée desservant les combles, wc Dans les combles (4ème niveau) : cuisine, séjour, deux chambres, salle de bains"
     ],
     "occupation": null,
     "surface_m2": null,
     "stats_bien": {
-      "min": 1338,
-      "avg": 1921,
-      "max": 2525
+      "min": 1296,
+      "avg": 1619,
+      "max": 1899
     },
-    "est_price_m2": 1921,
+    "est_price_m2": 1619,
     "code_insee": "88160",
     "code_postal": 88000,
     "code_departement": "88",
@@ -9955,7 +9928,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 à 9h",
     "visite_dt": "2026-12-28 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un local à usage de bureau"
     ],
@@ -12129,7 +12102,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 10h à 11h",
     "visite_dt": "2026-12-29 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison d'habitation"
     ],
@@ -12179,7 +12152,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 de 10h à 11h",
     "visite_dt": "2026-12-28 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -13743,6 +13716,58 @@
     "nom_departement": "Seine-Maritime",
     "nom_region": "Normandie"
   },
+  "111207": {
+    "titre": "Annonce n°111207 : un logement à Morgny-la-Pommeraye (Seine-Maritime), mise à prix : 80 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Rouen (Seine maritime)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-29 14:00",
+    "dt_vente_limit": "2027-02-08",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Hélène Debroutelle, Avocat"
+    ],
+    "telephones": [
+      "09 85 11 67 66"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/07/vente-aux-encheres/un-logement/morgny-la-pommeraye/seine-maritime/111207.html",
+    "id": "111207",
+    "mise_a_prix": 80000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Morgny-la-Pommeraye",
+    "adresse": "664, rue du Calvaire",
+    "coords": {
+      "latitude": 49.5189209,
+      "longitude": 1.2524024
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place mardi 19 janvier 2027 de 10h à 11h30",
+    "visite_dt": "2027-01-19 10:00",
+    "visite_state": 1,
+    "type": [
+      "Un logement"
+    ],
+    "description": [
+      "Un logement de 21,28 m², comprenant : chambre avec salle de bains Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 21.28,
+    "stats_bien": {
+      "min": 1767,
+      "avg": 2364,
+      "max": 3272
+    },
+    "est_price_m2": 2364,
+    "code_insee": "76453",
+    "code_postal": 76750,
+    "code_departement": "76",
+    "code_region": 28.0,
+    "nom_departement": "Seine-Maritime",
+    "nom_region": "Normandie"
+  },
   "110887": {
     "titre": "Annonce n°110887 : une maison d'habitation à Nogent-le-Rotrou (Eure-et-Loir), mise à prix : 25 000 €",
     "date_publication": "2026-12-07T00:00:00+01:00",
@@ -14103,7 +14128,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 à 9h",
     "visite_dt": "2026-12-29 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation individuelle"
     ],
@@ -14155,7 +14180,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 à 11h15",
     "visite_dt": "2026-12-29 11:15",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation individuelle"
     ],
@@ -16597,7 +16622,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place mardi 29 décembre 2026 de 9h30 à 11h30 et lundi 4 janvier 2027 de 9h30 à 11h30",
-    "visite_dt": "2026-12-29 09:30",
+    "visite_dt": "2027-01-04 09:30",
     "visite_state": 1,
     "type": [
       "Un local à usage de bureau"
@@ -16697,7 +16722,7 @@
     },
     "trib_anom": false,
     "visite": "Visites sur place lundi 28 décembre 2026 de 9h30 à 11h30 et mercredi 30 décembre 2026 de 9h30 à 11h30",
-    "visite_dt": "2026-12-28 09:30",
+    "visite_dt": "2026-12-30 09:30",
     "visite_state": 1,
     "type": [
       "Un studio"
@@ -17612,7 +17637,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 de 12h à 13h",
     "visite_dt": "2026-12-28 12:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -19759,7 +19784,7 @@
     "trib_anom": false,
     "visite": "Visite sur place lundi 28 décembre 2026 à 15h",
     "visite_dt": "2026-12-28 15:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un studio"
     ],
@@ -20926,7 +20951,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 10h à 11h",
     "visite_dt": "2026-12-29 10:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un appartement"
     ],
@@ -20976,7 +21001,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 9h à 10h",
     "visite_dt": "2026-12-29 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -21028,7 +21053,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-29 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison à usage d'habitation"
     ],
@@ -21653,6 +21678,162 @@
     "nom_departement": null,
     "nom_region": null
   },
+  "111199": {
+    "titre": "Annonce n°111199 : un immeuble à usage d'habitation à Marseille 15ème (Bouches-du-Rhône), mise à prix : 70 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-27 09:30",
+    "dt_vente_limit": "2027-02-06",
+    "sell_state": 0,
+    "avocats": [
+      "SCP Jacquier et Associés, Avocats"
+    ],
+    "telephones": [
+      "04 91 33 13 08"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/11/99/vente-aux-encheres/un-immeuble-a-usage-d-habitation/marseille-15eme/bouches-du-rhone/111199.html",
+    "id": "111199",
+    "mise_a_prix": 70000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 15ème",
+    "adresse": "296, av. de Saint Antoine",
+    "coords": {
+      "latitude": 43.3760872,
+      "longitude": 5.3563275
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place vendredi 15 janvier 2027 de 9h à 10h",
+    "visite_dt": "2027-01-15 09:00",
+    "visite_state": 1,
+    "type": [
+      "Un immeuble à usage d'habitation"
+    ],
+    "description": [
+      "Un immeuble à usage d'habitation comprenant : deux duplex indépendants, de 42,78 m², et de 51,86 m² Loué"
+    ],
+    "occupation": null,
+    "surface_m2": 94.64,
+    "stats_bien": {
+      "min": 2677,
+      "avg": 3476,
+      "max": 4211
+    },
+    "est_price_m2": 3476,
+    "code_insee": "13215",
+    "code_postal": 13015,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111202": {
+    "titre": "Annonce n°111202 : un appartement à Marseille 4ème (Bouches-du-Rhône), mise à prix : 15 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques sur saisie immobilière",
+    "dt_vente": "2027-01-27 09:30",
+    "dt_vente_limit": "2027-02-06",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascal Delcroix, de l'AARPI Semelaigne - Dupuy - Delcroix - Vigouroux, Avocat"
+    ],
+    "telephones": [
+      "04 91 33 65 12"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/02/vente-aux-encheres/un-appartement/marseille-4eme/bouches-du-rhone/111202.html",
+    "id": "111202",
+    "mise_a_prix": 15000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 4ème",
+    "adresse": "71, av. des Chartreux 60-62, bd du Jardin Zoologique",
+    "coords": {
+      "latitude": 43.3057518,
+      "longitude": 5.3991513
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 18 janvier 2027 de 9h à 10h",
+    "visite_dt": "2027-01-18 09:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 68,20 m², au 1er étage du bâtiment B3 Cave Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 68.2,
+    "stats_bien": {
+      "min": 2385,
+      "avg": 2977,
+      "max": 3846
+    },
+    "est_price_m2": 2977,
+    "code_insee": "13204",
+    "code_postal": 13004,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111205": {
+    "titre": "Annonce n°111205 : un appartement à Marseille 10ème (Bouches-du-Rhône), mise à prix : 105 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-27 09:30",
+    "dt_vente_limit": "2027-02-06",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Virginie Rosenfeld, de la SCP Cabinet Rosenfeld et Associés, Avocat associé"
+    ],
+    "telephones": [
+      "04 91 57 12 12"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/05/vente-aux-encheres/un-appartement/marseille-10eme/bouches-du-rhone/111205.html",
+    "id": "111205",
+    "mise_a_prix": 105000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 10ème",
+    "adresse": "137, bd Pont de Vivaux",
+    "coords": {
+      "latitude": 43.2820778,
+      "longitude": 5.4232888
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 18 janvier 2027 de 11h à 12h",
+    "visite_dt": "2027-01-18 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 61,50 m², au 2ème étage, de type 3 Terrasse, emplacement de voiture"
+    ],
+    "occupation": null,
+    "surface_m2": 61.5,
+    "stats_bien": {
+      "min": 2124,
+      "avg": 2675,
+      "max": 3699
+    },
+    "est_price_m2": 2675,
+    "code_insee": "13210",
+    "code_postal": 13010,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
   "111174": {
     "titre": "Annonce n°111174 : un appartement à Marseille 3ème (Bouches-du-Rhône), mise à prix : 49 200 €",
     "date_publication": "2026-12-28T00:00:00+01:00",
@@ -21744,6 +21925,110 @@
     "est_price_m2": null,
     "code_insee": "13215",
     "code_postal": 13015,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111203": {
+    "titre": "Annonce n°111203 : un immeuble à Marseille 5ème (Bouches-du-Rhône), mise à prix : 65 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques sur saisie immobilière",
+    "dt_vente": "2027-02-03 09:30",
+    "dt_vente_limit": "2027-02-13",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascal Delcroix, de l'AARPI Semelaigne - Dupuy - Delcroix - Vigouroux, Avocat"
+    ],
+    "telephones": [
+      "04 91 33 65 12"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/03/vente-aux-encheres/un-immeuble/marseille-5eme/bouches-du-rhone/111203.html",
+    "id": "111203",
+    "mise_a_prix": 65000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 5ème",
+    "adresse": "24, bd Jean Aicard",
+    "coords": {
+      "latitude": 43.2927818,
+      "longitude": 5.4110847
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place jeudi 21 janvier 2027 de 9h à 10h",
+    "visite_dt": "2027-01-21 09:00",
+    "visite_state": 1,
+    "type": [
+      "Un immeuble"
+    ],
+    "description": [
+      "Un immeuble de 369,99 m², comprenant : Au rez-de-chaussée : local commercial Au 1er étage : appartement"
+    ],
+    "occupation": null,
+    "surface_m2": 369.99,
+    "stats_bien": {
+      "min": 3718,
+      "avg": 4989,
+      "max": 6625
+    },
+    "est_price_m2": 4989,
+    "code_insee": "13205",
+    "code_postal": 13005,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111204": {
+    "titre": "Annonce n°111204 : un appartement à Marseille 4ème (Bouches-du-Rhône), mise à prix : 50 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques sur saisie immobilière",
+    "dt_vente": "2027-02-03 09:30",
+    "dt_vente_limit": "2027-02-13",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Thomas D'journo, de la SELARL Eklar Avocats, Avocat associé"
+    ],
+    "telephones": [
+      "04 13 24 13 64"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/04/vente-aux-encheres/un-appartement/marseille-4eme/bouches-du-rhone/111204.html",
+    "id": "111204",
+    "mise_a_prix": 50000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 4ème",
+    "adresse": "146, bd de Roux Prolongé Rue Scaremelli",
+    "coords": {
+      "latitude": 43.3083229,
+      "longitude": 5.4090023
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place jeudi 21 janvier 2027 de 9h à 10h",
+    "visite_dt": "2027-01-21 09:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 61,49 m², au 1er étage du bloc 2, de type F4, comprenant : entrée, cuisine, salle de séjour, trois chambres, salle d'eau, wc Cave Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 61.49,
+    "stats_bien": {
+      "min": 2179,
+      "avg": 2599,
+      "max": 3064
+    },
+    "est_price_m2": 2599,
+    "code_insee": "13204",
+    "code_postal": 13004,
     "code_departement": "13",
     "code_region": 93.0,
     "nom_departement": "Bouches-du-Rhône",
@@ -21952,6 +22237,160 @@
     "est_price_m2": 4152,
     "code_insee": "13092",
     "code_postal": 13250,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111200": {
+    "titre": "Annonce n°111200 : une maison à usage d'habitation à Vitrolles (Bouches-du-Rhône), mise à prix : 110 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire d'Aix-en-Provence (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-02-08 09:00",
+    "dt_vente_limit": "2027-02-18",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Paul Guedj, de la SCP Cohen - Guedj - Montero - Daval-Guedj, Avocat associé"
+    ],
+    "telephones": [],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/00/vente-aux-encheres/une-maison-a-usage-d-habitation/vitrolles/bouches-du-rhone/111200.html",
+    "id": "111200",
+    "mise_a_prix": 110000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Vitrolles",
+    "adresse": "28, allée de la Felouque",
+    "coords": {
+      "latitude": 43.4272614,
+      "longitude": 5.284708
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 25 janvier 2027 de 9h à 10h",
+    "visite_dt": "2027-01-25 09:00",
+    "visite_state": 1,
+    "type": [
+      "Une maison à usage d'habitation"
+    ],
+    "description": [
+      "Une maison à usage d'habitation de 116,81 m², de type Roquebrise 5A, comprenant : Au rez-de-chaussée : entrée, salle à manger, salon, cuisine, office, wc À l'étage : trois chambres, salle de bains, wc, dégagement, rangement, deux dressings Garage, jardin, piscine hors sol Occupée"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 116.81,
+    "stats_bien": {
+      "min": 3155,
+      "avg": 3607,
+      "max": 4007
+    },
+    "est_price_m2": 3607,
+    "code_insee": "13117",
+    "code_postal": 13127,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111198": {
+    "titre": "Annonce n°111198 : un appartement à Marseille 11ème (Bouches-du-Rhône), mise à prix : 25 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-02-10 09:30",
+    "dt_vente_limit": "2027-02-20",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Laura Sarkissian, de la SELARL Gaziello - Sarkissian, Avocat"
+    ],
+    "telephones": [
+      "04 91 33 09 57"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/11/98/vente-aux-encheres/un-appartement/marseille-11eme/bouches-du-rhone/111198.html",
+    "id": "111198",
+    "mise_a_prix": 25000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 11ème",
+    "adresse": "Résidence Sainte Madeleine 11/25, av. Raoul Follereau",
+    "coords": {
+      "latitude": 43.2931137,
+      "longitude": 5.4453831
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 1er février 2027 de 11h à 12h",
+    "visite_dt": "2027-02-01 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 69,78 m², au 5ème étage du bâtiment I, de type 4 Cave, emplacement de parking Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 69.78,
+    "stats_bien": {
+      "min": 2372,
+      "avg": 2964,
+      "max": 3602
+    },
+    "est_price_m2": 2964,
+    "code_insee": "13211",
+    "code_postal": 13011,
+    "code_departement": "13",
+    "code_region": 93.0,
+    "nom_departement": "Bouches-du-Rhône",
+    "nom_region": "Provence-Alpes-Côte d'Azur"
+  },
+  "111201": {
+    "titre": "Annonce n°111201 : un appartement à Marseille 10ème (Bouches-du-Rhône), mise à prix : 20 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Marseille (Bouches du Rhône)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-02-10 09:30",
+    "dt_vente_limit": "2027-02-20",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Dorothée Soulas, de la SELARL Lescudier et Associés, Avocat associé"
+    ],
+    "telephones": [
+      "04 96 10 21 02"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/01/vente-aux-encheres/un-appartement/marseille-10eme/bouches-du-rhone/111201.html",
+    "id": "111201",
+    "mise_a_prix": 20000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseille 10ème",
+    "adresse": "7, rue du Docteur Girbal",
+    "coords": {
+      "latitude": 43.2768364,
+      "longitude": 5.432158
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place vendredi 29 janvier 2027 de 11h à 12h",
+    "visite_dt": "2027-01-29 11:00",
+    "visite_state": 1,
+    "type": [
+      "Un appartement"
+    ],
+    "description": [
+      "Un appartement de 59,58 m², au 6ème et 7ème étage, de type F3, en duplex, comprenant : Au niveau 1 : hall d'entrée, salle de séjour, balcon, cuisine Au niveau 2 : salle de séjour, deux chambres, loggia, salle d'eau, wc, débarras Cave Loué"
+    ],
+    "occupation": null,
+    "surface_m2": 59.58,
+    "stats_bien": {
+      "min": 2075,
+      "avg": 2597,
+      "max": 3321
+    },
+    "est_price_m2": 2597,
+    "code_insee": "13210",
+    "code_postal": 13010,
     "code_departement": "13",
     "code_region": 93.0,
     "nom_departement": "Bouches-du-Rhône",
@@ -22440,7 +22879,7 @@
     },
     "trib_anom": null,
     "visite": "Visites sur place mardi 29 décembre 2026 de 10h à 11h et jeudi 7 janvier 2027 de 14h à 15h",
-    "visite_dt": "2026-12-29 10:00",
+    "visite_dt": "2027-01-07 14:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -22492,7 +22931,7 @@
     },
     "trib_anom": null,
     "visite": "Visites sur place lundi 28 décembre 2026 de 11h à 12h et lundi 4 janvier 2027 de 14h à 15h",
-    "visite_dt": "2026-12-28 11:00",
+    "visite_dt": "2027-01-04 14:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -22748,7 +23187,7 @@
     },
     "trib_anom": null,
     "visite": "Visites sur place mardi 29 décembre 2026 de 9h à 10h et lundi 4 janvier 2027 de 9h à 10h",
-    "visite_dt": "2026-12-29 09:00",
+    "visite_dt": "2027-01-04 09:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -22953,7 +23392,7 @@
     },
     "trib_anom": null,
     "visite": "Visites sur place mardi 29 décembre 2026 de 10h à 11h et mardi 5 janvier 2027 de 14h à 15h",
-    "visite_dt": "2026-12-29 10:00",
+    "visite_dt": "2027-01-05 14:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -23058,7 +23497,7 @@
     },
     "trib_anom": null,
     "visite": "Visites sur place mardi 29 décembre 2026 de 10h à 11h et mardi 5 janvier 2027 de 14h à 15h",
-    "visite_dt": "2026-12-29 10:00",
+    "visite_dt": "2027-01-05 14:00",
     "visite_state": 1,
     "type": [
       "Un appartement"
@@ -23672,7 +24111,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 9h à 10h",
     "visite_dt": "2026-12-29 09:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Un local à usage commercial"
     ],
@@ -23823,7 +24262,7 @@
     "trib_anom": false,
     "visite": "Visite sur place mardi 29 décembre 2026 de 11h à 12h",
     "visite_dt": "2026-12-29 11:00",
-    "visite_state": 1,
+    "visite_state": 0,
     "type": [
       "Une maison individuelle"
     ],
@@ -24770,6 +25209,56 @@
     "est_price_m2": 2093,
     "code_insee": "34199",
     "code_postal": 34120,
+    "code_departement": "34",
+    "code_region": 76.0,
+    "nom_departement": "Hérault",
+    "nom_region": "Occitanie"
+  },
+  "111208": {
+    "titre": "Annonce n°111208 : plusieurs parcelles de terre à Marseillan (Hérault), mise à prix : 12 000 €",
+    "date_publication": "2026-12-28T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Béziers (Hérault)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-01-19 11:00",
+    "dt_vente_limit": "2027-01-29",
+    "sell_state": 0,
+    "avocats": [
+      "SCP Pijot - Pompier - Mercey, Avocats",
+      "Maître Vincent Rieu, du Cabinet Doria Avocats, Avocat associé"
+    ],
+    "telephones": [
+      "04 67 62 98 43",
+      "04 67 04 07 40"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/08/vente-aux-encheres/plusieurs-parcelles-de-terre/marseillan/herault/111208.html",
+    "id": "111208",
+    "mise_a_prix": 12000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Marseillan",
+    "adresse": "Impasse des Cigales Domaine de Vassal Av. de Sète",
+    "coords": {
+      "latitude": 43.3270454,
+      "longitude": 3.559164
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 18 janvier 2027 à 11h",
+    "visite_dt": "2027-01-18 11:00",
+    "visite_state": 1,
+    "type": [
+      "Plusieurs parcelles de terre"
+    ],
+    "description": [
+      "Plusieurs parcelles de terre Louées"
+    ],
+    "occupation": null,
+    "surface_m2": null,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "34150",
+    "code_postal": 34340,
     "code_departement": "34",
     "code_region": 76.0,
     "nom_departement": "Hérault",
