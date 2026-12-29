@@ -6,23 +6,14 @@
     "type_vente": "Vente aux enchères publiques en un lot de vente",
     "dt_vente": "2026-12-17 14:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
       "09 75 40 31 39"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/29/110429.000.001.fe44a1f3f5e9.pdf"
-      },
-      {
-        "type": "PV descriptif",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/04/29/110429.000.002.7ef8364de393.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/04/29/vente-aux-encheres/un-appartement/aubervilliers/seine-saint-denis/110429.html",
     "id": "110429",
     "mise_a_prix": 150000,
@@ -4342,7 +4333,7 @@
     "type_vente": "Vente aux enchères publiques sur licitation",
     "dt_vente": "2026-12-17 09:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Lauriane Paquis, Avocat"
     ],
@@ -4390,19 +4381,14 @@
     "type_vente": "Vente aux enchères publiques en quatre lots de vente",
     "dt_vente": "2026-12-17 14:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
       "09 75 40 31 39"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/68/110568.000.001.23aeefe5bd5a.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/68/vente-aux-encheres/un-appartement/lyon-4eme/rhone/110568.html",
     "id": "110568",
     "mise_a_prix": 300000,
@@ -4453,19 +4439,14 @@
     "type_vente": "Vente aux enchères publiques en quatre lots de vente",
     "dt_vente": "2026-12-17 14:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
       "09 75 40 31 39"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/68/110568.000.001.23aeefe5bd5a.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/68/vente-aux-encheres/un-appartement/lyon-4eme/rhone/110568.html",
     "id": "110568_1",
     "mise_a_prix": 350000,
@@ -4520,19 +4501,14 @@
     "type_vente": "Vente aux enchères publiques en quatre lots de vente",
     "dt_vente": "2026-12-17 14:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
       "09 75 40 31 39"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/68/110568.000.001.23aeefe5bd5a.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/68/vente-aux-encheres/un-appartement/lyon-4eme/rhone/110568.html",
     "id": "110568_2",
     "mise_a_prix": 1000,
@@ -4573,19 +4549,14 @@
     "type_vente": "Vente aux enchères publiques en quatre lots de vente",
     "dt_vente": "2026-12-17 14:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "Maître Éric Assouline, du Cabinet Ethic All, Avocat"
     ],
     "telephones": [
       "09 75 40 31 39"
     ],
-    "documents": [
-      {
-        "type": "Cahier des conditions de vente",
-        "url": "https://www.licitor.com/data/pub/media/annonce/11/05/68/110568.000.001.23aeefe5bd5a.pdf"
-      }
-    ],
+    "documents": [],
     "url": "https://www.licitor.com/annonce/11/05/68/vente-aux-encheres/un-appartement/lyon-4eme/rhone/110568.html",
     "id": "110568_3",
     "mise_a_prix": 40000,
@@ -5556,7 +5527,7 @@
     "type_vente": "Vente aux enchères publiques",
     "dt_vente": "2026-12-17 09:00",
     "dt_vente_limit": "2026-12-27",
-    "sell_state": 1,
+    "sell_state": -1,
     "avocats": [
       "SELARL Rouillot - Gambini, Avocats"
     ],
