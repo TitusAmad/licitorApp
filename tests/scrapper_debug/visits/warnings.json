@@ -65,6 +65,13 @@
     ]
   },
   {
+    "url": "https://www.licitor.com/annonce/11/12/62/vente-aux-encheres/une-maison-d-habitation/athis-mons/essonne/111262.html",
+    "id": "111262",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
     "url": "https://www.licitor.com/annonce/11/08/17/vente-aux-encheres/une-maison-d-habitation/houilles/yvelines/110817.html",
     "id": "110817",
     "warnings": [
@@ -124,6 +131,14 @@
     "url": "https://www.licitor.com/annonce/11/08/05/vente-aux-encheres/une-maison-individuelle/chouilly/marne/110805.html",
     "id": "110805",
     "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/11/22/vente-aux-encheres/parts-sociales-de-la-sci-crescendo/ervy-le-chatel/aube/111122.html",
+    "id": "111122",
+    "warnings": [
+      "adresse manquante",
       "visite manquant"
     ]
   },
@@ -312,6 +327,13 @@
   {
     "url": "https://www.licitor.com/annonce/11/07/63/vente-aux-encheres/parcelles-de-vigne/vensac/gironde/110763.html",
     "id": "110763",
+    "warnings": [
+      "visite manquant"
+    ]
+  },
+  {
+    "url": "https://www.licitor.com/annonce/11/12/57/vente-aux-encheres/divers-immeubles-batis-et-non-batis/mesplede/pyrenees-atlantiques/111257.html",
+    "id": "111257",
     "warnings": [
       "visite manquant"
     ]
