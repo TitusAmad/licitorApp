@@ -6811,6 +6811,67 @@
     "nom_departement": "Val-d'Oise",
     "nom_region": "Île-de-France"
   },
+  "111214": {
+    "titre": "Annonce n°111214 : un pavillon d'habitation à Louvres (Val-d'Oise), mise à prix : 84 000 €",
+    "date_publication": "2027-01-01T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Pontoise (Val d'Oise)",
+    "type_vente": "Vente aux enchères publiques en un seul lot",
+    "dt_vente": "2027-03-02 14:00",
+    "dt_vente_limit": "2027-03-12",
+    "sell_state": 0,
+    "avocats": [
+      "Maître Pascal Pibault, membre de la SCP PMH et Associés, Avocat"
+    ],
+    "telephones": [
+      "01 34 35 34 35"
+    ],
+    "documents": [
+      {
+        "type": "PV descriptif",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/12/14/111214.000.001.b9fe0cd25fff.pdf"
+      },
+      {
+        "type": "Diagnostics",
+        "url": "https://www.licitor.com/data/pub/media/annonce/11/12/14/111214.000.002.6f7f55e0d07a.pdf"
+      }
+    ],
+    "url": "https://www.licitor.com/annonce/11/12/14/vente-aux-encheres/un-pavillon-d-habitation/louvres/val-d-oise/111214.html",
+    "id": "111214",
+    "mise_a_prix": 84000,
+    "est_price": null,
+    "fac_baisse": false,
+    "prix_final": null,
+    "ville": "Louvres",
+    "adresse": "149, rue de Paris",
+    "coords": {
+      "latitude": 49.0477943,
+      "longitude": 2.5110273
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place lundi 22 février 2027 de 14h à 15h à la diligence de la SELARL Samuel Crapoulet , Commissaire de Justice 16, rue Traversière - 95000 Cergy Tél.: 01 34 35 17 00",
+    "visite_dt": "2027-02-22 14:00",
+    "visite_state": 1,
+    "type": [
+      "Un pavillon d'habitation"
+    ],
+    "description": [
+      "Un pavillon d'habitation d'une surface habitable de 79,36 m² (dépendance non mesurée) , élevé d'un rez-de-chaussée et d'un premier étage, comprenant selon procès-verbal de description dressé le 6 mai 2025 par Maître Samuel Crapoulet, Commissaire de Justice associé de la SELARL Samuel Crapoulet à Cergy (95) : Au rez-de-chaussée : une entrée sur pièce principale, une chambre, une salle de bains avec douche, baignoire et wc, une cuisine et une pergola Au 1er étage : un palier desservant deux chambres et un débarras Au sous-sol : caves, selon le dossier de diagnostics Extérieur : une cour devant, sur la droite et à l'arrière du pavillon, et une dépendance comprenant une pièce principale avec coin-cuisine, une chambre et une salle de bains avec wc Menuiseries extérieures en PVC à double vitrage et en bois Chauffage par radiateurs électriques, eau chaude par ballon électrique Cadastré section AH n°260, pour une contenance de 4a 64ca L'adjudicataire devra faire son affaire personnelle de toute occupation au moment de la vente"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 79.36,
+    "stats_bien": {
+      "min": 2853,
+      "avg": 3234,
+      "max": 3984
+    },
+    "est_price_m2": 3234,
+    "code_insee": "95351",
+    "code_postal": 95380,
+    "code_departement": "95",
+    "code_region": 11.0,
+    "nom_departement": "Val-d'Oise",
+    "nom_region": "Île-de-France"
+  },
   "110882": {
     "titre": "Annonce n°110882 : un appartement à Bussy-Saint-Georges (Seine-et-Marne), mise à prix : 200 000 €",
     "date_publication": "2026-12-08T00:00:00+01:00",
@@ -18441,6 +18502,54 @@
     "est_price_m2": null,
     "code_insee": "24221",
     "code_postal": 24340,
+    "code_departement": "24",
+    "code_region": 75.0,
+    "nom_departement": "Dordogne",
+    "nom_region": "Nouvelle-Aquitaine"
+  },
+  "111265": {
+    "titre": "Annonce n°111265 : un appartement duplex à Sarlat-la-Canéda (Dordogne), mise à prix : 65 000 €",
+    "date_publication": "2027-01-01T00:00:00+01:00",
+    "tribunal": "Tribunal Judiciaire de Bergerac (Dordogne)",
+    "type_vente": "Vente aux enchères publiques",
+    "dt_vente": "2027-02-12 14:00",
+    "dt_vente_limit": "2027-02-22",
+    "sell_state": 0,
+    "avocats": [
+      "Maître A. Giraudier, de la SELARL Juris Aquitaine, Avocat"
+    ],
+    "telephones": [
+      "05 53 61 59 15"
+    ],
+    "documents": [],
+    "url": "https://www.licitor.com/annonce/11/12/65/vente-aux-encheres/un-appartement-duplex/sarlat-la-caneda/dordogne/111265.html",
+    "id": "111265",
+    "mise_a_prix": 65000,
+    "est_price": null,
+    "fac_baisse": null,
+    "prix_final": null,
+    "ville": "Sarlat-la-Canéda",
+    "adresse": "Les Allées de la Boëtie Lieudit La Gendonnie Basse Av. de la Dordogne",
+    "coords": {
+      "latitude": 44.8752251,
+      "longitude": 1.2124693
+    },
+    "trib_anom": false,
+    "visite": "Visite sur place jeudi 14 janvier 2027 de 9h30 à 11h30",
+    "visite_dt": "2027-01-14 09:30",
+    "visite_state": 1,
+    "type": [
+      "Un appartement duplex"
+    ],
+    "description": [
+      "Un appartement duplex de 63,99 m² loi Carrez, dans le bâtiment E, au rez-de-chaussée et au 1er étage, comprenant : Au rez-de-chaussée : entrée avec placard, séjour/cuisine, wc Au 1er étage : dégagement avec deux placards, deux chambres avec placard, salle de bains, wc Le droit de jouissance exclusif d'une terrasse privative et le droit de jouissance de deux jardins Deux parkings plein air Occupé"
+    ],
+    "occupation": "Occupé",
+    "surface_m2": 63.99,
+    "stats_bien": null,
+    "est_price_m2": null,
+    "code_insee": "24520",
+    "code_postal": 24200,
     "code_departement": "24",
     "code_region": 75.0,
     "nom_departement": "Dordogne",
